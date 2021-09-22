@@ -1,4 +1,4 @@
-Questions and decisions
+# Questions and decisions
 
 * OS: raspian or ubuntu? => Raspian
 * is ssh present in a fresh install of raspian?
