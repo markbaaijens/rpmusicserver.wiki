@@ -3,7 +3,7 @@
 * OS: raspian or ubuntu? => Raspian
 * is ssh present in a fresh install of raspian?
 * mount through fstab of rc.local? => fstab
-* fixed ip-adres? => no (samba-acces by hostname)
+* fixed ip-adres? => no (access by hostname: samba => 'smb://pi', web-access => pi:9000, etc.)
 * swap-file? => no
 * install by install-rp script when root password is not yet configured?
 * docker installation by standard repo? => yes
