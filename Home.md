@@ -12,4 +12,11 @@
 * create our own image?
 * issue apt upgrade in crontab? yes
 * must public/Downloads be created manually or is this done by transmission?
+* enable SSH before boot?
+  * put a file 'ssh' into the boot-partion)
+  * https://www.raspberrypi.org/forums/viewtopic.php?t=129727
+* enable wifi before boot?
+  * https://www.raspberrypi-spy.co.uk/2017/04/manually-setting-up-pi-wifi-using-wpa_supplicant-conf/
+* install extra packages?
+  * present in Raspian OS Lite: htop, nano
 
