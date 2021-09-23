@@ -2,6 +2,9 @@
 
 * OS: raspian or ubuntu? => Raspian
 * is ssh present in a fresh install of raspian? yes, however must be activated with raspi-config
+* enable SSH before boot?
+  * put a file 'ssh' into the boot-partion)
+  * https://www.raspberrypi.org/forums/viewtopic.php?t=129727
 * mount through fstab of rc.local? => fstab
 * fixed ip-adres? => no (access by hostname: samba => 'smb://pi', web-access => pi:9000, etc.)
 * swap-file? => no
@@ -12,9 +15,6 @@
 * create our own image?
 * issue apt upgrade in crontab? yes
 * must public/Downloads be created manually or is this done by transmission?
-* enable SSH before boot?
-  * put a file 'ssh' into the boot-partion)
-  * https://www.raspberrypi.org/forums/viewtopic.php?t=129727
 * enable wifi before boot?
   * https://www.raspberrypi-spy.co.uk/2017/04/manually-setting-up-pi-wifi-using-wpa_supplicant-conf/
 * install extra packages?
