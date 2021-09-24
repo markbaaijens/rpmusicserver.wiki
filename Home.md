@@ -13,14 +13,14 @@
 * install by install-rp script when root password is not yet configured? yes 
   * standard user/password in Raspian = pi/raspberry
 * docker installation by standard repo? => yes
-* config rp via sudo raspi-config? => yes 
+* config rp via raspi-config? => yes 
   * see activation ssh before boot
 * backup? 
   * automatic when backup is hooked up to the pi
   * control by webserver
 * create our own image?
 * issue apt upgrade in crontab? yes
-* use predfined folder public/music?
+* use predefined folder public/music?
 * must public/Downloads be created manually or is this done by transmission?
 * enable wifi before boot?
   * https://www.raspberrypi-spy.co.uk/2017/04/manually-setting-up-pi-wifi-using-wpa_supplicant-conf/
