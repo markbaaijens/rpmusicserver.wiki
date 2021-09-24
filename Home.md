@@ -36,4 +36,6 @@
   * rescan LMS (full/partial)
   * backup
   * transcoder settings
+* skip upgrade in install-script?
+  * this takes a long time; eventually, upgrade will be done through crontab
 
