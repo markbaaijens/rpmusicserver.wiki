@@ -3,7 +3,7 @@
 * OS: raspian or ubuntu? => Raspian
 * is ssh present in a fresh install of raspian? => yes
   * however it must be activated with raspi-config (see below for automatic enabling before boot)
-* enable SSH before boot?
+* enable SSH before boot? => yes
   * put a file 'ssh' into the boot-partion)
   * https://www.raspberrypi.org/forums/viewtopic.php?t=129727
 * mount through fstab of rc.local? => fstab
