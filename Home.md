@@ -22,7 +22,8 @@
 * issue apt upgrade in crontab? yes
 * use predefined folder public/music?
   * translation?
-* must public/Downloads be created manually or is this done by transmission?
+* must public/Downloads be created manually or is this done by transmission? yes, manually
+  * folder IS created by transmission, but rights are not properly set
 * enable wifi before boot?
   * https://www.raspberrypi-spy.co.uk/2017/04/manually-setting-up-pi-wifi-using-wpa_supplicant-conf/
 * install extra packages?
