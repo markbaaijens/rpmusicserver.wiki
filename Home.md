@@ -17,8 +17,10 @@
   * see activation ssh before boot
 * backup? 
   * automatic when backup is hooked up to the pi
+  * control by webserver
 * create our own image?
 * issue apt upgrade in crontab? yes
+* use predfined folder public/music?
 * must public/Downloads be created manually or is this done by transmission?
 * enable wifi before boot?
   * https://www.raspberrypi-spy.co.uk/2017/04/manually-setting-up-pi-wifi-using-wpa_supplicant-conf/
