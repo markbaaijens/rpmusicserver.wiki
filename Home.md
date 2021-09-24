@@ -8,7 +8,7 @@
   * https://www.raspberrypi.org/forums/viewtopic.php?t=129727
 * mount through fstab of rc.local? => fstab
 * fixed ip-adres? => no 
-  * access by hostname: samba => 'smb://pi', web-access => pi:9000, etc.
+  * access by hostname: samba => 'smb://raspberrypi', web-access => raspberrypi:9000, etc.
 * swap-file? => no
 * install by install-rp script when root password is not yet configured? yes 
   * standard user/password in Raspian = pi/raspberry
@@ -17,14 +17,23 @@
   * see activation ssh before boot
 * backup? 
   * automatic when backup is hooked up to the pi
-  * control by webserver
+  * control by webinterface
 * create our own image?
 * issue apt upgrade in crontab? yes
 * use predefined folder public/music?
+  * translation?
 * must public/Downloads be created manually or is this done by transmission?
 * enable wifi before boot?
   * https://www.raspberrypi-spy.co.uk/2017/04/manually-setting-up-pi-wifi-using-wpa_supplicant-conf/
 * install extra packages?
   * present in Raspian OS Lite: htop, nano
 * how to enable rc.local in Raspian?
+* webinterface?
+  * power on/off server
+  * show/modify IP-adres (raspi-config)
+  * show/modify wifi settings (raspi-config)
+  * status disks (filling + heath)
+  * rescan LMS (full/partial)
+  * backup
+  * transcoder settings
 
