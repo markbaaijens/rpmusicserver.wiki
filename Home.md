@@ -39,4 +39,6 @@
   * transcoder settings
 * skip upgrade in install-script?
   * this takes a long time; eventually, upgrade will be done through crontab
+* how to enable/disable plugins by server-prefs?
+  * removing the plugin-prefs is not enough
 
