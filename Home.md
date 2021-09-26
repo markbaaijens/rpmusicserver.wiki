@@ -35,6 +35,7 @@
   * show/modify wifi settings (raspi-config)
   * status disks (filling + heath)
   * rescan LMS (full/partial)
+    * url: http://lms:9000/settings/index.html?p0=rescan
   * backup
   * transcoder settings
 * skip upgrade in install-script?
