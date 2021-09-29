@@ -1,6 +1,6 @@
 # Questions and decisions
 
-* OS: raspian or ubuntu? => Raspian
+* OS: raspian or ubuntu? => Raspian OS Lite (headless)
 * is ssh present in a fresh install of raspian? => yes
   * however it must be activated with raspi-config (see below for automatic enabling before boot)
 * enable SSH before boot? => yes
