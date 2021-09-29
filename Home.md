@@ -44,4 +44,8 @@
   * this takes a long time; eventually, upgrade will be done through crontab
 * how to enable/disable plugins by server-prefs?
   * removing the plugin-prefs is not enough
+* which LMS-plugins?
+  * AutoRescan
+  * Scheduled rescan (at 2:00 am)
+  * Radio
 
