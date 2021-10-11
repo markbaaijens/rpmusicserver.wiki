@@ -37,7 +37,8 @@
   * rescan LMS (full/partial) https://www.blisshq.com/music-library-management-blog/2014/12/16/three-ways-rescan-lms/
     * url: http://lms:9000/settings/index.html?p0=rescan
     * telnet
-    * automatiseren: Instellingen, Formattering, Autorescan
+    * automatic: Settings, Autorescan
+  * squeezelite configuration
   * backup
   * transcoder settings
 * skip upgrade in install-script?
