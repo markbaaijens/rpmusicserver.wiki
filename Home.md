@@ -2,6 +2,7 @@
 * get script(s) running on Debora 'Frankenstein' laptop (burn-image.sh and format-usbdisk.sh)
 * get the wright set of LMS settings files (plugins and settings)
 * get the wright set of transmission settings files
+* disable mysqueezebox.com: Add --nomysqueezebox to the command line when you start slimserver 
 ## Optional
 * (install-rp.sh) update/upgrade
 * (install-rp.sh) hostname (= 'rp')
