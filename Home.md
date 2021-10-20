@@ -26,13 +26,14 @@
 * issue apt upgrade in crontab? yes
 * use predefined folder public/music?
   * translation?
-* must public/Downloads be created manually or is this done by transmission? yes, manually
+* must public/Downloads be created manually or is this done by transmission? no
   * folder IS created by transmission, but rights are not properly set
-* enable wifi before boot?
+* enable wifi before boot? no
   * https://www.raspberrypi-spy.co.uk/2017/04/manually-setting-up-pi-wifi-using-wpa_supplicant-conf/
-* install extra packages?
+* install extra packages? no
   * present in Raspian OS Lite: htop, nano
-* how to enable rc.local in Raspian?
+* how to enable rc.local in Raspian? solved
+  * chmod +x /etc/rc.local
 * webinterface?
   * power on/off server
   * show/modify IP-adres (raspi-config)
@@ -45,12 +46,14 @@
   * squeezelite configuration
   * backup
   * transcoder settings
-* skip upgrade in install-script?
+* skip upgrade in install-script? yes
   * this takes a long time; eventually, upgrade will be done through crontab
 * how to enable/disable plugins by server-prefs?
   * removing the plugin-prefs is not enough
+  * /prefs/plugin/state.prefs
 * which LMS-plugins?
   * AutoRescan
   * Scheduled rescan (at 2:00 am)
   * Radio
+  * Material Skin
 
