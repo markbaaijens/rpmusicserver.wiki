@@ -38,13 +38,13 @@
   * control by webinterface
 * create our own image?
 * issue apt upgrade in crontab? yes
-* use predefined folder public/music?
+* use predefined folder public/Muziek? => yes
   * translation?
 * must public/Downloads be created manually or is this done by transmission? no
   * folder IS created by transmission, but rights are not properly set
-* enable wifi before boot? no
+* enable wifi before boot? => no
   * https://www.raspberrypi-spy.co.uk/2017/04/manually-setting-up-pi-wifi-using-wpa_supplicant-conf/
-* install extra packages? no
+* install extra packages? => no
   * present in Raspian OS Lite: htop, nano
 * how to enable rc.local in Raspian? solved
   * chmod +x /etc/rc.local
@@ -65,7 +65,7 @@
 * how to enable/disable plugins by server-prefs?
   * removing the plugin-prefs is not enough
   * /prefs/plugin/state.prefs
-* which LMS-plugins?
+* which LMS-plugins? => solved
   * AutoRescan
   * Scheduled rescan (at 2:00 am)
   * Radio
