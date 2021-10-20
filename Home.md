@@ -1,3 +1,7 @@
+# TODO
+* get script(s) running on Debora 'Frankenstein' laptop (burn-image.sh and format-usbdisk.sh)
+* get the wright set of LMS settings files (plugins and settings)
+
 # Questions and decisions
 
 * OS: raspian or ubuntu? => Raspian OS Lite (headless)
