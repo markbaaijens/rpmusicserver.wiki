@@ -1,6 +1,20 @@
 # TODO
 * get script(s) running on Debora 'Frankenstein' laptop (burn-image.sh and format-usbdisk.sh)
 * get the wright set of LMS settings files (plugins and settings)
+* get the wright set of transmission settings files
+## Optional
+* (install-rp.sh) update/upgrade
+* (install-rp.sh) hostname (= 'rp')
+* (install-rp.sh) users:
+  * delete obsolete users like ubuntu, pi, etc.
+  * create user 'user'(+ password)
+  * change root-password
+* (install-rp.sh) install extra packages
+  * transcoder
+  * dr14
+  * (to be determined) extra tools like htop, net-tools, nano
+* (install-rp.sh) squeezelite
+  * config
 
 # Questions and decisions
 
