@@ -1,8 +1,10 @@
 # TODO
 * get script(s) running on Debora 'Frankenstein' laptop (burn-image.sh and format-usbdisk.sh)
-* get the wright set of LMS settings files (plugins and settings)
-* get the wright set of transmission settings files
 * (install-rp.sh) check if config files are already present (during re-installation); only overwrite after confirmation
+* ~~get the wright set of LMS settings files (plugins and settings)~~
+* ~~get the wright set of transmission settings files~~
+* ~~disable mysqueezebox.com~~
+
 ## Optional
 * (install-rp.sh) update/upgrade
 * (install-rp.sh) hostname (= 'rp')
