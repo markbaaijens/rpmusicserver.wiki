@@ -36,14 +36,15 @@
 * docker installation by standard repo? => yes
 * config rp via raspi-config? => yes 
   * see activation ssh before boot
-* backup? 
+* backup? => yes (by web-interface)
   * automatic when backup is hooked up to the pi
   * control by webinterface
-* create our own image?
-* issue apt upgrade in crontab? yes
+* create our own image? => no
+  * scripts are easy peasy
+* issue apt upgrade in crontab? => yes
 * use predefined folder public/Muziek? => yes
   * translation?
-* must public/Downloads be created manually or is this done by transmission? no
+* must public/Downloads be created manually or is this done by transmission? => no
   * folder IS created by transmission, but rights are not properly set
 * enable wifi before boot? => no
   * https://www.raspberrypi-spy.co.uk/2017/04/manually-setting-up-pi-wifi-using-wpa_supplicant-conf/
@@ -51,9 +52,9 @@
   * present in Raspian OS Lite: htop, nano
 * how to enable rc.local in Raspian? solved
   * chmod +x /etc/rc.local
-* skip upgrade in install-script? yes
+* skip upgrade in install-script? => yes
   * this takes a long time; eventually, upgrade will be done through crontab
-* how to enable/disable plugins by server-prefs?
+* how to enable/disable plugins by server-prefs? =? solved
   * removing the plugin-prefs is not enough
   * /prefs/plugin/state.prefs
 * which LMS-plugins? => solved
