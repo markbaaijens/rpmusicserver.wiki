@@ -3,7 +3,8 @@
 * (install-rp.sh) check if config files are already present (during re-installation); only overwrite after confirmation
 * ~~get the wright set of LMS settings files (plugins and settings)~~
 * ~~get the wright set of transmission settings files~~
-* ~~disable mysqueezebox.com~~
+* disable mysqueezebox.com
+* web-interface
 
 ## Optional
 * (install-rp.sh) update/upgrade
@@ -51,18 +52,6 @@
   * present in Raspian OS Lite: htop, nano
 * how to enable rc.local in Raspian? solved
   * chmod +x /etc/rc.local
-* webinterface?
-  * power on/off server
-  * show/modify IP-adres (raspi-config)
-  * show/modify wifi settings (raspi-config)
-  * status disks (filling + heath)
-  * rescan LMS (full/partial) https://www.blisshq.com/music-library-management-blog/2014/12/16/three-ways-rescan-lms/
-    * url: http://lms:9000/settings/index.html?p0=rescan
-    * telnet
-    * automatic: Settings, Autorescan
-  * squeezelite configuration
-  * backup
-  * transcoder settings
 * skip upgrade in install-script? yes
   * this takes a long time; eventually, upgrade will be done through crontab
 * how to enable/disable plugins by server-prefs?
