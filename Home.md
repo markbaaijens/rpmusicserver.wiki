@@ -1,10 +1,9 @@
 # TODO
 * get script(s) running on Debora 'Frankenstein' laptop (burn-image.sh and format-usbdisk.sh)
-* (install-rp.sh) check if config files are already present (during re-installation); only overwrite after confirmation
 * ~~get the wright set of LMS settings files (plugins and settings)~~
 * ~~get the wright set of transmission settings files~~
 * disable mysqueezebox.com
-* web-interface
+* [Webinterface](https://github.com/markbaaijens/rpmusicserver/wiki/Webinterface)
 
 ## Optional
 * (install-rp.sh) update/upgrade
