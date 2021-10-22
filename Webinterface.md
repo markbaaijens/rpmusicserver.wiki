@@ -10,7 +10,9 @@ Functions:
   * automatic: Settings, Autorescan
 * squeezelite configuration
 * backup
-* transcoder settings
+* transcoder 
+  * settings
+  * view logfile
 
 Progressive interface
 * must adapt to small form factors like a phone
