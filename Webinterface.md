@@ -17,5 +17,5 @@ Functions:
 
 Progressive interface
 * must adapt to small form factors like a phone
-* app mights be obsolete (but fun to build!)
+* app might be obsolete (but fun to build!)
   
