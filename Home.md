@@ -42,21 +42,19 @@
 * fixed ip-adres? => no 
   * access by hostname: samba => 'smb://raspberrypi', web-access => raspberrypi:9000, etc.
 * swap-file? => no
-* install by install-rp script when root password is not yet configured? yes 
+* install by install-rp script when root password is not yet configured? => yes 
   * standard user/password in Raspian = pi/raspberry
 * docker installation by standard repo? => yes
 * config rp via raspi-config? => yes 
   * see activation ssh before boot
 * backup? => yes (by web-interface)
-  * automatic when backup is hooked up to the pi
   * control by webinterface
 * create our own image? => no
   * scripts are easy peasy
 * issue apt upgrade in crontab? => yes
 * use predefined folder public/Muziek? => yes
-  * translation?
 * must public/Downloads be created manually or is this done by transmission? => no
-  * folder IS created by transmission, but rights are not properly set
+  * folder IS created by transmission, but rights set that only the docker container has write permission
 * enable wifi before boot? => no
   * https://www.raspberrypi-spy.co.uk/2017/04/manually-setting-up-pi-wifi-using-wpa_supplicant-conf/
 * install extra packages? => no
