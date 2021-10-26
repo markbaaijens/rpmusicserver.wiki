@@ -1,15 +1,17 @@
 # TODO
-* script burn-image.sh: first production version
-  * remove all todo's
-* script transform format-usbdisk.sh: first production version
-  * remove all todo's
-* script transform install-rp.sh: first production version
-  * remove all todo's
-* full installation plan in README.md
-* remove temp scripts removablemedia.sh and show-disk-info.sh
-* [Webinterface](https://github.com/markbaaijens/rpmusicserver/wiki/Webinterface)
+* Milestone 1: first production version
+  * script burn-image.sh: first production version
+    * remove all todo's
+  * script transform format-usbdisk.sh: first production version
+    * remove all todo's
+  * script transform install-rp.sh: first production version
+    * remove all todo's
+  * full installation plan in README.md
+  * remove temp scripts removablemedia.sh and show-disk-info.sh
+  * get script(s) running on Debora's 'Frankenstein' laptop (burn-image.sh and format-usbdisk.sh)
+* Milestone 2: basic tooling
+  * [Webinterface](https://github.com/markbaaijens/rpmusicserver/wiki/Webinterface)
 * misc
-  * get script(s) running on Debora 'Frankenstein' laptop (burn-image.sh and format-usbdisk.sh)
   * ~~get the wright set of LMS settings files (plugins and settings)~~
   * ~~get the wright set of transmission settings files~~
   * disable mysqueezebox.com
