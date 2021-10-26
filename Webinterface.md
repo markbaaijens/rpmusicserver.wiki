@@ -10,11 +10,13 @@ Functions:
   * automatic: Settings, Autorescan
 * squeezelite configuration
 * backup
+  * start backup
+  * monitor progress
 * transcoder 
-  * settings
+  * settings => media/usbdisk/config/transcoder
   * view logfile
 
 Progressive interface
 * must adapt to small form factors like a phone
-* app will be obsolete 
+* app mights be obsolete (but fun to build!)
   
