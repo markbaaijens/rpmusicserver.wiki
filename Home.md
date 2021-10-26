@@ -11,6 +11,9 @@
   * get script(s) running on Debora's 'Frankenstein' laptop (burn-image.sh and format-usbdisk.sh)
 * Milestone 2: basic tooling
   * [Webinterface](https://github.com/markbaaijens/rpmusicserver/wiki/Webinterface)
+  * flexible mounting (webinterface/copy fstab => usbdisk, etc.)
+  * option for installing transmission
+
 * misc
   * ~~get the wright set of LMS settings files (plugins and settings)~~
   * ~~get the wright set of transmission settings files~~
