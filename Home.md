@@ -2,9 +2,9 @@
 * Milestone 1: first production version
   * script burn-image.sh: first production version
     * remove all todo's
-  * script transform format-usbdisk.sh: first production version
+  * script format-usbdisk.sh: first production version
     * remove all todo's
-  * script transform install-rp.sh: first production version
+  * script install-rp.sh: first production version
     * remove all todo's
   * full installation plan in README.md
   * remove temp scripts removablemedia.sh and show-disk-info.sh
