@@ -1,5 +1,5 @@
 # TODO
-* Milestone 1: first production version
+* Milestone 1: first production version (Samba + LMS)
   * script burn-image.sh: first production version
     * remove all todo's
     * remove temp scripts removablemedia.sh and show-disk-info.sh
@@ -12,7 +12,9 @@
   * testing:
     * integration tests
     * get script(s) running on Debora's 'Frankenstein' laptop (burn-image.sh and format-usbdisk.sh)
-* Milestone 2: basic tooling
+* Milestone 2: extending & basic tooling
+  * enable transmission as an option
+    * BUG: container is starting but nothing happens (no web-interface)
   * [Webinterface](https://github.com/markbaaijens/rpmusicserver/wiki/Webinterface)
   * flexible mounting (webinterface/copy fstab => usbdisk, etc.)
   * option for installing transmission
