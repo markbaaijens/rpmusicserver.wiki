@@ -15,7 +15,7 @@
   * start backup (+ sync)
   * monitor progress (realtime)
 * transcoder 
-  * settings => /media/usbdisk/config/transcoder.json
+  * settings
   * view logfile (realtime)
 
 # Technical
