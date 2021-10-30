@@ -1,4 +1,4 @@
-# Functions:
+# Functions
 * power on/off server
 * show/modify IP-adres (raspi-config)
 * show/modify wifi settings (raspi-config)
