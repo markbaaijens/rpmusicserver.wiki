@@ -25,9 +25,13 @@
 `20 *    * * *   root    transcode  # Execute every hour`<br/>
 `52 6    1 * *   root    rm /var/log/transcoder.log # Remove log every month`<br/>
 
+# Usage
+Modify /media/usbdata/config/transcoder/settings.json; first by hand, later by a web-interface. If no value for music_root_lossless and either music_root_ogg or music_root_mp3 is given, Transcoder does nothing. Quality-levels are optional: if no values are given, Transcoder resorts to its own defaults.
+
 # Discussion
-* use .json or .sh as the settings file
-  * json is the standard for settings, bu might be more difficult to manipulate in bash 
-  * [Solutions](https://stackoverflow.com/questions/1955505/parsing-json-with-unix-tools)
+* use .json or .sh as the settings file?
+  * json is the standard for settings, bu might be more difficult to manipulate in bash [Possible solutions](https://stackoverflow.com/questions/1955505/parsing-json-with-unix-tools)
+* use logrotate to cut the logs (now done by a crontab entry)?
+* log to /media/usbdata/config/transcoder instead of /var/log?
 
 
