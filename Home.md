@@ -12,12 +12,12 @@
   * testing:
     * integration tests
     * get script(s) running on Debora's 'Frankenstein' laptop (burn-image.sh and format-usbdisk.sh)
-* Milestone 2: extending & basic tooling
+* Milestone 2: extending
   * to be determined
 * Backlog
   * [feature] enable transcoder (crontab)
     * settings by cli
-  * [feature]enable transmission as an option
+  * [feature] enable transmission as an option
   * {bug] transmission container is starting on Pi but nothing happens (no web-interface)
     * already checked: rights/ownership on data/config-folder, PUID/GUID = 0, existence on config-folder/file
   * [feature] [Webinterface](https://github.com/markbaaijens/rpmusicserver/wiki/Webinterface)
