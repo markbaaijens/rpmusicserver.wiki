@@ -3,26 +3,27 @@
   * script burn-image.sh: first production version
     * remove all todo's
     * remove temp scripts removablemedia.sh and show-disk-info.sh
-  * script format-usbdisk.sh: first production version
-    * remove all todo's
-  * script install-rp.sh: first production version
-    * remove all todo's
-  * finish rc.local
-  * full installation plan in README.md
+  * ~~script format-usbdisk.sh: first production version~~
+    * ~~remove all todo's~~
+  * ~~script install-rp.sh: first production version~~
+    * ~~remove all todo's~~
+  * ~~finish rc.local~~
+  * ~~full installation plan in README.md~~
   * testing:
     * integration tests
     * get script(s) running on Debora's 'Frankenstein' laptop (burn-image.sh and format-usbdisk.sh)
 * Milestone 2: extending & basic tooling
-  * enable transmission as an option
-    * BUG: container is starting but nothing happens (no web-interface)
-  * [Webinterface](https://github.com/markbaaijens/rpmusicserver/wiki/Webinterface)
-  * flexible mounting (webinterface/copy fstab => usbdisk, etc.)
-  * option for installing transmission
-
-* misc
-  * ~~get the wright set of LMS settings files (plugins and settings)~~
-  * ~~get the wright set of transmission settings files~~
-  * disable mysqueezebox.com
+  * to be determined
+* Backlog
+  * [feature] enable transcoder (crontab)
+    * settings by cli
+  * [feature]enable transmission as an option
+  * {bug] transmission container is starting on Pi but nothing happens (no web-interface)
+    * already checked: rights/ownership on data/config-folder, PUID/GUID = 0, existence on config-folder/file
+  * [feature] [Webinterface](https://github.com/markbaaijens/rpmusicserver/wiki/Webinterface)
+  * [feature] flexible mounting (webinterface/copy fstab => usbdisk, etc.)
+  * [feature] option for installing transmission
+  * [feature] disable mysqueezebox.com
 
 ## Optional
 * (install-rp.sh) update/upgrade
