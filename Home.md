@@ -24,20 +24,13 @@
   * [feature] flexible mounting (webinterface/copy fstab => usbdisk, etc.)
   * [feature] option for installing transmission
   * [feature] disable mysqueezebox.com
-
-## Optional
-* (install-rp.sh) update/upgrade
-* (install-rp.sh) hostname (= 'rp')
-* (install-rp.sh) users:
-  * delete obsolete users like ubuntu, pi, etc.
-  * create user 'user'(+ password)
-  * change root-password
-* (install-rp.sh) install extra packages
-  * transcoder
-  * dr14
-  * (to be determined) extra tools like htop, net-tools, nano
-* (install-rp.sh) squeezelite
-  * config
+  * [feature] (install-rp.sh) hostname ('raspberrypi' => 'rp')
+  * [feature] (install-rp.sh) users:
+    * delete obsolete users like ubuntu, pi, etc.
+    * create user 'user'(+ password)
+    * change root-password
+  * [feature] (install-rp.sh) install squeezelite
+    * config
 
 # Questions and decisions
 
