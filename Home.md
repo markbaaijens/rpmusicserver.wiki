@@ -15,6 +15,7 @@
 * Milestone 2: extending
   * to be determined
 * Backlog
+  * [feature] update command: pulls the new code and installs it (just like a fresh install)
   * [feature] enable [Transcoder](https://github.com/markbaaijens/rpmusicserver/wiki/Transcoder-integration)
     * settings by cli
   * [bug] transmission container is starting on Pi but nothing happens (no web-interface)
