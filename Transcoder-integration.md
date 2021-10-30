@@ -1,4 +1,4 @@
-# Steps to integrate Transcoder into RP Music Server:
+# Steps to integrate Transcoder into RP Music Server
 * [install-rp.sh] install packages (see transcoder readme)<br/>
 `sudo apt install vorbis-tools  # oggenc`<br/> 
 `sudo apt install lame`<br/>
@@ -21,7 +21,7 @@
 `python3 /usr/local/bin/transcoder.py $music_root_lossless --oggfolder $root_ogg --logfolder /var/log`<br/>
 `chmod 777 $music_root_mp3/* -R -f`<br/>
 `chmod 777 $music_root_ogg/* -R -f`<br/>
-* [install-rp.sh] create entries in /etc/crontab => install-rp.sh<br/>
+* [install-rp.sh] create entries in /etc/crontab<br/>
 `20 *    * * *   root    transcode  # Execute every hour`<br/>
 `52 6    1 * *   root    rm /var/log/transcoder.log # Remove log every month`<br/>
 
