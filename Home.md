@@ -17,7 +17,6 @@
 * Backlog
   * [feature] enable [Transcoder](https://github.com/markbaaijens/rpmusicserver/wiki/Transcoder-integration)
     * settings by cli
-  * [feature] enable transmission as an option
   * {bug] transmission container is starting on Pi but nothing happens (no web-interface)
     * already checked: rights/ownership on data/config-folder, PUID/GUID = 0, existence on config-folder/file
   * [feature] [Webinterface](https://github.com/markbaaijens/rpmusicserver/wiki/Webinterface)
