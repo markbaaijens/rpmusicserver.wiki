@@ -1,4 +1,4 @@
-Functions:
+# Functions:
 * power on/off server
 * show/modify IP-adres (raspi-config)
 * show/modify wifi settings (raspi-config)
@@ -15,7 +15,9 @@ Functions:
   * settings => media/usbdisk/config/transcoder
   * view logfile (realtime)
 
-Progressive interface
-* must adapt to small form factors like a phone
-* app might be obsolete (but fun to build!)
+# Technical
+* architecture: web-service (back-end/headless) & web-server (front-end)
+* progressive interface
+  * must adapt to small form factors like a phone
+  * app might be obsolete (but fun to build!)
   
