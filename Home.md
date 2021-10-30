@@ -15,7 +15,7 @@
 * Milestone 2: extending
   * to be determined
 * Backlog
-  * [feature] enable transcoder (crontab)
+  * [feature] enable [Transcoder](https://github.com/markbaaijens/rpmusicserver/wiki/Transcoder-integration)
     * settings by cli
   * [feature] enable transmission as an option
   * {bug] transmission container is starting on Pi but nothing happens (no web-interface)
