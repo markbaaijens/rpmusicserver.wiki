@@ -3,8 +3,10 @@
 * power off server
 * reboot server
 * status/control docker images
-* status disks (filling + health)
+* status disks (usage + health)
   * data- + backup-disk
+  * usage: df -h /dev/xxx
+  * health: sudo apt install smartmontools => smartcl /dev/xxx
 * modify IP address (raspi-config) 
   * stored in /media/usbdata/config/system.json
 * modify wifi settings (raspi-config)
