@@ -20,6 +20,7 @@
 
 # Technical
 * architecture: web-service (back-end/headless) & web-server (front-end)
+  * app is optional (but might be fun to build)
 * progressive interface
   * must adapt to small form factors like a phone
   * app might be obsolete (but fun to build!)
