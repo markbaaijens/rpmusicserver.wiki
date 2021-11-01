@@ -20,6 +20,7 @@
 * transcoder 
   * settings (/media/usbdata/config/system.json)
   * view logfile (realtime)
+* log all calls
 
 # Technical
 * architecture: web-service (back-end/headless) & web-server (front-end)
