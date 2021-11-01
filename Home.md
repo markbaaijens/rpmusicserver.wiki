@@ -18,7 +18,7 @@
   * content: to be determined
 
 # Backlog
-* [feature] [Update command](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Update-command)
+* [feature] [Update command](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Update-command) - for inline updating
 * [feature] [Transcoder integration](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Transcoder-integration) - settings by cli
 * [feature] [Webinterface](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Webinterface)
 * [feature] [Better logfile management](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Better-logfile-management)
