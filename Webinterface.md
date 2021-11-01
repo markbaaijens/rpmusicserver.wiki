@@ -26,4 +26,12 @@
 * progressive interface
   * must adapt to small form factors like a phone
   * app might be obsolete (but fun to build!)
+
+# Research
+(branch research-web-interface))
+* find out how to install and start
+* default to /var/log (must have root privileges)
+  * start API-controller as sudo => pip3 must install globally!
+* flexible way of using debug or production-command
+  * by config.py?
   
