@@ -26,6 +26,8 @@
 * [feature] option for installing transmission
   * [bug] transmission container is starting on Pi but nothing happens (no web-interface)
     * already checked: rights/ownership on data/config-folder, PUID/GUID = 0, existence on config-folder/file
+* [feature] (install-rp.sh) install squeezelite
+  * config
 
 ## Optional
 * [feature] disable mysqueezebox.com
@@ -35,8 +37,7 @@
   * delete obsolete users like ubuntu, pi, etc.
   * create user 'user'(+ password)
   * change root-password
-* [feature] (install-rp.sh) install squeezelite
-  * config
+
 
 # Questions and decisions
 
