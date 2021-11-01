@@ -23,7 +23,7 @@
 `chmod 777 $music_root_ogg/* -R -f`<br/>
 * [install-rp.sh] create entries in /etc/crontab<br/>
 `20 *    * * *   root    transcode  # Execute every hour`<br/>
-`52 6    1 * *   root    rm /var/log/transcoder.log # Remove log every month`<br/>
+`#52 6    1 * *   root    rm /var/log/transcoder.log # Remove log every month`<br/>
 
 # Usage
 Modify /media/usbdata/config/transcoder/settings.json; first by hand, later by a web-interface. If no value for music_root_lossless and either music_root_ogg or music_root_mp3 is given, Transcoder does nothing. Quality-levels are optional: if no values are given, Transcoder resorts to its own defaults.
