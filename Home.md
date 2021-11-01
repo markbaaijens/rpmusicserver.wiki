@@ -20,12 +20,14 @@
 # Backlog
 * [feature] [Update command](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Update-command) - for inline updating
 * [feature] [Transcoder integration](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Transcoder-integration) - settings by cli
-* [feature] [Webinterface](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Webinterface)
 * [feature] [Better logfile management](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Better-logfile-management)
 * [feature] [Backup](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Backup)
+* [feature] [Webinterface](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Webinterface)
 * [feature] option for installing transmission
   * [bug] transmission container is starting on Pi but nothing happens (no web-interface)
     * already checked: rights/ownership on data/config-folder, PUID/GUID = 0, existence on config-folder/file
+
+## Optional
 * [feature] disable mysqueezebox.com
 * [feature] flexible mounting (webinterface/copy fstab => usbdisk, etc.)
 * [feature] (install-rp.sh) hostname ('raspberrypi' => 'rp')
