@@ -1,4 +1,4 @@
-# TODO
+# Revision history
 * Milestone 1: first production version (Samba + LMS)
   * script burn-image.sh: first production version
     * remove all todo's
