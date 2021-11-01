@@ -3,6 +3,7 @@
 * power off server
 * reboot server
 * status/control docker images
+* update-command
 * status disks (usage + health)
   * data- + backup-disk
   * usage: df -h /dev/xxx
