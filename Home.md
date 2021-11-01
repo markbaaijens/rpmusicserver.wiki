@@ -19,7 +19,7 @@
 * [feature] update command: pulls the new code and installs it (just like a fresh install)
 * [feature] [Transcoder integration](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Transcoder-integration)
   * settings by cli
-* [feature] [Webinterface](https://github.com/markbaaijens/rpmusicserver/wiki/Webinterface)
+* [feature] [Webinterface](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Webinterface)
 * [feature] option for installing transmission
   * [bug] transmission container is starting on Pi but nothing happens (no web-interface)
     * already checked: rights/ownership on data/config-folder, PUID/GUID = 0, existence on config-folder/file
