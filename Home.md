@@ -13,7 +13,7 @@
     * integration tests
     * get script(s) running on Debora's 'Frankenstein' laptop (burn-image.sh and format-usbdisk.sh)
 * Milestone 2: extending
-  * to be determined
+  * content: to be determined
 
 # Backlog
 * [feature] update command: pulls the new code and installs it (just like a fresh install)
