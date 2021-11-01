@@ -30,8 +30,9 @@ Modify /media/usbdata/config/transcoder/settings.json; first by hand, later by a
 
 # Discussion
 * use .json or .sh as the settings file?
-  * json is the standard for settings, bu might be more difficult to manipulate in bash [Possible solutions](https://stackoverflow.com/questions/1955505/parsing-json-with-unix-tools)
+  * json is the standard for settings, but might be more difficult to manipulate in bash [Possible solutions](https://stackoverflow.com/questions/1955505/parsing-json-with-unix-tools)
 * use logrotate to cut the logs (now done by a crontab entry)?
+  * can logrotate handle other locations than /var/logs?
 * log to /media/usbdata/config/transcoder instead of /var/log?
 
 
