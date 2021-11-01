@@ -14,23 +14,24 @@
     * get script(s) running on Debora's 'Frankenstein' laptop (burn-image.sh and format-usbdisk.sh)
 * Milestone 2: extending
   * to be determined
-* Backlog
-  * [feature] update command: pulls the new code and installs it (just like a fresh install)
-  * [feature] enable [Transcoder](https://github.com/markbaaijens/rpmusicserver/wiki/Transcoder-integration)
-    * settings by cli
+
+# Backlog
+* [feature] update command: pulls the new code and installs it (just like a fresh install)
+* [feature] [Transcoder integration](https://github.com/markbaaijens/rpmusicserver/wiki/Transcoder-integration)
+  * settings by cli
+* [feature] [Webinterface](https://github.com/markbaaijens/rpmusicserver/wiki/Webinterface)
+* [feature] option for installing transmission
   * [bug] transmission container is starting on Pi but nothing happens (no web-interface)
     * already checked: rights/ownership on data/config-folder, PUID/GUID = 0, existence on config-folder/file
-  * [feature] [Webinterface](https://github.com/markbaaijens/rpmusicserver/wiki/Webinterface)
-  * [feature] flexible mounting (webinterface/copy fstab => usbdisk, etc.)
-  * [feature] option for installing transmission
-  * [feature] disable mysqueezebox.com
-  * [feature] (install-rp.sh) hostname ('raspberrypi' => 'rp')
-  * [feature] (install-rp.sh) users:
-    * delete obsolete users like ubuntu, pi, etc.
-    * create user 'user'(+ password)
-    * change root-password
-  * [feature] (install-rp.sh) install squeezelite
-    * config
+* [feature] disable mysqueezebox.com
+* [feature] flexible mounting (webinterface/copy fstab => usbdisk, etc.)
+* [feature] (install-rp.sh) hostname ('raspberrypi' => 'rp')
+* [feature] (install-rp.sh) users:
+  * delete obsolete users like ubuntu, pi, etc.
+  * create user 'user'(+ password)
+  * change root-password
+* [feature] (install-rp.sh) install squeezelite
+  * config
 
 # Questions and decisions
 
