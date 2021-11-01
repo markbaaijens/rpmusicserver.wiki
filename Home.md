@@ -1,6 +1,6 @@
 # Revision history
 * Milestone 1: first production version (Samba + LMS)
-  * script burn-image.sh: first production version
+  * ~~script burn-image.sh: first production version~~
     * ~~remove all todo's~~
     * ~~remove temp scripts removablemedia.sh and show-disk-info.sh~~
     * ~~refactor around sdlabel~~
