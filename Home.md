@@ -16,7 +16,7 @@
   * content: to be determined
 
 # Backlog
-* [feature] update command: pulls the new code and installs it (just like a fresh install)
+* [feature] Update command: pulls the new code and installs it (just like a fresh install)
 * [feature] [Transcoder integration](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Transcoder-integration)
   * settings by cli
 * [feature] [Webinterface](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Webinterface)
