@@ -1,8 +1,10 @@
 # Revision history
 * Milestone 1: first production version (Samba + LMS)
   * script burn-image.sh: first production version
-    * remove all todo's
-    * remove temp scripts removablemedia.sh and show-disk-info.sh
+    * ~~remove all todo's~~
+    * ~~remove temp scripts removablemedia.sh and show-disk-info.sh~~
+    * refactor around sdlabel
+    * BUG: touch-command is working but error message is show
   * ~~script format-usbdisk.sh: first production version~~
     * ~~remove all todo's~~
   * ~~script install-rp.sh: first production version~~
