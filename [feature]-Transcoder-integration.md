@@ -1,3 +1,6 @@
+# Description
+Integrate Transcoder into RP Music Server so that RP Music Server will automatically transcode file whenever there is a change in the losless-tree. User can set properties for source-tree, transcoding type (ogg/mp3) and quality levels).
+
 # Steps to integrate Transcoder into RP Music Server
 * [install-rp.sh] install packages (see transcoder readme)<br/>
 `sudo apt install vorbis-tools  # oggenc`<br/> 
