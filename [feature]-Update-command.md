@@ -10,7 +10,7 @@ As we speak, the following commands are needed for installing RP Music server:<b
 A subset of these command must be given to _update_. 
 
 # Implementation
-* motor is a single bash command (/usr/local/bin/rpmusic-server-update).
+* motor is a single bash command (/usr/local/bin/rpmusicserver-update).
 * update is NOT automatic, so it must be done manually
 * issueing update by:
   * CLI
