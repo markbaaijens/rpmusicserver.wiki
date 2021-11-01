@@ -1,0 +1,1 @@
+Pulls the new code and installs it (just like a fresh install)
