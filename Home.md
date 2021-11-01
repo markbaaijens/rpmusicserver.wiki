@@ -4,7 +4,7 @@
     * ~~remove all todo's~~
     * ~~remove temp scripts removablemedia.sh and show-disk-info.sh~~
     * refactor around sdlabel
-    * BUG: touch-command is working but error message is show
+    * BUG: touch-command is working but error message is shown
   * ~~script format-usbdisk.sh: first production version~~
     * ~~remove all todo's~~
   * ~~script install-rp.sh: first production version~~
