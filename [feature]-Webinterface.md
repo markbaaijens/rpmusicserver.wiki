@@ -1,13 +1,17 @@
+# Description
+Provide a web-interface where the user can monitor status of RP Music Server (without using CLI), like disks health and usage and activate certain actions like shutdown, reboot or update software.
+
 # Functions
 * show machine-info: hostname, IP address
-* power off server
-* reboot server
-* status/control docker images
-* update-command
+* show CPU and memory usage
 * status disks (usage + health)
   * data- + backup-disk
   * usage: df -h /dev/xxx
   * health: sudo apt install smartmontools => smartcl /dev/xxx
+* power off server
+* reboot server
+* status/control docker images
+* update-command
 * modify IP address (raspi-config) 
   * stored in /media/usbdata/config/system.json
 * modify wifi settings (raspi-config)
