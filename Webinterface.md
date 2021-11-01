@@ -33,8 +33,11 @@
 
 ## Todo
 * find out how to install and start
-* default to /var/log (must have root privileges)
-  * start API-controller as sudo => pip3 must install globally!
-* flexible way of using debug or production-command
-  * by config.py?
+* start API-controller as sudo => pip3 must install globally!
+* settings by settings.json
+  * setting for using debug- or production-command
+  * log parameters:
+    * file-name
+    * file-size
+    * backup-count
   
