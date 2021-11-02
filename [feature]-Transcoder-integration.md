@@ -38,4 +38,11 @@ Modify /media/usbdata/config/transcoder/settings.json; first by hand, later by a
   * can logrotate handle other locations than /var/logs?
 * log to /media/usbdata/config/transcoder instead of /var/log?
 
+# Projects
+## (1) [install-rp.sh] install packages (see transcoder readme)<br/>
+## (2) [install-rp.sh] install transcoder executable<br/>
+## (3) [install-rp.sh] create settings-file /media/usbdata/config/transcoder/settings.json<br/>
+## (4) [install-rp.sh] create bash script /usr/local/bin/transcode
+## (5) [install-rp.sh] create entries in /etc/crontab<br/>
+
 
