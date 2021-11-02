@@ -9,3 +9,7 @@ Logfiles tend to grow indefinitely, so once in a while they shoud be truncated t
 # Possible solution
 * use logrotate to cut the logs (now done by a crontab entry)?
   * can logrotate handle other locations than /var/logs?
+
+# Projects
+## Streamline log locations
+## Implement solution for truncing log files (logrotate?)
