@@ -43,12 +43,12 @@ Modify /media/usbdata/config/transcoder/settings.json; first by hand, later by a
 * log to /media/usbdata/config/transcoder instead of /var/log?
 
 # Projects
-## (1) [install-rp.sh] install packages (see transcoder readme)<br/>
-## (2) [install-rp.sh] install transcoder executable<br/>
-## (3) [install-rp.sh] create settings-file /media/usbdata/config/transcoder/settings.json<br/>
-## (4) [install-rp.sh] create bash script /usr/local/bin/transcode
-## (5) [API] * view/change settings (/media/usbdata/config/system.json)<br/>
-## (6) [API] * view logfile (realtime)<br/>
+1. [install-rp.sh] install packages (see transcoder readme)<br/>
+1. [install-rp.sh] install transcoder executable<br/>
+1. [install-rp.sh] create settings-file /media/usbdata/config/transcoder/settings.json<br/>
+1. [install-rp.sh] create bash script /usr/local/bin/transcode
+1. [API] * view/change settings (/media/usbdata/config/system.json)<br/>
+1. [API] * view logfile (realtime)<br/>
 
 
 
