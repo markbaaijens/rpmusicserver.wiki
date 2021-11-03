@@ -28,6 +28,10 @@ Integrate [Transcoder](https://github.com/markbaaijens/transcoder) into RP Music
 `20 *    * * *   root    transcode  # Execute every hour`<br/>
 `#52 6    1 * *   root    rm /var/log/transcoder.log # Remove log every month`<br/>
 
+# API
+* view/change settings (/media/usbdata/config/system.json)
+* view logfile (realtime)
+
 # Usage
 Modify /media/usbdata/config/transcoder/settings.json; first by hand, later by a web-interface. If no value for music_root_lossless and either music_root_ogg or music_root_mp3 is given, Transcoder does nothing. Quality-levels are optional: if no values are given, Transcoder resorts to its own defaults.
 
@@ -43,6 +47,8 @@ Modify /media/usbdata/config/transcoder/settings.json; first by hand, later by a
 ## (2) [install-rp.sh] install transcoder executable<br/>
 ## (3) [install-rp.sh] create settings-file /media/usbdata/config/transcoder/settings.json<br/>
 ## (4) [install-rp.sh] create bash script /usr/local/bin/transcode
-## (5) [install-rp.sh] create entries in /etc/crontab<br/>
+## (5) [API] * view/change settings (/media/usbdata/config/system.json)<br/>
+## (6) [API] * view logfile (realtime)<br/>
+
 
 
