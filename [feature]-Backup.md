@@ -10,3 +10,8 @@ User should be able to do a backup
   * bash-command
   * API-call
   * webserver (GUI)
+
+# API
+* start backup (+ sync)
+* monitor progress (realtime)
+
