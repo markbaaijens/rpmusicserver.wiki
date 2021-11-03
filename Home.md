@@ -24,6 +24,7 @@
 * [feature] [new] [Backup](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Backup)
 * [feature] [new] [Webinterface API](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Webinterface-API)
 * [feature] [new] [Webinterface frontend](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Webinterface-frontend)
+* [feature] [new] [DR14Tool integration](https://github.com/markbaaijens/transcoder/wiki/%5Bfeature%5D-DR14Tool-integration)
 * [feature] [new] option for installing transmission
   * [bug] transmission container is starting on Pi but nothing happens (no web-interface)
     * already checked: rights/ownership on data/config-folder, PUID/GUID = 0, existence on config-folder/file
