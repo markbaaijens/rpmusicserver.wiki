@@ -7,14 +7,15 @@ As we speak, the following commands are needed for installing RP Music server:<b
 `rsync -r /tmp/rpmusicserver-master/* pi@raspberrypi:/tmp/rpmusicserver`<br/>
 `ssh pi@raspberrypi "sudo chmod +x /tmp/rpmusicserver/scripts/* && sudo /tmp/rpmusicserver/scripts/install-rp.sh" `<br/>
 
-A subset of these commands must be given to _update_. Bash-command = _/usr/local/bin/rpmusicserver-update_
+A subset of these commands must be given to _update_.
 
 # Implementation
 * motor is a single bash command (/usr/local/bin/rpmusicserver-update).
 * update is NOT automatic, so it must be done manually
 * issueing update by:
-  * CLI
-  * web-interface
+  * CLI/ssh
+  * API/curl
+  * browser
 * all scripts, especially install-rp.sh must be idem-potent
 
 # Projects
