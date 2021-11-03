@@ -11,5 +11,5 @@ Logfiles tend to grow indefinitely, so once in a while they shoud be truncated t
   * can logrotate handle other locations than /var/logs?
 
 # Projects
-## (1) Streamline log locations
-## (2) Implement solution for truncing log files (logrotate?)
+1. Streamline log locations
+1. Implement solution for truncing log files (logrotate?)
