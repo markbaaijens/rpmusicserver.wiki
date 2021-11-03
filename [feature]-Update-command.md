@@ -19,12 +19,4 @@ A subset of these command must be given to _update_.
 
 # Projects
 
-1. Create bash command (/usr/local/bin/rpmusicserver-update)
-
-Ad 1. 
-* Create a bash command so that a user/administrator can issue the update-command
-* Acceptance criteria:
-  * Given a CLI-environment on RP Music Server (SSH or direct access)
-  * When a user issues a command rpmusicserver-update
-  * Then the latest software is downloaded from github and installed
-
+1. [Create bash command (/usr/local/bin/rpmusicserver-update)](https://github.com/markbaaijens/rpmusicserver/projects/1)
