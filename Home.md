@@ -29,7 +29,8 @@
   * [bug] transmission container is starting on Pi but nothing happens (no web-interface)
     * already checked: rights/ownership on data/config-folder, PUID/GUID = 0, existence on config-folder/file
 * [feature] [new] (install-rp.sh) install squeezelite
-  * config
+  * config in config file /media/usbdata/config/system.json
+  * API squeezelite configuration
 
 ## Optional
 * [feature] disable mysqueezebox.com
