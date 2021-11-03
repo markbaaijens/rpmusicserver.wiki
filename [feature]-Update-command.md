@@ -19,7 +19,7 @@ A subset of these command must be given to _update_.
 
 # Projects
 
-1. (1) Create bash command (/usr/local/bin/rpmusicserver-update)
+1. Create bash command (/usr/local/bin/rpmusicserver-update)
 
 Ad 1. 
 * Create a bash command so that a user/administrator can issue the update-command
