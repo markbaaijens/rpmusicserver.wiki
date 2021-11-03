@@ -16,6 +16,9 @@ Provide a web-API where the user can monitor status of RP Music Server (using CL
   * stored in /media/usbdata/config/system.json
 * modify wifi settings (raspi-config)
   * stored in /media/usbdata/config/system.json
+* log all calls
+
+## To be done when subsequent features are realised
 * squeezelite configuration ?
   * stored in /media/usbdata/config/system.json
 * backup
@@ -24,7 +27,7 @@ Provide a web-API where the user can monitor status of RP Music Server (using CL
 * transcoder 
   * settings (/media/usbdata/config/system.json)
   * view logfile (realtime)
-* log all calls
+
 
 # Technical
 * architecture: web-service (back-end/headless) & web-server (front-end)
