@@ -1,5 +1,5 @@
 # Description
-Provide a web-interface where the user can monitor status of RP Music Server (without using CLI), like disks health and usage and activate certain actions like shutdown, reboot or update software.
+Provide a web-API where the user can monitor status of RP Music Server (using CLI), like disks health and usage and activate certain actions like shutdown, reboot or update software.
 
 # Functions
 * show machine-info: hostname, IP address
