@@ -41,9 +41,23 @@ Provide a web-API where the user can monitor status of RP Music Server (using CL
 * find out how to install and start
 * start API-controller as sudo => pip3 must install globally!
 * settings by settings.json
-  * setting for using debug- or production-command
-  * log parameters:
-    * file-name
-    * file-size
-    * backup-count
+  * rename settings.json from api-settings
+  * each settingname has a pretext: Api, Transcoder, etc.
+  * API parameters:
+    * ApiLogFileName
+    * ApiLogFileSize
+    * ApiLogBackupCount
+    * ApiDebug 
+  * Transcoder parameters:
+    * TranscoderSourceFolder
+    * .....
+  * install-script:
+    * copy settings.json to /media/usbdata/config
+    * modify settings
+      * ApiDebug = False
+      * ApiLogFileName = /media/usbdata/config/api.log
+  * rc.local
+   * start API-controller
+   * parameter for localtion of settings
+
   
