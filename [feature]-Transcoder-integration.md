@@ -29,7 +29,7 @@ Integrate [Transcoder](https://github.com/markbaaijens/transcoder) into RP Music
 `#52 6    1 * *   root    rm /var/log/transcoder.log # Remove log every month`<br/>
 
 # API
-* view/change settings (/media/usbdata/config/system.json)
+* view/change settings (/media/usbdata/config/settings.json)
 * view logfile (realtime)
 
 # Usage
