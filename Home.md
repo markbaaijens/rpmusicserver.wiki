@@ -15,12 +15,12 @@
 * [feature] [new] option for installing transmission
   * [bug] transmission container is starting on Pi but nothing happens (no web-interface)
     * already checked: rights/ownership on data/config-folder, PUID/GUID = 0, existence on config-folder/file
-* [feature] [new] Install squeezelite
-  * config in config file /media/usbdata/config/settings.json
-  * API squeezelite configuration
 * [feature] disable mysqueezebox.com
 
 ## Optional
+* [feature] [new] Install squeezelite
+  * config in config file /media/usbdata/config/settings.json
+  * API squeezelite configuration
 * [feature] flexible mounting (webinterface/copy fstab => usbdisk, etc.)
 * [feature] (install-rp.sh) hostname ('raspberrypi' => 'rp')
 * [feature] (install-rp.sh) users:
