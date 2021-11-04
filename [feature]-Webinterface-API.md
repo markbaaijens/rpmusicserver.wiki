@@ -64,7 +64,7 @@ Provide a web-API where the user can monitor status of RP Music Server (using CL
 
 # Projects
 1. Finish research: provide working API in installed RP Music Server; merge code
-1. Show machine-info: hostname, IP address
+1. Show machine-info: hostname, IP address (testing)
 1. Show CPU and memory usage
 1. Show Status disks (usage + health)
 1. Show status docker images
