@@ -5,3 +5,7 @@ Provide a web-interface where the user can monitor status of RP Music Server (us
 # Technical
 Interface is adaptive to different form factors. App might be unnecessary.
 
+# Discussion
+* [Bootstrap vs Material Design](https://uxplanet.org/material-ui-vs-bootstrap-a-detailed-comparison-8fc9151db5ed)
+* Angular vs Vue.js
+
