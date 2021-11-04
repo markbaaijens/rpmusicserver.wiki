@@ -11,12 +11,12 @@ Integrate [Transcoder](https://github.com/markbaaijens/transcoder) into RP Music
 * [install-rp.sh] install transcoder executable<br/>
 `wget https://raw.githubusercontent.com/markbaaijens/transcoder/master/transcoder.py -O /usr/local/bin/transcoder.py -q`<br>
 `chmod +x /usr/local/bin/transcoder.py`
-* [install-rp.sh] create settings-file /media/usbdata/config/transcoder/settings.json<br/>
-`music_root_lossless= # Source folder containing lossless (flac) files`<br/>
-`music_root_ogg= # If NO folder is given, no transcoding to ogg`<br/>
-`music_root_mp3=  # If NO folder is given, no transcoding to mp3`<br/>
-`ogg_quality= # If NO value is given, value comes from default of transcoder = 1`<br/>
-`mp3_quality= # If NO value is given, value comes from default of transcoder = 128`<br/>
+* [install-rp.sh] extend settings-file /media/usbdata/config/settings.json<br/>
+`TranscoderMusicRootLossless= # Source folder containing lossless (flac) files`<br/>
+`TranscoderMusicRootOgg= # If NO folder is given, no transcoding to ogg`<br/>
+`TranscoderMusicRootMp3=  # If NO folder is given, no transcoding to mp3`<br/>
+`TranscoderOggQuality= # If NO value is given, value comes from default of transcoder = 1`<br/>
+`TranscoderMp3Quality= # If NO value is given, value comes from default of transcoder = 128`<br/>
 * [install-rp.sh] create bash script /usr/local/bin/transcode
   * stored in rpmusicserver/files/system
   * script reads from /media/usbdata/config/transcoder/settings.json and compiles the command on the fly
@@ -45,7 +45,7 @@ Modify /media/usbdata/config/transcoder/settings.json; first by hand, later by a
 # Projects
 1. [install-rp.sh] install packages (see transcoder readme)<br/>
 1. [install-rp.sh] install transcoder executable<br/>
-1. [install-rp.sh] create settings-file /media/usbdata/config/transcoder/settings.json<br/>
+1. [install-rp.sh] extend settings-file /media/usbdata/config/settings.json<br/>
 1. [install-rp.sh] create bash script /usr/local/bin/transcode
 1. [API] * view/change settings (/media/usbdata/config/system.json)<br/>
 1. [API] * view logfile (realtime)<br/>
