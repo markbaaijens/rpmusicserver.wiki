@@ -14,4 +14,5 @@ User should be able to do a backup
 # API
 * start backup (+ sync)
 * monitor progress (realtime)
+* show status and health (like usbdata)
 
