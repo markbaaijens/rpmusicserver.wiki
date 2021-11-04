@@ -17,6 +17,8 @@ Provide a web-API where the user can monitor status of RP Music Server (using CL
 
 
 # Implementation
+* architecture: web-service (back-end/headless) & web-server (front-end)
+  * app is optional (but might be fun to build)
 * log all calls
 * all returned data in the form of json
 
@@ -29,10 +31,6 @@ Provide a web-API where the user can monitor status of RP Music Server (using CL
 * transcoder 
   * settings (/media/usbdata/config/system.json)
   * view logfile (realtime)
-
-# Technical
-* architecture: web-service (back-end/headless) & web-server (front-end)
-  * app is optional (but might be fun to build)
 
 # Research
 * (branch research-web-interface)
