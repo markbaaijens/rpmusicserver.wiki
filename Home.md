@@ -1,6 +1,6 @@
 # Revision history
-* Sprint 1: first production version (Samba + LMS)
-  * Scripts for basic installation finished
+* ~~Sprint 1: first production version (Samba + LMS)~~
+  * ~~Scripts for basic installation finished~~
 * Sprint 2: update & remote control by API/curl
   * [feature] [approved] [Update command](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Update-command) - for inline updating
   * [feature] [new] [Webinterface API](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Webinterface-API)
