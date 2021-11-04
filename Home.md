@@ -1,13 +1,12 @@
 # Revision history
 * Sprint 1: first production version (Samba + LMS)
-  * testing:
-    * integration tests
-    * get script(s) running on Debora's 'Frankenstein' laptop (burn-image.sh and format-usbdisk.sh)
+  * Scripts for basic installation finished
 * Sprint 2: update & remote control by API/curl
   * [feature] [approved] [Update command](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Update-command) - for inline updating
   * [feature] [new] [Webinterface API](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Webinterface-API)
 
 # Backlog
+* [bug] [new] get script(s) running on Debora's 'Frankenstein' laptop (burn-image.sh and format-usbdisk.sh)
 * [feature] [approved*] [Transcoder integration](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Transcoder-integration) - settings by cli
 * [feature] [approved*] [Better logfile management](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Better-logfile-management)
 * [feature] [new] [Backup](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Backup)
