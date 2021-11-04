@@ -12,7 +12,10 @@ Provide a web-API where the user can monitor status of RP Music Server (using CL
 * reboot server
 * status docker images
 * update-command
+
+# Implementation
 * log all calls
+* all returned data in the form of json
 
 ## To be done when subsequent features are realised
 * squeezelite configuration ?
