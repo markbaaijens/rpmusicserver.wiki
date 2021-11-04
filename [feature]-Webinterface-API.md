@@ -61,9 +61,6 @@ Provide a web-API where the user can monitor status of RP Music Server (using CL
 1. Show machine-info: hostname, IP address
 1. Show CPU and memory usage
 1. Status disks (usage + health)
-  * data- + backup-disk
-  * usage: df -h /dev/xxx
-  * health: sudo apt install smartmontools => smartcl /dev/xxx
 1. Issue power off server
 1. Issue reboot server
 1. Show status docker images
