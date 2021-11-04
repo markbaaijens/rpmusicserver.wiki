@@ -47,8 +47,9 @@ Modify /media/usbdata/config/transcoder/settings.json; first by hand, later by a
 1. [install-rp.sh] install transcoder executable<br/>
 1. [install-rp.sh] extend settings-file /media/usbdata/config/settings.json<br/>
 1. [install-rp.sh] create bash script /usr/local/bin/transcode
-1. [API] * view/change settings (/media/usbdata/config/system.json)<br/>
-1. [API] * view logfile (realtime)<br/>
+1. [API] view settings (/media/usbdata/config/system.json)<br/>
+1. [API] change settings (/media/usbdata/config/system.json)<br/>
+1. [API] view logfile (realtime)<br/>
 
 
 
