@@ -38,7 +38,6 @@ Provide a web-API where the user can monitor status of RP Music Server (using CL
 * code does already return MachineInfo by curl
 
 ## Todo
-* find out how to install and start
 * start API-controller as sudo => pip3 must install globally!
 * settings by settings.json
   * rename api-settings.json to settings.json
