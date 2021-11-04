@@ -28,46 +28,5 @@
   * create user 'user'(+ password)
   * change root-password
 
-
-# Questions and decisions
-
-* OS: raspian or ubuntu? => Raspian OS Lite (headless)
-* is ssh present in a fresh install of raspian? => yes
-  * however it must be activated with raspi-config (see below for automatic enabling before boot)
-* enable SSH before boot? => yes
-  * put a file 'ssh' into the boot-partion)
-  * https://www.raspberrypi.org/forums/viewtopic.php?t=129727
-* mount through fstab of rc.local? => fstab
-* fixed ip-adres? => no 
-  * access by hostname: samba => 'smb://raspberrypi', web-access => raspberrypi:9000, etc.
-* swap-file? => no
-* install by install-rp script when root password is not yet configured? => yes 
-  * standard user/password in Raspian = pi/raspberry
-* docker installation by standard repo? => yes
-* config rp via raspi-config? => yes 
-  * see activation ssh before boot
-* backup? => yes (by web-interface)
-  * control by webinterface
-* create our own image? => no
-  * scripts are easy peasy
-* issue apt upgrade in crontab? => yes
-* use predefined folder public/Muziek? => yes
-* must public/Downloads be created manually or is this done by transmission? => no
-  * folder IS created by transmission, but rights set that only the docker container has write permission
-* enable wifi before boot? => no
-  * https://www.raspberrypi-spy.co.uk/2017/04/manually-setting-up-pi-wifi-using-wpa_supplicant-conf/
-* install extra packages? => no
-  * present in Raspian OS Lite: htop, nano
-* how to enable rc.local in Raspian? solved
-  * chmod +x /etc/rc.local
-* skip upgrade in install-script? => yes
-  * this takes a long time; eventually, upgrade will be done through crontab
-* how to enable/disable plugins by server-prefs? =? solved
-  * removing the plugin-prefs is not enough
-  * /prefs/plugin/state.prefs
-* which LMS-plugins? => solved
-  * AutoRescan
-  * Scheduled rescan (at 2:00 am)
-  * Radio
-  * Material Skin
-
+# Info
+* [Questions and decisions](https://github.com/markbaaijens/rpmusicserver/wiki/Questions-and-decisions)
