@@ -71,7 +71,7 @@ Provide a web-API where the user can monitor status of RP Music Server (using CL
 1. Show CPU and memory usage: /api/ShowResourceInfo
 1. Show status disks (usage + health): /api/ShowDiskInfo
 1. Show all running docker containers: /api/ShowDockerInfo
-1. Show install info: /api/ShowInstallInfo
+1. Show installation info: /api/ShowInstallationInfo
 1. Command to power off server: /api/PowerOffServer
 1. Command to reboot server: /api/RebootServer
 1. Command to update-command: /api/UpdateServer
