@@ -5,6 +5,10 @@ Provide a web-API where the user can monitor status of RP Music Server (using CL
 * info:
   * show machine-info: hostname, IP address
   * show CPU and memory usage
+    * all processors cpu
+    * memory
+    * swap
+    * first 10 processes
   * show status disks (usage + health)
     * data- + backup-disk
     * usage: df -h /dev/xxx
@@ -14,7 +18,6 @@ Provide a web-API where the user can monitor status of RP Music Server (using CL
   * update-command
   * power off server
   * reboot server
-
 
 # Implementation
 * architecture: web-service (back-end/headless) & web-server (front-end)
