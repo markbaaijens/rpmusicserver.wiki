@@ -7,5 +7,8 @@ Interface is adaptive to different form factors. App might be unnecessary.
 
 # Discussion
 * [Bootstrap vs Material Design](https://uxplanet.org/material-ui-vs-bootstrap-a-detailed-comparison-8fc9151db5ed)
+  * Both: ideal for building responsive websites
+  * Bootstrap: rapid developement, but quite heavy on resources
+  * Material Design: not so easy to use, light on resources
 * Angular vs Vue.js
 
