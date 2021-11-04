@@ -10,7 +10,7 @@ Provide a web-API where the user can monitor status of RP Music Server (using CL
   * health: sudo apt install smartmontools => smartcl /dev/xxx
 * power off server
 * reboot server
-* status/control docker images
+* status docker images
 * update-command
 * log all calls
 
@@ -24,7 +24,6 @@ Provide a web-API where the user can monitor status of RP Music Server (using CL
   * settings (/media/usbdata/config/system.json)
   * view logfile (realtime)
 
-
 # Technical
 * architecture: web-service (back-end/headless) & web-server (front-end)
   * app is optional (but might be fun to build)
@@ -35,6 +34,7 @@ Provide a web-API where the user can monitor status of RP Music Server (using CL
 
 ## Todo
 * start API-controller as sudo => pip3 must install globally!
+* log all calls
 * settings by settings.json
   * rename api-settings.json to settings.json
   * each settingname has a pretext: Api, Transcoder, etc.
@@ -55,5 +55,19 @@ Provide a web-API where the user can monitor status of RP Music Server (using CL
 * rc.local
   * start API-controller
   * parameter for location of settings
+
+# Projects
+1. Finish research: provide working API in installed RP Music Server; merge code
+1. Show machine-info: hostname, IP address
+1. Show CPU and memory usage
+1. Status disks (usage + health)
+  * data- + backup-disk
+  * usage: df -h /dev/xxx
+  * health: sudo apt install smartmontools => smartcl /dev/xxx
+1. Issue power off server
+1. Issue reboot server
+1. Show status docker images
+1. Issue update-command
+
 
   
