@@ -2,16 +2,19 @@
 Provide a web-API where the user can monitor status of RP Music Server (using CLI), like disks health and usage and activate certain actions like shutdown, reboot or update software.
 
 # Functions
-* show machine-info: hostname, IP address
-* show CPU and memory usage
-* status disks (usage + health)
-  * data- + backup-disk
-  * usage: df -h /dev/xxx
-  * health: sudo apt install smartmontools => smartcl /dev/xxx
-* power off server
-* reboot server
-* status docker images
-* update-command
+* info:
+  * show machine-info: hostname, IP address
+  * show CPU and memory usage
+  * show status disks (usage + health)
+    * data- + backup-disk
+    * usage: df -h /dev/xxx
+    * health: sudo apt install smartmontools => smartcl /dev/xxx
+  * show status docker images
+* commands: 
+  * update-command
+  * power off server
+  * reboot server
+
 
 # Implementation
 * log all calls
@@ -63,11 +66,11 @@ Provide a web-API where the user can monitor status of RP Music Server (using CL
 1. Finish research: provide working API in installed RP Music Server; merge code
 1. Show machine-info: hostname, IP address
 1. Show CPU and memory usage
-1. Status disks (usage + health)
-1. Issue power off server
-1. Issue reboot server
+1. Show Status disks (usage + health)
 1. Show status docker images
-1. Issue update-command
+1. Command to power off server
+1. Command to reboot server
+1. Command to update-command
 
 
   
