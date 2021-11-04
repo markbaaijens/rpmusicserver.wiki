@@ -27,6 +27,9 @@
   * delete obsolete users like ubuntu, pi, etc.
   * create user 'user'(+ password)
   * change root-password
+* [feature] Extra settings
+  * API: modify IP address (raspi-config); stored in /media/usbdata/config/settings.json
+  * API: modify wifi settings (raspi-config); stored in /media/usbdata/config/settings.json
 
 # Info
 * [Questions and decisions](https://github.com/markbaaijens/rpmusicserver/wiki/Questions-and-decisions)
