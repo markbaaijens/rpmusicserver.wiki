@@ -15,6 +15,7 @@ Provide a web-API where the user can monitor status of RP Music Server (using CL
     * health: sudo apt install smartmontools => smartcl /dev/xxx
   * show all running docker containers
   * show install info
+    * CurrentVersion in revision.json
     * date/time of controller.py
 * commands: 
   * update-command
