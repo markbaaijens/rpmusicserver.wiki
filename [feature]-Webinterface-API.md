@@ -57,7 +57,7 @@ Provide a web-API where the user can monitor status of RP Music Server (using CL
       * ApiDebug = False
       * ApiLogFileName = /media/usbdata/config/api.log
   * rc.local
-   * start API-controller
-   * parameter for localtion of settings
+    * start API-controller
+    * parameter for location of settings
 
   
