@@ -11,6 +11,7 @@ Interface is adaptive to different form factors. App might be unnecessary.
   * Bootstrap: rapid developement, but quite heavy on resources
   * Material Design: not so easy to use, light on resources
 * Angular vs Vue.js vs Flask
+  * [Angular vs Vue](https://www.ideamotive.co/blog/vue-vs-angular-what-will-be-better-for-your-front-end)
   * Flask: easy to use (can be combined with Bootstrap)
 * Using [Fontawesome](https://fontawesome.com/)
   * flask-fontawesome
