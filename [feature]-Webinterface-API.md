@@ -46,6 +46,7 @@ Provide a web-API where the user can monitor status of RP Music Server (using CL
 * use standalone-server https://flask.palletsprojects.com/en/2.0.x/deploying/wsgi-standalone/#gunicorn
 
 # Projects
+(all functions must have an automated test)
 1. Finish research: provide working API in installed RP Music Server; merge code
 1. Show machine-info: hostname, IP address (testing): /api/ShowMachineInfo
 1. Show CPU and memory usage: /api/ShowResourceInfo
