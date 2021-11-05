@@ -11,17 +11,18 @@ Integrate [Transcoder](https://github.com/markbaaijens/transcoder) into RP Music
 * [install-rp.sh] install transcoder executable<br/>
 `wget https://raw.githubusercontent.com/markbaaijens/transcoder/master/transcoder.py -O /usr/local/bin/transcoder.py -q`<br>
 `chmod +x /usr/local/bin/transcoder.py`
-* [install-rp.sh] extend settings-file /media/usbdata/config/settings.json<br/>
-`TranscoderSourceFolder # Source folder containing lossless (flac) files`<br/>
-`TranscoderOggFolder # If NO folder is given, no transcoding to ogg`<br/>
-`TranscoderMP3Folder  # If NO folder is given, no transcoding to mp3`<br/>
-`TranscoderOggQuality # If NO value is given, value comes from default of transcoder = 1`<br/>
-`TranscoderMp3Quality # If NO value is given, value comes from default of transcoder = 128`<br/>
+* [install-rp.sh] extend settings-file /media/usbdata/config/transcoder.json<br/>
+`sourcefolder = "" # Source folder containing lossless (flac) files`<br/>
+`logfolder = /media/usbdata/config`
+`oggfolder = "" # If NO folder is given, no transcoding to ogg`<br/>
+`mp3folder = "" # If NO folder is given, no transcoding to mp3`<br/>
+`oggquality = 0 # If NO value is given, value comes from default of transcoder = 1`<br/>
+`mp3bitrate = 0 # If NO value is given, value comes from default of transcoder = 128`<br/>
 * [install-rp.sh] create bash script /usr/local/bin/transcode
   * stored in rpmusicserver/files/system
   * script reads from /media/usbdata/config/transcoder/settings.json and compiles the command on the fly
   * content (sample code)<br/>
-`python3 /usr/local/bin/transcoder.py $music_root_lossless --oggfolder $root_ogg --logfolder /var/log`<br/>
+`python3 /usr/local/bin/transcoder.py --settingsfile /media/usbdata/config/transcoder.json`<br/>
 `chmod 777 $music_root_mp3/* -R -f`<br/>
 `chmod 777 $music_root_ogg/* -R -f`<br/>
 * [install-rp.sh] create entries in /etc/crontab<br/>
@@ -29,7 +30,7 @@ Integrate [Transcoder](https://github.com/markbaaijens/transcoder) into RP Music
 `#52 6    1 * *   root    rm /var/log/transcoder.log # Remove log every month`<br/>
 
 # API
-* view/change settings (/media/usbdata/config/settings.json)
+* view/change settings (/media/usbdata/config/transcoder.json)
 * view logfile (realtime)
 
 # Usage
