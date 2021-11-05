@@ -43,10 +43,6 @@ Provide a web-API where the user can monitor status of RP Music Server (using CL
 * code does already return MachineInfo by curl
 
 ## Todo
-* install-script:
-  * modify settings
-    * ApiDebug = False
-    * ApiLogFileName = /media/usbdata/config/api.log
 * use standalone-server https://flask.palletsprojects.com/en/2.0.x/deploying/wsgi-standalone/#gunicorn
 
 # Projects
@@ -59,6 +55,13 @@ Provide a web-API where the user can monitor status of RP Music Server (using CL
 1. Command to power off server: /api/PowerOffServer
 1. Command to reboot server: /api/RebootServer
 1. Command to update-command: /api/UpdateServer
+
+Ad 1. 
+* webserver is installed and configured by install-script
+* webserver is started at boot
+* all calls are logged
+* command 'curl localhost:5000/' returns: { "name": "rpmusicserver-api" }
+
 
 
   
