@@ -48,6 +48,7 @@ Provide a web-API where the user can monitor status of RP Music Server (using CL
 # Projects
 (all functions must have an automated test)
 1. Finish research: provide working API in installed RP Music Server; merge code
+1. Create a test-framework, based on bash & curl (see transcoder for inspiration)
 1. Show machine-info: hostname, IP address (testing): /api/ShowMachineInfo
 1. Show CPU and memory usage: /api/ShowResourceInfo
 1. Show status disks (usage + health): /api/ShowDiskInfo
