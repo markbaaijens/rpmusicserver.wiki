@@ -34,7 +34,7 @@ Integrate [Transcoder](https://github.com/markbaaijens/transcoder) into RP Music
 * view logfile (realtime)
 
 # Usage
-Modify /media/usbdata/config/transcoder/settings.json; first by hand, later by a web-interface. If no value for music_root_lossless and either music_root_ogg or music_root_mp3 is given, Transcoder does nothing. Quality-levels are optional: if no values are given, Transcoder resorts to its own defaults.
+Modify /media/usbdata/config/transcoder/transcoder.json; first by hand, later by a web-interface. If no value for sourcefolder and either oggfolder or mp3folder is given, Transcoder does nothing. Quality-levels are optional: if no values are given, Transcoder resorts to its own defaults.
 
 # Discussion
 * use .json or .sh as the settings file?
@@ -46,10 +46,11 @@ Modify /media/usbdata/config/transcoder/settings.json; first by hand, later by a
 # Projects
 1. [install-rp.sh] install packages (see transcoder readme)<br/>
 1. [install-rp.sh] install transcoder executable<br/>
-1. [install-rp.sh] extend settings-file /media/usbdata/config/settings.json<br/>
-1. [install-rp.sh] create bash script /usr/local/bin/transcode (makes use of settings.json)
-1. [API] view settings (/media/usbdata/config/system.json)<br/>
-1. [API] change settings (/media/usbdata/config/system.json)<br/>
+1. [install-rp.sh] extend settings-file /media/usbdata/config/transcoder.json<br/>
+1. [install-rp.sh] create bash script /usr/local/bin/transcode (makes use of transcoder.json)
+1. [install-rp.sh] extend /etc/crontab
+1. [API] view settings (/media/usbdata/config/transcoder.json)<br/>
+1. [API] change settings (/media/usbdata/config/transcoder.json)<br/>
 1. [API] view logfile (realtime)<br/>
 
 
