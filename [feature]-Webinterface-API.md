@@ -43,28 +43,12 @@ Provide a web-API where the user can monitor status of RP Music Server (using CL
 * code does already return MachineInfo by curl
 
 ## Todo
-* start API-controller as sudo => pip3 must install globally!
-* log all calls
-* settings by settings.json
-  * rename api-settings.json to settings.json
-  * each settingname has a pretext: Api, Transcoder, etc.
-  * API parameters:
-    * ApiLogFileName
-    * ApiLogFileSize
-    * ApiLogBackupCount
-    * ApiDebug 
-  * Transcoder parameters:
-    * TranscoderSourceFolder
-    * .....
 * install-script:
-  * copy settings.json to /media/usbdata/config
   * modify settings
     * ApiDebug = False
     * ApiLogFileName = /media/usbdata/config/api.log
   * copy web-interface/api  => /usr/local/bin/rpmusicserver/web-interface
-* rc.local
-  * start API-controller
-  * parameter for location of settings
+* use standalone-server https://flask.palletsprojects.com/en/2.0.x/deploying/wsgi-standalone/#gunicorn
 
 # Projects
 1. Finish research: provide working API in installed RP Music Server; merge code
