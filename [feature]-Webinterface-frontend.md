@@ -15,4 +15,5 @@ Interface is adaptive to different form factors. App might be unnecessary.
   * Flask: easy to use (can be combined with Bootstrap)
 * Using [Fontawesome](https://fontawesome.com/)
   * flask-fontawesome
+* https://testdriven.io/blog/developing-a-single-page-app-with-flask-and-vuejs/
 
