@@ -47,7 +47,6 @@ Provide a web-API where the user can monitor status of RP Music Server (using CL
   * modify settings
     * ApiDebug = False
     * ApiLogFileName = /media/usbdata/config/api.log
-  * copy web-interface/api  => /usr/local/bin/rpmusicserver/web-interface
 * use standalone-server https://flask.palletsprojects.com/en/2.0.x/deploying/wsgi-standalone/#gunicorn
 
 # Projects
