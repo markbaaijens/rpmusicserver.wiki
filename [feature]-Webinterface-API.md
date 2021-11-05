@@ -46,17 +46,16 @@ Provide a web-API where the user can monitor status of RP Music Server (using CL
 * use standalone-server https://flask.palletsprojects.com/en/2.0.x/deploying/wsgi-standalone/#gunicorn
 
 # Projects
-(all functions must have an automated test)
 1. Finish research: provide working API in installed RP Music Server; merge code
 1. Create a test-framework, based on bash & curl (see transcoder for inspiration)
-1. Show machine-info: hostname, IP address (testing): /api/ShowMachineInfo
-1. Show CPU and memory usage: /api/ShowResourceInfo
-1. Show status disks (usage + health): /api/ShowDiskInfo
-1. Show all running docker containers: /api/ShowDockerInfo
-1. Show installation info: /api/ShowInstallationInfo
-1. Command to power off server: /api/PowerOffServer
-1. Command to reboot server: /api/RebootServer
-1. Command to update-command: /api/UpdateServer
+1. Show machine-info: hostname, IP address (testing): /api/ShowMachineInfo + test
+1. Show CPU and memory usage: /api/ShowResourceInfo + test
+1. Show status disks (usage + health): /api/ShowDiskInfo + test
+1. Show all running docker containers: /api/ShowDockerInfo + test
+1. Show installation info: /api/ShowInstallationInfo + test
+1. Command to power off server: /api/PowerOffServer + test
+1. Command to reboot server: /api/RebootServer + test
+1. Command to update-command: /api/UpdateServer + test
 
 Ad 1. 
 * webserver is installed and configured by install-script
