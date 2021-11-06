@@ -5,6 +5,7 @@
   * [feature] [approved] [Update command](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Update-command) - for inline updating
   * [feature] [approved*] [Webinterface API](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Webinterface-API)
   * [bug] [new] get script(s) running on Debora's 'Frankenstein' laptop (burn-image.sh and format-usbdisk.sh)
+  * [feature] [new] (install-rp.sh) hostname ('raspberrypi' => 'rpms')
 
 # Backlog
 * [feature] [approved*] [Transcoder integration](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Transcoder-integration) - settings by cli
@@ -23,7 +24,6 @@
   * config in config file /media/usbdata/config/settings.json
   * API squeezelite configuration
 * [feature] flexible mounting (webinterface/copy fstab => usbdisk, etc.)
-* [feature] (install-rp.sh) hostname ('raspberrypi' => 'rp')
 * [feature] (install-rp.sh) users:
   * delete obsolete users like ubuntu, pi, etc.
   * create user 'user'(+ password)
