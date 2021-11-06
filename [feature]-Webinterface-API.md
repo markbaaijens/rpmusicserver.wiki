@@ -65,7 +65,7 @@ Ad 1.
 * webserver is installed and configured by install-script
 * webserver is started at boot
 * all calls are logged
-* command 'curl localhost:5000/' returns: { "name": "rpmusicserver-api" }
+* command `curl localhost:5000` returns: `{ "name": "rpmusicserver-api" }`
 
 
 
