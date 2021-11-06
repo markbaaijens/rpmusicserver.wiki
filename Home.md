@@ -1,11 +1,16 @@
 # Revision history
-* ~~Version 1: first production version (Samba + LMS)~~
+* ~~Version 1.0: first production version (Samba + LMS)~~
   * ~~Scripts for basic installation finished~~
-* Version 2: update & remote control by API/curl
+* Version 2.0: update & remote control by API/curl
   * [feature] [approved] [Update command](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Update-command) - for inline updating
   * [feature] [approved*] [Webinterface API](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Webinterface-API)
   * [bug] [new] get script(s) running on Debora's 'Frankenstein' laptop (burn-image.sh and format-usbdisk.sh)
   * [feature] [new] (install-rp.sh) hostname ('raspberrypi' => 'rpms')
+
+## How to add a version tag
+* `git tag v2.0`
+* `git push origin v2.0`
+* `git tag # Show all tags`
 
 # Backlog
 * [feature] [approved*] [Transcoder integration](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Transcoder-integration) - settings by cli
