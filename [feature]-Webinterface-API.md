@@ -13,6 +13,8 @@ Provide a web-API where the user can monitor status of RP Music Server (using CL
     * system, data- + backup-disk
     * usage: df -h /dev/xxx
     * health: sudo apt install smartmontools => smartcl /dev/xxx
+    * first 10 processes, sorted by CPU usage
+![top command](https://www.booleanworld.com/wp-content/uploads/2017/09/top1.png?ezimgfmt=ng:webp/ngcb20)
   * show all running docker containers
   * show install info
     * CurrentVersion in revision.json
@@ -21,6 +23,8 @@ Provide a web-API where the user can monitor status of RP Music Server (using CL
   * update-command
   * power off server
   * reboot server
+
+
 
 # Implementation
 * architecture: web-service (back-end/headless) & web-server (front-end)
