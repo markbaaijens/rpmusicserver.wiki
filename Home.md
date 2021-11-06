@@ -1,7 +1,7 @@
 # Revision history
-* ~~Sprint 1: first production version (Samba + LMS)~~
+* ~~Version 1: first production version (Samba + LMS)~~
   * ~~Scripts for basic installation finished~~
-* Sprint 2: update & remote control by API/curl
+* Version 2: update & remote control by API/curl
   * [feature] [approved] [Update command](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Update-command) - for inline updating
   * [feature] [approved*] [Webinterface API](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Webinterface-API)
   * [bug] [new] get script(s) running on Debora's 'Frankenstein' laptop (burn-image.sh and format-usbdisk.sh)
