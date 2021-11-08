@@ -3,9 +3,9 @@
   * ~~[feature] Scripts for basic installation~~
 * [1.1] update & remote control by API/curl
   * [feature] [approved] [Update command](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Update-command) - for inline updating
+  * [feature] [new] (install-rp.sh) hostname ('raspberrypi' => 'rpms')
   * [feature] [approved*] [Webinterface API](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Webinterface-API)
   * [bug] [new] get script(s) running on Debora's 'Frankenstein' laptop (burn-image.sh and format-usbdisk.sh)
-  * [feature] [new] (install-rp.sh) hostname ('raspberrypi' => 'rpms')
 
 ## How to add a version tag
 * `git tag v2.0`
