@@ -70,7 +70,7 @@ Provide a web-API where the user can monitor status of RP Music Server (using CL
 1. [Show all running docker containers: /api/GetDockerInfo + test](https://github.com/markbaaijens/rpmusicserver/projects/11)
 1. [Command to power off server: /api/DoPowerOffServer + test](https://github.com/markbaaijens/rpmusicserver/projects/12)
 1. [Command to reboot server: /api/DoRebootServer + test](https://github.com/markbaaijens/rpmusicserver/projects/13)
-1. [Command to update-command: /api/DoUpdateServer + test](https://github.com/markbaaijens/rpmusicserver/projects/9)
+1. [Command to update-command: /api/DoUpdateServer + test](https://github.com/markbaaijens/rpmusicserver/projects/14)
 
 Ad 1. 
 * webserver is installed and configured by install-script
