@@ -1,0 +1,1 @@
+During installatien, hostname must be changed from `raspberrypi` to `rpms`
