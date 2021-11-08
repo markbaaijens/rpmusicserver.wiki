@@ -62,7 +62,7 @@ Provide a web-API where the user can monitor status of RP Music Server (using CL
 1. Create a test-framework, based on bash & curl (see transcoder for inspiration)
 1. Show machine-info: hostname, IP address (testing): /api/GetMachineInfo + test
 1. Show CPU and memory usage: /api/GetResourceInfo + test
-1. Show LMS server info: /api/GetLmsServerInfo + test
+1. Show LMS server info: /api/GetLMSServerInfo + test
 1. Show list of players: /api/GetPlayerList + test
 1. Show status disks (usage + health): /api/GetDiskInfo + test
 1. Show all running docker containers: /api/GetDockerInfo + test
