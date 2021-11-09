@@ -1,4 +1,4 @@
-[Feature status tags](https://github.com/markbaaijens/rpmusicserver/wiki/%5Binfo%5D-Feature-status-tags) | [Tagging in git for versioning](https://github.com/markbaaijens/rpmusicserver/wiki/%5Binfo%5D-Tagging-in-git)
+[Feature status tags](https://github.com/markbaaijens/rpmusicserver/wiki/%5Binfo%5D-Feature-status-tags) | [Tagging in git for versioning](https://github.com/markbaaijens/rpmusicserver/wiki/%5Binfo%5D-Tagging-in-git) | [Questions and decisions](https://github.com/markbaaijens/rpmusicserver/wiki/%5Binfo%5D-Tagging)
 
 # Revision history (see revision.json)
 
@@ -34,5 +34,3 @@
   * API: modify IP address (raspi-config); stored in /media/usbdata/config/settings.json
   * API: modify wifi settings (raspi-config); stored in /media/usbdata/config/settings.json
 
-# Info
-* [Questions and decisions](https://github.com/markbaaijens/rpmusicserver/wiki/%5Binfo%5D-Tagging)
