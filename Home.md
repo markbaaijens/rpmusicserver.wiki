@@ -8,7 +8,7 @@
 ## [1.1] Update & remote control by API/curl
 * [feature] [approved] [Update command](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Update-command) - for inline updating
 * [infrastructure] Move from `master` to `develop` as the default branche; merge branch `research-web-interface`
-* [feature] [approved] [Change installation defaults](https://github.com/markbaaijens/rpmusicserver/wiki/Feature%5D-Change-installation-defaults)
+* [feature] [approved] [Change installation defaults](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Change-installation-defaults)
 * [feature] [approved] [Webinterface API](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Webinterface-API)
 * [bug] [approved] [Get script(s) running on Debora's 'Frankenstein' laptop](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bbug%5D-Get-script(s)-running-on-Debora's-'Frankenstein'-laptop)
 
