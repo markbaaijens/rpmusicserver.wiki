@@ -3,7 +3,7 @@
 # Revision history 
 (see [revision.json](https://github.com/markbaaijens/rpmusicserver/blob/8d5bc50eaacc217fa1c582844b7fdae27623c9a3/revision.json))
 
-## [1.0] first production version (Samba + LMS) - Done
+## [1.0] first production version (Samba + LMS) - Current
 * ~~[feature] Scripts for basic installation~~
 ## [1.1] update & remote control by API/curl
 * [feature] [approved] [Update command](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Update-command) - for inline updating
