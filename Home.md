@@ -9,6 +9,11 @@
 * [bug] [approved] [Get script(s) running on Debora's 'Frankenstein' laptop](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bbug%5D-Get-script(s)-running-on-Debora's-'Frankenstein'-laptop)
 
 ## Info
+* Tags:
+  * [new]
+  * [approved*]
+  * [approved]
+  * [committed]
 * [Tagging](https://github.com/markbaaijens/rpmusicserver/wiki/%5Binfo%5D-Tagging-in-git)
 
 # Backlog
