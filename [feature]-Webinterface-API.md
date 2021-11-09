@@ -1,7 +1,7 @@
 [Projects](https://github.com/markbaaijens/rpmusicserver/projects?query=%5BWebinterface+API%5D+sort%3Acreated-asc)
 
 # Description
-Provide a web-API where the user can monitor status of RP Music Server (using CLI), like disks health and usage and activate certain actions like shutdown, reboot or update software.
+Provide a web-API where the user can monitor status of RP Music Server (using curl), like disks health and usage and activate certain actions like shutdown, reboot or update software.
 
 # Functions
 * info:
