@@ -1,3 +1,5 @@
+[Projects](https://github.com/markbaaijens/rpmusicserver/projects?query=%5BUpdate+command%5D+)
+
 # Description
 Pulls the new code and installs it (just like a fresh install)
 
@@ -18,6 +20,3 @@ A subset of these commands must be given to a (single) bash command.
   * browser
 * all scripts, especially install-rp.sh must be idem-potent
 
-# Projects
-
-[Link](https://github.com/markbaaijens/rpmusicserver/projects?query=%5BUpdate+command%5D+)
