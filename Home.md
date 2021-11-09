@@ -1,3 +1,5 @@
+[Feature status tags](https://github.com/markbaaijens/rpmusicserver/wiki/%5Binfo%5D-Feature-status-tags) | [Tagging in git for versioning](https://github.com/markbaaijens/rpmusicserver/wiki/%5Binfo%5D-Tagging-in-git)
+
 # Revision history (see revision.json)
 
 ## [1.0] first production version (Samba + LMS) - Done
@@ -7,9 +9,6 @@
 * [feature] [approved] [Change installation defaults](https://github.com/markbaaijens/rpmusicserver/wiki/Feature%5D-Change-installation-defaults)
 * [feature] [approved] [Webinterface API](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Webinterface-API)
 * [bug] [approved] [Get script(s) running on Debora's 'Frankenstein' laptop](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bbug%5D-Get-script(s)-running-on-Debora's-'Frankenstein'-laptop)
-
-## Info
-* [Tagging in git for versioning](https://github.com/markbaaijens/rpmusicserver/wiki/%5Binfo%5D-Tagging-in-git)
 
 # Backlog
 * [feature] [approved*] [2.0] [Transcoder integration](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Transcoder-integration) - settings by cli
