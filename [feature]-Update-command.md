@@ -10,7 +10,7 @@ As we speak, the following commands are needed for installing RP Music server:<b
 A subset of these commands must be given to the command _updateserver_.
 
 # Implementation
-* driver is a single bash command (/usr/local/bin/updateserver); this serves a wrapper around install-rp.sh
+* driver is a single bash command (/usr/local/bin/updaterpms); this serves a wrapper around install-rp.sh
 * update is NOT automatic, so it must be done manually
 * issueing update by:
   * CLI/ssh
