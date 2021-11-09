@@ -4,4 +4,4 @@ During installation:
 * password of by must be changed from `raspberry` to `rpms`
 
 # Projects
-* [Change hostname](https://github.com/markbaaijens/rpmusicserver/projects/2)
+[link](https://github.com/markbaaijens/rpmusicserver/projects?query=%5BChange+installation+defaults%5D)
