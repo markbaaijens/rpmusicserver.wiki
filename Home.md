@@ -6,7 +6,7 @@
 * [feature] [approved] [Update command](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Update-command) - for inline updating
 * [feature] [approved] [Change hostname ('raspberrypi' => 'rpms')](https://github.com/markbaaijens/rpmusicserver/wiki/Feature%5D-Change-hostname-to-'rpms')
 * [feature] [approved] [Webinterface API](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Webinterface-API)
-* [bug] [approved] [Get script(s) running on Debora's 'Frankenstein' laptop](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bbug%5D-%5Bnew%5D-get-script(s)-running-on-Debora's-'Frankenstein'-laptop)
+* [bug] [approved] [Get script(s) running on Debora's 'Frankenstein' laptop](https://github.com/markbaaijens/rpmusicserver/projects/15)
 
 ## How to add a version tag
 * `git tag v2.0`
