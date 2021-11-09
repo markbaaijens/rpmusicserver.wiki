@@ -9,7 +9,7 @@
 * [bug] [approved] [Get script(s) running on Debora's 'Frankenstein' laptop](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bbug%5D-Get-script(s)-running-on-Debora's-'Frankenstein'-laptop)
 
 ## Info
-* Tags:
+* Status tags:
   * [new] Feature is not ready to be processed
   * [approved*] Feature can be processed; no linked projects
   * [approved] Feature can be processed; projects are linked
