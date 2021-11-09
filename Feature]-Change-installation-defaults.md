@@ -3,5 +3,5 @@
 # Description
 During installation:
 * hostname must be changed from `raspberrypi` to `rpms`
-* password of by must be changed from `raspberry` to `rpms`
+* password of user `Pi` must be changed from `raspberry` to `rpms`
 
