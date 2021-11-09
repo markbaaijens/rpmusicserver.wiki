@@ -8,10 +8,8 @@
 * [feature] [approved] [Webinterface API](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Webinterface-API)
 * [bug] [approved] [Get script(s) running on Debora's 'Frankenstein' laptop](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bbug%5D-Get-script(s)-running-on-Debora's-'Frankenstein'-laptop)
 
-## How to add a version tag
-* `git tag v2.0`
-* `git push origin v2.0`
-* `git tag # Show all tags`
+## Info
+* [Tagging](https://github.com/markbaaijens/rpmusicserver/wiki/%5Binfo%5D-Taggiing)
 
 # Backlog
 * [feature] [approved*] [2.0] [Transcoder integration](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Transcoder-integration) - settings by cli
@@ -39,4 +37,4 @@
   * API: modify wifi settings (raspi-config); stored in /media/usbdata/config/settings.json
 
 # Info
-* [Questions and decisions](https://github.com/markbaaijens/rpmusicserver/wiki/Questions-and-decisions)
+* [Questions and decisions](https://github.com/markbaaijens/rpmusicserver/wiki/%5Binfo%5D-Tagging)
