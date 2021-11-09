@@ -11,9 +11,9 @@ Integrate [Transcoder](https://github.com/markbaaijens/transcoder) into RP Music
 * [install-rp.sh] install transcoder executable<br/>
 `wget https://raw.githubusercontent.com/markbaaijens/transcoder/master/transcoder.py -O /usr/local/bin/transcoder.py -q`<br>
 `chmod +x /usr/local/bin/transcoder.py`
-* [install-rp.sh] extend settings-file /media/usbdata/config/transcoder.json<br/>
+* [install-rp.sh] use settings-file /media/usbdata/config/transcoder.json<br/>
 `sourcefolder = "" # Source folder containing lossless (flac) files`<br/>
-`logfolder = /media/usbdata/config`
+`logfolder = /media/usbdata/config`<br/>
 `oggfolder = "" # If NO folder is given, no transcoding to ogg`<br/>
 `mp3folder = "" # If NO folder is given, no transcoding to mp3`<br/>
 `oggquality = 0 # If NO value is given, value comes from default of transcoder = 1`<br/>
