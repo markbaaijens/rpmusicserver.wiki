@@ -14,7 +14,7 @@
   * [approved*] Feature can be processed; no linked projects
   * [approved] Feature can be processed; projects are linked
   * [committed] Feature is in progress
-* [Tagging](https://github.com/markbaaijens/rpmusicserver/wiki/%5Binfo%5D-Tagging-in-git)
+* [Tagging in git](https://github.com/markbaaijens/rpmusicserver/wiki/%5Binfo%5D-Tagging-in-git)
 
 # Backlog
 * [feature] [approved*] [2.0] [Transcoder integration](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Transcoder-integration) - settings by cli
