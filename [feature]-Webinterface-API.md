@@ -60,25 +60,4 @@ Provide a web-API where the user can monitor status of RP Music Server (using CL
 * use standalone-server https://flask.palletsprojects.com/en/2.0.x/deploying/wsgi-standalone/#gunicorn
 
 # Projects
-1. [Provide working API in installed RP Music Server; merge code from research-branch](https://github.com/markbaaijens/rpmusicserver/projects/3)
-1. [Create a test-framework, based on bash & curl (see transcoder for inspiration)](https://github.com/markbaaijens/rpmusicserver/projects/4)
-1. [Show machine-info: hostname, IP address (testing): /api/GetMachineInfo + test](https://github.com/markbaaijens/rpmusicserver/projects/5)
-1. [Show version-info: current version/history: /api/GetVersionInfo + test](https://github.com/markbaaijens/rpmusicserver/projects/6)
-1. [Show resources (CPU and memory usage): /api/GetResourceInfo + test](https://github.com/markbaaijens/rpmusicserver/projects/7)
-1. [Show LMS server info: /api/GetLMSServerInfo + test](https://github.com/markbaaijens/rpmusicserver/projects/8)
-1. [Show list of players: /api/GetPlayerList + test](https://github.com/markbaaijens/rpmusicserver/projects/9)
-1. [Show status disks (usage + health): /api/GetDiskInfo + test](https://github.com/markbaaijens/rpmusicserver/projects/10)
-1. [Show all running docker containers: /api/GetDockerInfo + test](https://github.com/markbaaijens/rpmusicserver/projects/11)
-1. [Command to power off server: /api/DoPowerOffServer + test](https://github.com/markbaaijens/rpmusicserver/projects/12)
-1. [Command to reboot server: /api/DoRebootServer + test](https://github.com/markbaaijens/rpmusicserver/projects/13)
-1. [Command to update-command: /api/DoUpdateServer + test](https://github.com/markbaaijens/rpmusicserver/projects/14)
-
-Ad 1. 
-* webserver is installed and configured by install-script
-* webserver is started at boot
-* all calls are logged
-* command `curl localhost:5000` returns: `{ "name": "rpmusicserver-api" }`
-
-
-
-  
+[Link](https://github.com/markbaaijens/rpmusicserver/projects?query=%5BWebinterface+API%5D+sort%3Acreated-asc)
