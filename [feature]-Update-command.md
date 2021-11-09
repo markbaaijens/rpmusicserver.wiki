@@ -20,4 +20,4 @@ A subset of these commands must be given to the command _updateserver_.
 
 # Projects
 
-1. https://github.com/markbaaijens/rpmusicserver/projects?query=is%3Aopen+%5BUpdate+command%5D
+[Link](https://github.com/markbaaijens/rpmusicserver/projects?query=%5BUpdate+command%5D+)
