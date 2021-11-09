@@ -9,7 +9,7 @@
 * [bug] [approved] [Get script(s) running on Debora's 'Frankenstein' laptop](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bbug%5D-Get-script(s)-running-on-Debora's-'Frankenstein'-laptop)
 
 ## Info
-* [Tagging](https://github.com/markbaaijens/rpmusicserver/wiki/%5Binfo%5D-Taggiing)
+* [Tagging](https://github.com/markbaaijens/rpmusicserver/wiki/%5Binfo%5D-Tagging)
 
 # Backlog
 * [feature] [approved*] [2.0] [Transcoder integration](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Transcoder-integration) - settings by cli
