@@ -1,3 +1,5 @@
+[Projects](https://github.com/markbaaijens/rpmusicserver/projects?query=%5BWebinterface+API%5D+sort%3Acreated-asc)
+
 # Description
 Provide a web-API where the user can monitor status of RP Music Server (using CLI), like disks health and usage and activate certain actions like shutdown, reboot or update software.
 
@@ -58,6 +60,3 @@ Provide a web-API where the user can monitor status of RP Music Server (using CL
 
 ## Todo
 * use standalone-server https://flask.palletsprojects.com/en/2.0.x/deploying/wsgi-standalone/#gunicorn
-
-# Projects
-[Link](https://github.com/markbaaijens/rpmusicserver/projects?query=%5BWebinterface+API%5D+sort%3Acreated-asc)
