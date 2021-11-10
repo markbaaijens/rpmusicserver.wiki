@@ -5,7 +5,9 @@ Provide a web-API where the user can monitor status of RP Music Server (using cu
 
 # Functions
 * info:
-  * show machine-info: hostname, IP address
+  * show machine-info: 
+    * hostname
+    * IP address
   * show version info (from revision.json)
     * current version
     * history
