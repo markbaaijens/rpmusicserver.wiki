@@ -1,7 +1,7 @@
 [Feature status tags](https://github.com/markbaaijens/rpmusicserver/wiki/%5Binfo%5D-Feature-status-tags) | [Tagging in git for versioning](https://github.com/markbaaijens/rpmusicserver/wiki/%5Binfo%5D-Tagging-in-git) | [Questions and decisions](https://github.com/markbaaijens/rpmusicserver/wiki/%5Binfo%5D-Questions-and-decisions)
 
 # Revision history 
-(see [revision.json](https://github.com/markbaaijens/rpmusicserver/blob/8d5bc50eaacc217fa1c582844b7fdae27623c9a3/revision.json))
+(see [revision.json](https://github.com/markbaaijens/rpmusicserver/blob/master/revision.json))
 
 ## [1.0] First production version (Samba + LMS) - Current
 * ~~[feature] Scripts for basic installation~~
