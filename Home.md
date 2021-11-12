@@ -23,7 +23,7 @@
     * already checked: rights/ownership on data/config-folder, PUID/GUID = 0, existence on config-folder/file
 * [feature] [new] [4.0] [Webinterface frontend (eye-candy)](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Webinterface-frontend-(eye-candy))
 * [feature] [new] [4.0] Disable mysqueezebox.com
-* [feature] Integration of [fakeflac](https://github.com/mevdschee/fakeflac); tool should scan source-folder, calculate for eauch flac-file the 'fake-value' = 0 - 100 and produce a file like dr14.txt
+* [feature] Integration of [fakeflac](https://github.com/mevdschee/fakeflac); tool should scan source-folder, calculate for each flac-file the 'fake-value' = 0 - 100 and produce a file like dr14.txt
 * [feature] Install squeezelite
   * config in config file /media/usbdata/config/settings.json
   * API squeezelite configuration
