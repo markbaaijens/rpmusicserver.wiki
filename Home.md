@@ -9,7 +9,7 @@
 * [infrastructure] ~~Merge branch `research-web-interface`; move from `master` to `develop` as the default branch~~
 * [feature] [approved] [Update command](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Update-command) - for inline updating
 
-* [feature] [approved] [Change installation defaults](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Change-installation-defaults) => ~~hostname = rpms~~ password = rpms
+* [feature] [approved] [Change installation defaults](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Change-installation-defaults) => ~~hostname = rpms password = rpms~~
 * [feature] [approved] [Webinterface API](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Webinterface-API)
 * [bug] [approved] [Get script(s) running on Debora's 'Frankenstein' laptop](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bbug%5D-Get-script(s)-running-on-Debora's-'Frankenstein'-laptop)
 * [feature] [new] Add extra packages on install: ncdu (disk utilization) + mc (midnight commander = character based file manager)
