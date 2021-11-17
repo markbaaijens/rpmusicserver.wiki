@@ -3,9 +3,9 @@
 # Revision history 
 (see [revision.json](https://github.com/markbaaijens/rpmusicserver/blob/master/revision.json))
 
-## [1.0] First production version (Samba + LMS) - Current
-* ~~[feature] Scripts for basic installation~~
-## [1.1] Update & remote control by API/curl
+## Version [1.0]
+* ~~[feature] Scripts for basic installation for first production version~~
+## Version [1.1] 
 * [infrastructure] ~~Merge branch `research-web-interface`; move from `master` to `develop` as the default branch~~
 * [feature] [approved] [Update command](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Update-command) - for inline updating
 
