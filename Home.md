@@ -18,10 +18,10 @@
 * [feature] [approved*] [0.3] [Better logfile management](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Better-logfile-management)
 * [feature] [new] [0.3] [Backup](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Backup)
 * [feature] [new] [1.0] [Webinterface frontend (functional)](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Webinterface-frontend-(functional))
-* [feature] [new] [1.0] [DR14Tool integration](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-DR14Tool-integration)
 * [feature] [new] [1.0] Option for installing transmission
   * [bug] transmission container is starting on Pi but nothing happens (no web-interface)
     * already checked: rights/ownership on data/config-folder, PUID/GUID = 0, existence on config-folder/file
+* [feature] [new] [1.1] [DR14Tool integration](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-DR14Tool-integration)
 * [feature] [new] [1.1] [Webinterface frontend (eye-candy)](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Webinterface-frontend-(eye-candy))
 * [feature] [new] Disable mysqueezebox.com
 * [feature] Integration of [fakeflac](https://github.com/mevdschee/fakeflac); tool should scan source-folder, calculate for each flac-file the 'fake-value' = 0 - 100 and produce a file like dr14.txt
