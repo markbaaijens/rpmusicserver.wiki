@@ -22,6 +22,7 @@
 * [feature] [new] [1.0] Option for installing transmission
   * [bug] transmission container is starting on Pi but nothing happens (no web-interface)
     * already checked: rights/ownership on data/config-folder, PUID/GUID = 0, existence on config-folder/file
+    * test if updating the os to bullseye does make a difference
 * [feature] [new] [1.1] [DR14Tool integration](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-DR14Tool-integration)
 * [feature] [new] [1.1] [Webinterface frontend (eye-candy)](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Webinterface-frontend-(eye-candy))
 * [feature] [new] Disable mysqueezebox.com
