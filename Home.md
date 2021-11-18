@@ -17,7 +17,7 @@
 # Backlog
 * [feature] [approved*] [0.3] [Transcoder integration](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Transcoder-integration) - settings by cli
 * [feature] [approved*] [0.3] [Better logfile management](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Better-logfile-management)
-* [feature] [new] [0.3] [Backup](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Backup)
+* [feature] [approved*] [0.3] [Backup](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Backup)
 * [feature] [new] [1.0] [Webinterface frontend (functional)](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Webinterface-frontend-(functional))
 * [feature] [new] [1.0] Option for installing transmission
   * [bug] transmission container is starting on Pi but nothing happens (no web-interface)
