@@ -3,9 +3,9 @@
 # Revision history 
 (see [revision.json](https://github.com/markbaaijens/rpmusicserver/blob/master/revision.json))
 
-## Version [1.0]
+## Version [0.1]
 * ~~[feature] Scripts for basic installation for first production version~~
-## Version [1.1] 
+## Version [0.2] 
 * [infrastructure] ~~Merge branch `research-web-interface`; move from `master` to `develop` as the default branch~~
 * [feature] [approved] [Update command](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Update-command) - for inline updating
 * [feature] [approved] ~~[Change installation defaults](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Change-installation-defaults) => hostname = rpms password = rpms~~
@@ -14,16 +14,16 @@
 * [feature] [approved] ~~[Upgrade to Debian version 11 (bullseye), now: Buster](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Upgrade-to-Raspbian-version-11-Bullseye)~~
 
 # Backlog
-* [feature] [approved*] [2.0] [Transcoder integration](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Transcoder-integration) - settings by cli
-* [feature] [approved*] [2.0] [Better logfile management](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Better-logfile-management)
-* [feature] [new] [2.0] [Backup](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Backup)
-* [feature] [new] [3.0] [Webinterface frontend (functional)](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Webinterface-frontend-(functional))
-* [feature] [new] [3.0] [DR14Tool integration](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-DR14Tool-integration)
-* [feature] [new] [3.0] Option for installing transmission
+* [feature] [approved*] [0.3] [Transcoder integration](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Transcoder-integration) - settings by cli
+* [feature] [approved*] [0.3] [Better logfile management](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Better-logfile-management)
+* [feature] [new] [0.3] [Backup](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Backup)
+* [feature] [new] [1.0] [Webinterface frontend (functional)](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Webinterface-frontend-(functional))
+* [feature] [new] [1.0] [DR14Tool integration](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-DR14Tool-integration)
+* [feature] [new] [1.0] Option for installing transmission
   * [bug] transmission container is starting on Pi but nothing happens (no web-interface)
     * already checked: rights/ownership on data/config-folder, PUID/GUID = 0, existence on config-folder/file
-* [feature] [new] [4.0] [Webinterface frontend (eye-candy)](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Webinterface-frontend-(eye-candy))
-* [feature] [new] [4.0] Disable mysqueezebox.com
+* [feature] [new] [1.1] [Webinterface frontend (eye-candy)](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Webinterface-frontend-(eye-candy))
+* [feature] [new] Disable mysqueezebox.com
 * [feature] Integration of [fakeflac](https://github.com/mevdschee/fakeflac); tool should scan source-folder, calculate for each flac-file the 'fake-value' = 0 - 100 and produce a file like dr14.txt
 * [feature] Install squeezelite
   * config in config file /media/usbdata/config/settings.json
