@@ -7,10 +7,10 @@
 * ~~[feature] Scripts for basic installation for first production version~~
 ## Version [0.2] 
 (requires a re-install b/c changing the hostname has been moved to the burn-script)
-* ~~[infrastructure] Merge branch `research-web-interface`; move from `master` to `develop` as the default branch~~
-* ~~[feature] [commited] [Update command](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Update-command) - for inline updating~~
-* ~~[feature] [commited] [Change installation defaults](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Change-installation-defaults) => hostname = rpms password = rpms~~
-* ~~[feature] [commited] [Upgrade to Debian version 11 (bullseye), now: Buster](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Upgrade-to-Raspbian-version-11-Bullseye)~~
+* ~~[infrastructure] [done] Merge branch `research-web-interface`; move from `master` to `develop` as the default branch~~
+* ~~[feature] [done] [Update command](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Update-command) - for inline updating~~
+* ~~[feature] [done] [Change installation defaults](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Change-installation-defaults) => hostname = rpms password = rpms~~
+* ~~[feature] [done] [Upgrade to Debian version 11 (bullseye), now: Buster](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Upgrade-to-Raspbian-version-11-Bullseye)~~
 * [feature] [commited] [Webinterface API](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Webinterface-API)
 
 # Backlog
