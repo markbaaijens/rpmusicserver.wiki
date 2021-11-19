@@ -1,9 +1,10 @@
 # Description
-Logfiles tend to grow indefinitely, so once in a while they shoud be truncated to prevent a full disk
+Logfiles tend to grow indefinitely, so once in a while they should be truncated to prevent a full disk
 
 ## Log clients
-* Transcoder => /var/log
-* Web-API => {location of web-interface}/api/logs/
+* [not yet implemented] Transcoder => /var/log (?)
+* Web-API => /media/usbdata/config/api.log
+* Update-command => /media/usbdata/config/update.log
 * LMS /media/usbdata/config/docker/lms/logs
 
 # Possible solution
@@ -12,4 +13,4 @@ Logfiles tend to grow indefinitely, so once in a while they shoud be truncated t
 
 # Projects
 1. Streamline log locations
-1. Implement solution for truncing log files (logrotate?)
+1. Implement solution for truncating log files (logrotate?)
