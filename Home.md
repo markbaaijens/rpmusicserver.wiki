@@ -3,39 +3,43 @@
 # Revision history 
 (see [revision.json](https://github.com/markbaaijens/rpmusicserver/blob/master/revision.json))
 
-## Version [0.1]
-* ~~[feature] Scripts for basic installation for first production version~~
-## Version [0.2] 
-(requires a re-install b/c changing the hostname has been moved to the burn-script)
-* ~~[infrastructure] [done] Merge branch `research-web-interface`; move from `master` to `develop` as the default branch~~
-* ~~[feature] [done] [Update command](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Update-command) - for inline updating~~
-* ~~[feature] [done] [Change installation defaults](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Change-installation-defaults) => hostname = rpms password = rpms~~
-* ~~[feature] [done] [Upgrade to Debian version 11 (bullseye), now: Buster](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Upgrade-to-Raspbian-version-11-Bullseye)~~
-* [feature] [commited] [Webinterface API](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Webinterface-API)
+* 0.1
+  * ~~[feature] Scripts for basic installation for first production version~~
+* 0.2
+  * (requires a re-install b/c changing the hostname has been moved to the burn-script)
+  * ~~[infrastructure] [done] Merge branch `research-web-interface`; move from `master` to `develop` as the default branch~~
+  * ~~[feature] [done] [Update command](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Update-command) - for inline updating~~
+  * ~~[feature] [done] [Change installation defaults](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Change-installation-defaults) => hostname = rpms password = rpms~~
+  * ~~[feature] [done] [Upgrade to Debian version 11 (bullseye), now: Buster](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Upgrade-to-Raspbian-version-11-Bullseye)~~
+  * [feature] [commited] [Webinterface API](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Webinterface-API)
 
 # Backlog
-* [bug] [approved] [0.3] [Get script(s) running on Debora's 'Frankenstein' laptop](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bbug%5D-Get-script(s)-running-on-Debora's-'Frankenstein'-laptop)
-* [feature] [approved*] [0.3] [Transcoder integration](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Transcoder-integration) - settings by cli
-* [feature] [approved*] [0.3] [Better logfile management](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Better-logfile-management)
-* [feature] [approved*] [0.3] [Backup](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Backup)
-* [feature] [new] [1.0] [Webinterface frontend (functional)](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Webinterface-frontend-(functional))
-* [feature] [new] [1.0] Option for installing transmission
-  * [bug] transmission container is starting on Pi but nothing happens (no web-interface)
-    * already checked: rights/ownership on data/config-folder, PUID/GUID = 0, existence on config-folder/file
-    * test if updating the os to bullseye does make a difference
-* [feature] [new] [1.1] [DR14Tool integration](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-DR14Tool-integration)
-* [feature] [new] [1.1] [Webinterface frontend (eye-candy)](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Webinterface-frontend-(eye-candy))
-* [feature] [new] Disable mysqueezebox.com
-* [feature] Integration of [fakeflac](https://github.com/mevdschee/fakeflac); tool should scan source-folder, calculate for each flac-file the 'fake-value' = 0 - 100 and produce a file like dr14.txt
-* [feature] Install squeezelite
-  * config in config file /media/usbdata/config/settings.json
-  * API squeezelite configuration
-* [feature] flexible mounting (webinterface/copy fstab => usbdisk, etc.)
-* [feature] (install-rp.sh) users:
-  * delete obsolete users like ubuntu, pi, etc.
-  * create user 'user'(+ password)
-  * change root-password
-* [feature] Extra settings
-  * API: modify IP address (raspi-config); stored in /media/usbdata/config/settings.json
-  * API: modify wifi settings (raspi-config); stored in /media/usbdata/config/settings.json
+* 0.3
+  * [bug] [approved] [0.3] [Get script(s) running on Debora's 'Frankenstein' laptop](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bbug%5D-Get-script(s)-running-on-Debora's-'Frankenstein'-laptop)
+  * [feature] [approved*] [0.3] [Transcoder integration](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Transcoder-integration) - settings by cli
+  * [feature] [approved*] [0.3] [Better logfile management](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Better-logfile-management)
+  * [feature] [approved*] [0.3] [Backup](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Backup)
+* 1.0
+  * [feature] [new] [1.0] [Webinterface frontend (functional)](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Webinterface-frontend-(functional))
+  * [feature] [new] [1.0] Option for installing transmission
+    * [bug] transmission container is starting on Pi but nothing happens (no web-interface)
+      * already checked: rights/ownership on data/config-folder, PUID/GUID = 0, existence on config-folder/file
+      * test if updating the os to bullseye does make a difference
+* 1.1
+  * [feature] [new] [1.1] [DR14Tool integration](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-DR14Tool-integration)
+  * [feature] [new] [1.1] [Webinterface frontend (eye-candy)](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Webinterface-frontend-(eye-candy))
+* other
+  * [feature] [new] Disable mysqueezebox.com
+  * [feature] Integration of [fakeflac](https://github.com/mevdschee/fakeflac); tool should scan source-folder, calculate for each flac-file the 'fake-value' = 0 - 100 and produce a file like dr14.txt
+  * [feature] Install squeezelite
+    * config in config file /media/usbdata/config/settings.json
+    * API squeezelite configuration
+  * [feature] flexible mounting (webinterface/copy fstab => usbdisk, etc.)
+  * [feature] (install-rp.sh) users:
+    * delete obsolete users like ubuntu, pi, etc.
+    * create user 'user'(+ password)
+    * change root-password
+  * [feature] Extra settings
+    * API: modify IP address (raspi-config); stored in /media/usbdata/config/settings.json
+    * API: modify wifi settings (raspi-config); stored in /media/usbdata/config/settings.json
 
