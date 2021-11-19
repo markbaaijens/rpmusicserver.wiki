@@ -9,10 +9,10 @@ Provide a web-API where the user can monitor status of RP Music Server (using cu
     * hostname
     * IP address
     * OS version
-  * show version info (from revision.json)
+  * show version info (from /etc/rpms/revision.json)
     * current version
     * history
-    * date/time of /etc/rpms/revision.json
+    * date/time of revision.json
   * show system resources
     * memory total/used (percentage)
     * uptime
