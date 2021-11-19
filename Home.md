@@ -13,7 +13,7 @@
   * [feature] [commited] [Webinterface API](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Webinterface-API)
   * [infrastructure] Release:
     * Rename tag v1.0 to v0.1 (git)
-    * Update CurrentVersion in revision.json
+    * Update CurrentVersion in revision.json & check for completeness
     * Merge development to master
     * Tag v0.2 (git)
 
