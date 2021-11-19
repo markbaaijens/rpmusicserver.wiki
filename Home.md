@@ -8,7 +8,7 @@
 ## Version [0.2] 
 (requires a re-install b/c changing the hostname has been moved to the burn-script)
 * ~~[infrastructure] Merge branch `research-web-interface`; move from `master` to `develop` as the default branch~~
-* [feature] [approved] ~~[Update command](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Update-command) - for inline updating~~
+* ~~[feature] [approved] [Update command](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Update-command) - for inline updating~~
 * ~~[feature] [approved] [Change installation defaults](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Change-installation-defaults) => hostname = rpms password = rpms~~
 * [feature] [approved] [Webinterface API](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Webinterface-API)
 * ~~[feature] [approved] [Upgrade to Debian version 11 (bullseye), now: Buster](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Upgrade-to-Raspbian-version-11-Bullseye)~~
