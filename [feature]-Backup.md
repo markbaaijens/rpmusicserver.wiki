@@ -5,14 +5,18 @@ User should be able to do a backup
 * disk: type = exfat, label = usbbackup
 * mount by fstab
 * what is copied:
-  * contents of usbdata-disk
+  * complete contents of usbdata-disk, starting in root '/'
 * how to fire up:
-  * bash-command
-  * API-call
-  * webserver (GUI)
+  * bash-command: `backup-rpms`
+  * API-call: api/DoBackup
+  * [future] webserver (GUI)
+* log all backup-events to /media/usbdata/config/backup.log
+* log backup-details /media/usbdata/config/backup-detail.log
+  * is overwritten each time a backup starts
+  * which files are backupped, etc.
 
 # API
-* start backup (+ sync)
-* monitor progress (realtime)
-* show status and health (like usbdata)
-
+* start backup
+* monitor progress (pseudo realtime, by tailing backup-detail.log)
+* show log
+* show most recent backup-details
