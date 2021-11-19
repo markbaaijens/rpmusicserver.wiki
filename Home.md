@@ -12,10 +12,10 @@
   * ~~[feature] [done] [Upgrade to Debian version 11 (bullseye), now: Buster](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Upgrade-to-Raspbian-version-11-Bullseye)~~
   * [feature] [commited] [Webinterface API](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Webinterface-API)
   * [infrastructure] Release:
-    * Rename tag v1.0 to v0.1 (git)
+    * Git: Rename tag v1.0 to v0.1
     * Update CurrentVersion in revision.json & check for completeness
-    * Merge development to master
-    * Tag v0.2 (git)
+    * Git: Merge development to master
+    * Git: Tag v0.2
 
 # Backlog
 * 0.3
