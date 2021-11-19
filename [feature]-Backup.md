@@ -11,13 +11,13 @@ User should be able to do a backup
   * API-call: api/DoBackup
   * [future] webserver (GUI)
 * logging
-  * log all backup-events with date/time to /media/usbdata/config/backup.log 
-  * log backup-details /media/usbdata/config/backup-details.log
+  * log all backup-events with date/time to `/media/usbdata/config/backup.log`
+  * log backup-details `/media/usbdata/config/backup-details.log`
     * is overwritten each time a backup starts
     * which files are backupped, etc.
 
 # API
 * start backup
-* monitor progress (pseudo realtime, by tailing backup-details.log)
+* monitor progress (pseudo realtime, by tailing `backup-details.log`)
 * show log
 * show most recent backup-details
