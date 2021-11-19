@@ -10,13 +10,14 @@ User should be able to do a backup
   * bash-command: `backup-rpms`
   * API-call: api/DoBackup
   * [future] webserver (GUI)
-* log all backup-events to /media/usbdata/config/backup.log
-* log backup-details /media/usbdata/config/backup-detail.log
-  * is overwritten each time a backup starts
-  * which files are backupped, etc.
+* logging
+  * log all backup-events with date/time to /media/usbdata/config/backup.log 
+  * log backup-details /media/usbdata/config/backup-details.log
+    * is overwritten each time a backup starts
+    * which files are backupped, etc.
 
 # API
 * start backup
-* monitor progress (pseudo realtime, by tailing backup-detail.log)
+* monitor progress (pseudo realtime, by tailing backup-details.log)
 * show log
 * show most recent backup-details
