@@ -12,7 +12,7 @@ Provide a web-API where the user can monitor status of RP Music Server (using cu
   * show version info (from revision.json)
     * current version
     * history
-    * date/time of controller.py
+    * date/time of /etc/rpms/revision.json
   * show system resources
     * memory total/used (percentage)
     * uptime
