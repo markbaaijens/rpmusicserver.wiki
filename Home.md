@@ -1,7 +1,7 @@
 [Feature status tags](https://github.com/markbaaijens/rpmusicserver/wiki/%5Binfo%5D-Feature-status-tags) | [Tagging in git for versioning](https://github.com/markbaaijens/rpmusicserver/wiki/%5Binfo%5D-Tagging-in-git) | [Questions and decisions](https://github.com/markbaaijens/rpmusicserver/wiki/%5Binfo%5D-Questions-and-decisions)
 
 # Revision history 
-(see [master/revision.json](https://github.com/markbaaijens/rpmusicserver/blob/master/revision.json) | [develop/revision.json](https://github.com/markbaaijens/rpmusicserver/blob/develop/revision.json))
+(see revision.json in [master](https://github.com/markbaaijens/rpmusicserver/blob/master/revision.json) or [develop](https://github.com/markbaaijens/rpmusicserver/blob/develop/revision.json))
 
 * 0.1
   * ~~[feature] Scripts for basic installation for first production version~~
