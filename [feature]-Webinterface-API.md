@@ -5,15 +5,16 @@ Provide a web-API where the user can monitor status of RP Music Server (using cu
 
 # Functions
 * info:
-  * show machine-info: 
+  * ~~Root api/~~
+    * Return api-name
+  * ~~show machine-info api/GetMachineInfo~~
     * hostname
     * IP address
     * OS version
-  * show version info (from /etc/rpms/revision.json)
+  * ~~show version info (from /etc/rpms/revision.json)~~
     * current version
-    * history
     * date/time of revision.json
-  * show system resources
+  * show system resources /api/GetResourceInfo
     * memory total/used (percentage)
     * uptime
     * system load
@@ -21,30 +22,29 @@ Provide a web-API where the user can monitor status of RP Music Server (using cu
     * first 10 processes, sorted by CPU usage
 ![top command](https://www.booleanworld.com/wp-content/uploads/2017/09/top1.png?ezimgfmt=ng:webp/ngcb20)
 
-  * show LMS server info
+  * show LMS server info api/GetLmsServerInfo
     * LMS version
     * nr of songs
     * nr of artists
-  * show list op players
+  * show list op players api/GetPlayerList
     * name
     * ip
     * model
     * modelname
     * isplaying
-  * show status disks (usage + health)
+  * show status disks (usage + health) api/GetDiskInfo
     * system, data- + backup-disk
     * usage: df -h /dev/xxx
     * health: sudo apt install smartmontools => smartcl /dev/xxx
-  * show all running docker containers
-  * show log-info
-    * api/ShowUpdateLog/x
-      * sorted by logdate, most recent first
-      * x = number of lines 
-    * api/ShowLatestUpdateLog
+  * show all running docker containers api/GetDockerContainerList
+  * show log-info (x = number of last lines 'tail')
+    * ~~api/ShowUpdateLog/x => /media/usbdata/config/update.log~~
+    * apt/ShowApiLog => => /media/usbdata/config/api.log
+
 * commands: 
-  * update-command
-  * power off server
-  * reboot server
+  * update-command api/DoUpdateServer
+  * power off server api/DoShutdownServer
+  * reboot server api/DoRebootServer
 
 # Implementation
 * architecture: web-service (back-end/headless) & web-server (front-end)
