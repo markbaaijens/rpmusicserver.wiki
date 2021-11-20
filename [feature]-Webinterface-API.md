@@ -69,3 +69,6 @@ Provide a web-API where the user can monitor status of RP Music Server (using cu
 * GetVersionInfo
   * Test if correct revision.json is used in production, should be /etc/rpms/revision.json
   * Test update timestamp-mechanism: on install, /etc/rmps/revision.json is touched
+* GetUpdateLog/x
+  * Test if last x lines are returned from /media/usbdata/config/update/log
+
