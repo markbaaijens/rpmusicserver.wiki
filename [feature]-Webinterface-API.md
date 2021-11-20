@@ -7,7 +7,7 @@ Provide a web-API where the user can monitor status of RP Music Server (using cu
 * info:
   * ~~Root api/~~
     * Return api-name
-  * Show Api info /api/GetApiInfo
+  * ~~Show Api info /api/GetApiList~~
     * a list of each API-call & description
   * ~~show machine-info api/GetMachineInfo~~
     * hostname
