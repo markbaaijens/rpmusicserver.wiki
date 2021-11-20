@@ -37,9 +37,9 @@ Provide a web-API where the user can monitor status of RP Music Server (using cu
     * usage: df -h /dev/xxx
     * health: sudo apt install smartmontools => smartcl /dev/xxx
   * show all running docker containers api/GetDockerContainerList
-  * show log-info (x = number of last lines 'tail')
+  * ~~show log-info (x = number of last lines 'tail')~~
     * ~~api/ShowUpdateLog/x => /media/usbdata/config/update.log~~
-    * apt/ShowApiLog => => /media/usbdata/config/api.log
+    * ~~apt/ShowApiLog => => /media/usbdata/config/api.log~~
 
 * commands: 
   * update-command api/DoUpdateServer
@@ -71,4 +71,7 @@ Provide a web-API where the user can monitor status of RP Music Server (using cu
   * Test update timestamp-mechanism: on install, /etc/rmps/revision.json is touched
 * GetUpdateLog/x
   * Test if last x lines are returned from /media/usbdata/config/update/log
+* GetApiLog/x
+  * Test if last x lines are returned from /media/usbdata/config/api/log
+
 
