@@ -52,19 +52,20 @@ Provide a web-API where the user can monitor status of RP Music Server (using cu
 * log all calls
 * all returned data in the form of json
 
-## To be done when subsequent features are realised
-* squeezelite configuration ?
-  * stored in /media/usbdata/config/system.json
-* backup
-  * start backup (+ sync)
-  * monitor progress (realtime)
-* transcoder 
-  * settings (/media/usbdata/config/system.json)
-  * view logfile (realtime)
-
 # Research
 * (branch research-web-interface)
 * code does already return MachineInfo by curl
 
 ## Todo
 * use standalone-server https://flask.palletsprojects.com/en/2.0.x/deploying/wsgi-standalone/#gunicorn
+
+## Testing
+* /
+  * ApiName => rpms-api
+* GetMachineInfo
+  * HostName => rpms
+  * IpAddress => xxx
+  * OsCodeName => bullseye
+* GetVersionInfo
+  * Test if correct revision.json is used in production, should be /etc/rpms/revision.json
+  * Test update timestamp-mechanism: on install, /etc/rmps/revision.json is touched
