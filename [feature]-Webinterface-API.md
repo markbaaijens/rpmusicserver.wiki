@@ -74,5 +74,7 @@ Provide a web-API where the user can monitor status of RP Music Server (using cu
   * Test if last x lines are returned from /media/usbdata/config/update/log
 * GetApiLog/x
   * Test if last x lines are returned from /media/usbdata/config/api/log
+* GetResourceInfo
+  * Test if resource-info is returned
 
 
