@@ -20,4 +20,4 @@ User should be able to do a backup
 * start backup
 * monitor progress (pseudo realtime, by tailing `backup-details.log`)
 * show log
-* show most recent backup-details
+* extend api/GetDiskList with usbbackup-disk
