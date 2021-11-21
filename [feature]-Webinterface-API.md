@@ -43,9 +43,9 @@ Provide a web-API where the user can monitor status of RP Music Server (using cu
     * ~~apt/GetApiLog/x => => /media/usbdata/config/api.log~~
 
 * commands: 
-  * update-command api/DoUpdateServer
-  * power off server api/DoShutdownServer
-  * reboot server api/DoRebootServer
+  * ~~update-command api/DoUpdateServer~~
+  * ~~power off server api/DoHaltServer~~
+  * ~~reboot server api/DoRebootServer~~
 
 # Implementation
 * architecture: web-service (back-end/headless) & web-server (front-end)
@@ -77,5 +77,9 @@ Provide a web-API where the user can monitor status of RP Music Server (using cu
 * GetResourceInfo
   * Test if resource-info is returned
 * GetDockerContainerList
+* DoUpdateServer
+* api/DoHaltServer
+* DoRebootServer
+
 
 
