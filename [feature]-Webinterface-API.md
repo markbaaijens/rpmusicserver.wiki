@@ -16,14 +16,13 @@ Provide a web-API where the user can monitor status of RP Music Server (using cu
   * ~~show version info (from /etc/rpms/revision.json)~~
     * current version
     * date/time of revision.json
-  * show system resources /api/GetResourceInfo
+  * ~~show system resources /api/GetResourceInfo~~
     * memory total/used (percentage)
-    * uptime
-    * system load
     * swap usage total/used (percentage)
-    * first 10 processes, sorted by CPU usage
-![top command](https://www.booleanworld.com/wp-content/uploads/2017/09/top1.png?ezimgfmt=ng:webp/ngcb20)
-
+    * uptime
+    * average load (1, 5, 15 minutes)
+    * first 5 processes, sorted by CPU usage
+    * first 5 processes, sorted by memory usage
   * show LMS server info api/GetLmsServerInfo
     * LMS version
     * nr of songs
