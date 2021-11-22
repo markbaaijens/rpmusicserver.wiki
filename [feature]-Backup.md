@@ -2,7 +2,9 @@
 User should be able to do a backup
 
 # Implementation
-* disk: type = exfat, label = usbbackup
+* disk: type = ext2, label = usbbackup
+  * mkfs.ext2 -F -L usbbackup /dev/sda1
+  * exfat is not natively supported under Ubuntu 20.04
 * mount by fstab
 * what is copied:
   * complete contents of usbdata-disk, starting in root '/'
