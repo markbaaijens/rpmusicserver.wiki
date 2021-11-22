@@ -82,7 +82,7 @@ Provide a web-API where the user can monitor status of RP Music Server (using cu
 * DoUpdateServer
   * BUG Should be async (nohup)
 * DoHaltServer
-  * BUG Should be async (nohup)
+  * BUG Should be async (nohup) => curl: (52) Empty reply from server
 * DoRebootServer
   * BUG Should be async (nohup)
 
