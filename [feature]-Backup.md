@@ -20,6 +20,9 @@ User should be able to do a backup
   * complete contents of usbdata-disk, starting in root '/'
 * how to fire up:
   * bash-command: `backup-rpms`
+    * mount usbbackup-disk
+    * backup (rsync)
+    * safe disconnect `sync`
   * API-call: api/DoBackup
   * [future] webserver (GUI)
 * logging
