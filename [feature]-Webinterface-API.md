@@ -76,11 +76,15 @@ Provide a web-API where the user can monitor status of RP Music Server (using cu
   * BUG Uptime => append with description (min/days/etc.) `uptime | awk '{print $4}'`
 * ~~GetDockerContainerList~~
 * GetDiskList
-  * BUG Healty for "/dev/mmcblk0p2" not working (device not found)
-  * BUG 9 disks (should be 3)
+  * BUG Healty for "/dev/mmcblk0p2" not working => device not found => remove Healthy
+  * BUG Healty for "/dev/sda1" (usbdata) not working => SMART Health Status: OK <> PASSED => remove Healthy
+  * BUG 9 disks (should be 3) => init disks on GetDiskList()
 * DoUpdateServer
+  * BUG Should be async (nohup)
 * DoHaltServer
+  * BUG Should be async (nohup)
 * DoRebootServer
+  * BUG Should be async (nohup)
 
 
 
