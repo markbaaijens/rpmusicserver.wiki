@@ -66,6 +66,8 @@ Provide a web-API where the user can monitor status of RP Music Server (using cu
   * BUG No output
 * ~~GetUpdateLog/x~~
 * ~~GetApiLog/x~~
+* GetLmsServerInfo
+  * BUG {"message":"name 'url' is not defined"}
 * GetResourceInfo
   * BUG uptime | awk '{print $10}' should be 9
   * BUG uptime | awk '{print $11}' should be 10
