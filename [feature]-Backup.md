@@ -5,8 +5,11 @@ User should be able to do a backup
 * disk: type = ext2, label = usbbackup (exfat is not (yet) natively supported under Ubuntu 20.04)
   * [wipedisk]
   * mkfs.ext2 -F -L 'usbbackup' '/dev/sda1'
-  * mkdir -p /media/mark/usbbackup/backup/server/publiek
-  * sudo chmod 777 -R /media/mark/usbbackup
+  * samba
+    * mkdir -p /media/mark/usbbackup/backup/server/publiek
+    * sudo chmod 777 -R /media/mark/usbbackup
+  * direct
+    * sudo chmod 777 -R /media/mark/usbbackup
   * sample code to backup through samba:
     * `rsync --verbose --progress --delete --update -rta --modify-window=2 --max-size=4GB /run/user/$UID/gvfs/smb-share:server=msi\,share\=public/* /media/mark/usbbackup/backup/server/publiek --exclude /Downloads`
     * `sync`
