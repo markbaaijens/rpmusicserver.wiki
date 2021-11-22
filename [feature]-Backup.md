@@ -11,6 +11,7 @@ User should be able to do a backup
     * `rsync --verbose --progress --delete --update -rta --modify-window=2 --max-size=4GB /run/user/$UID/gvfs/smb-share:server=msi\,share\=public/* /media/mark/usbbackup/backup/server/publiek --exclude /Downloads`
     * `sync`
 * mount by /etc/fstab
+  * [create mountpout by mkdir]
   * LABEL=usbbackup /media/usbbackup                          ext2    auto 0 0 
 * backup by rsync:
   * `rsync --verbose --progress --delete --update -rta /media/usbdata/* /media/usbbackup --exclude /Downloads`
