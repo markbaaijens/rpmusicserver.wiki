@@ -23,16 +23,10 @@ Provide a web-API where the user can monitor status of RP Music Server (using cu
     * average load (1, 5, 15 minutes)
     * first 5 processes, sorted by CPU usage
     * first 5 processes, sorted by memory usage
-  * show LMS server info api/GetLmsServerInfo
+  * ~~show LMS server info api/GetLmsServerInfo~~
     * LMS version
     * nr of songs
     * nr of artists
-  * show list op players api/GetPlayerList
-    * name
-    * ip
-    * model
-    * modelname
-    * isplaying
   * ~~show status disks (usage + health) api/GetDiskList~~
     * system, data- + backup-disk
     * usage: df -h /dev/xxx
