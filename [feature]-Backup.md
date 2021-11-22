@@ -29,6 +29,7 @@ User should be able to do a backup
 
 # API
 * start backup
+  * must be given as async (use `nohup`) to end the call as soon as possible
 * monitor progress (pseudo realtime, by tailing `backup-details.log`)
-* show log
+* show log backup.log
 * extend api/GetDiskList with usbbackup-disk
