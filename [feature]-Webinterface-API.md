@@ -58,9 +58,8 @@ Provide a web-API where the user can monitor status of RP Music Server (using cu
 * ~~/~~
   * ApiName => rpms-api
 * ~~GetMachineInfo~~
-  * HostName => rpms
-  * IpAddress => xxx
-  * OsCodeName => bullseye
+* GetApiLit
+  * BUG Nothing is shown
 * GetVersionInfo
   * Test if correct revision.json is used in production, should be /etc/rpms/revision.json
   * Test update timestamp-mechanism: on install, /etc/rmps/revision.json is touched
@@ -75,6 +74,8 @@ Provide a web-API where the user can monitor status of RP Music Server (using cu
   * BUG Uptime => append with description (min/days/etc.) `uptime | awk '{print $4}'`
 * ~~GetDockerContainerList~~
 * GetDiskList
+  * BUG Healty for "/dev/mmcblk0p2" not working (device not found)
+  * BUG 9 disks (should be 3)
 * DoUpdateServer
 * DoHaltServer
 * DoRebootServer
