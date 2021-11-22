@@ -13,7 +13,7 @@ User should be able to do a backup
 * mount by /etc/fstab
   * LABEL=usbbackup /media/usbbackup                          ext2    auto 0 0 
 * backup by rsync:
-  `user@msi:~$ rsync --verbose --progress --delete --update -rta /media/usbdata/data/* /media/usbbackup/backup/server/publiek --exclude /Downloads`
+  * `rsync --verbose --progress --delete --update -rta /media/usbdata/* /media/usbbackup --exclude /Downloads`
 * what is copied:
   * complete contents of usbdata-disk, starting in root '/'
 * how to fire up:
