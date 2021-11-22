@@ -10,8 +10,10 @@ User should be able to do a backup
   * sample code to backup through samba:
     * `rsync --verbose --progress --delete --update -rta --modify-window=2 --max-size=4GB /run/user/$UID/gvfs/smb-share:server=msi\,share\=public/* /media/mark/usbbackup/backup/server/publiek --exclude /Downloads`
     * `sync`
-
-* mount by fstab
+* mount by /etc/fstab
+  * LABEL=usbbackup /media/usbbackup                          ext2    auto 0 0 
+* backup by rsync:
+  `user@msi:~$ rsync --verbose --progress --delete --update -rta /media/usbdata/data/* /media/usbbackup/backup/server/publiek --exclude /Downloads`
 * what is copied:
   * complete contents of usbdata-disk, starting in root '/'
 * how to fire up:
