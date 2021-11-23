@@ -59,6 +59,8 @@ Provide a web-API where the user can monitor status of RP Music Server (using cu
 * ~~GetMachineInfo~~
 * GetApiList
   * BUG Nothing is shown
+  * `import pathlib`
+  * `pathlib.Path(__file__).parent.resolve()`
 * GetVersionInfo
   * Test 
     * if correct revision.json is used in production, should be /etc/rpms/revision.json
