@@ -68,9 +68,6 @@ Provide a web-API where the user can monitor status of RP Music Server (using cu
   * BUG uptime | awk '{print $12}' should be 11
 * ~~GetDockerContainerList~~
 * ~~GetDiskList~~
-* DoUpdateServer
-  * BUG Should be async (nohup)
-* DoHaltServer
-  * BUG Should be async (nohup) => curl: (52) Empty reply from server
-* DoRebootServer
-  * BUG Should be async (nohup)
+* ~~DoUpdateServer~~
+* ~~DoHaltServer~~
+* ~~DoRebootServer~~
