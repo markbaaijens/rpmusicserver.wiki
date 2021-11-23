@@ -62,10 +62,7 @@ Provide a web-API where the user can monitor status of RP Music Server (using cu
 * ~~GetUpdateLog/x~~
 * ~~GetApiLog/x~~
 * ~~GetLmsServerInfo~~
-* GetResourceInfo
-  * BUG uptime | awk '{print $10}' should be 9
-  * BUG uptime | awk '{print $11}' should be 10
-  * BUG uptime | awk '{print $12}' should be 11
+* ~~GetResourceInfo~~
 * ~~GetDockerContainerList~~
 * ~~GetDiskList~~
 * ~~DoUpdateServer~~
