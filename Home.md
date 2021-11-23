@@ -11,7 +11,8 @@
   * ~~[feature] [done] [Change installation defaults](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Change-installation-defaults) => hostname = rpms password = rpms~~
   * ~~[feature] [done] [Upgrade to Debian version 11 (bullseye), now: Buster](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Upgrade-to-Raspbian-version-11-Bullseye)~~
   * ~~[feature] [done] [Webinterface API](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Webinterface-API)~~
-  * [bug] Time on Pi lags 1 hour
+  * [bug] [comitted] Time on Pi lags 1 hour
+  * [feature] [commited] Activate transmission; modify rc.local, update readme, add line to revision.json
   * [infrastructure] Release:
     * Git: Rename tag v1.0 to v0.1
       * https://stackoverflow.com/questions/1028649/how-do-you-rename-a-git-tag
@@ -27,10 +28,6 @@
   * [feature] [approved*] [Backup](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Backup)
 * 1.0
   * [feature] [new] [Webinterface frontend (functional)](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Webinterface-frontend-(functional))
-  * [feature] [new] Option for installing transmission
-    * [bug] transmission container is starting on Pi but nothing happens (no web-interface)
-      * already checked: rights/ownership on data/config-folder, PUID/GUID = 0, existence on config-folder/file
-      * test if updating the os to bullseye does make a difference
 * 1.1
   * [feature] [new] [DR14Tool integration](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-DR14Tool-integration)
   * [feature] [new] [Webinterface frontend (eye-candy)](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Webinterface-frontend-(eye-candy))
