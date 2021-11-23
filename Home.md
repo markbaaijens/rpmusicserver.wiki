@@ -10,7 +10,8 @@
   * ~~[feature] [done] [Update command](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Update-command) - for inline updating~~
   * ~~[feature] [done] [Change installation defaults](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Change-installation-defaults) => hostname = rpms password = rpms~~
   * ~~[feature] [done] [Upgrade to Debian version 11 (bullseye), now: Buster](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Upgrade-to-Raspbian-version-11-Bullseye)~~
-  * [feature] [commited] [Webinterface API](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Webinterface-API)
+  * ~~[feature] [done] [Webinterface API](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Webinterface-API)~~
+  * [bug] Time on Pi lags 1 hour
   * [infrastructure] Release:
     * Git: Rename tag v1.0 to v0.1
       * https://stackoverflow.com/questions/1028649/how-do-you-rename-a-git-tag
