@@ -61,13 +61,7 @@ Provide a web-API where the user can monitor status of RP Music Server (using cu
   * BUG Nothing is shown
   * `import pathlib`
   * `pathlib.Path(__file__).parent.resolve()`
-* GetVersionInfo
-  * Test 
-    * if correct revision.json is used in production, should be /etc/rpms/revision.json
-    * update timestamp-mechanism: on install, /etc/rmps/revision.json is touched
-  * BUG No output
-    * `/etc/rmps/revision.json` => `/etc/rpms/revision.json`
-  * BUG Location of revision.json in debug should be relative to module, not current folder (see GetApiList)
+* ~~GetVersionInfo~~
 * ~~GetUpdateLog/x~~
 * ~~GetApiLog/x~~
 * GetLmsServerInfo
