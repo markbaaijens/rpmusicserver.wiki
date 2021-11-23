@@ -79,7 +79,7 @@ Provide a web-API where the user can monitor status of RP Music Server (using cu
   * BUG uptime | awk '{print $11}' should be 10
   * BUG uptime | awk '{print $12}' should be 11
   * BUG UptimeInDays => Uptime
-  * BUG Uptime => append with description (min/days/etc.) `uptime | awk '{print $4}'`
+  * BUG Uptime => append with value-descriptor (min/days/etc.) `uptime | awk '{print $4}'`
 * ~~GetDockerContainerList~~
 * GetDiskList
   * BUG Healty for "/dev/mmcblk0p2" not working => device not found => remove Healthy
