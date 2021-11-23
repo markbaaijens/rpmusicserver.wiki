@@ -68,10 +68,10 @@ Provide a web-API where the user can monitor status of RP Music Server (using cu
 * ~~GetUpdateLog/x~~
 * ~~GetApiLog/x~~
 * GetLmsServerInfo
-  * BUG {"message":"name 'url' is not defined"}
+  * BUG {"message":"name 'url' is not defined"} => deleted line: `url = "http://rpms:9002/jsonrpc.js"`
 * GetResourceInfo
   * uptime
-    * Pi =>             06:39:12 up 0 min,  1 user,  load average: 2.64, 0.73, 0.25
+    * Pi => 06:39:12 up 0 min,  1 user,  load average: 2.64, 0.73, 0.25
     * mark-hp-laptop => 07:37:07 up 0 min,  1 user,  load average: 1,72, 0,50, 0,17
   * BUG uptime | awk '{print $10}' should be 9
   * BUG uptime | awk '{print $11}' should be 10
