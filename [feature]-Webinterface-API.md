@@ -57,15 +57,11 @@ Provide a web-API where the user can monitor status of RP Music Server (using cu
 ## Testing
 * ~~/~~
 * ~~GetMachineInfo~~
-* GetApiList
-  * BUG Nothing is shown
-  * `import pathlib`
-  * `pathlib.Path(__file__).parent.resolve()`
+* ~~GetApiList~~
 * ~~GetVersionInfo~~
 * ~~GetUpdateLog/x~~
 * ~~GetApiLog/x~~
-* GetLmsServerInfo
-  * BUG {"message":"name 'url' is not defined"} => deleted line: `url = "http://rpms:9002/jsonrpc.js"`
+* ~~GetLmsServerInfo~~
 * GetResourceInfo
   * BUG uptime | awk '{print $10}' should be 9
   * BUG uptime | awk '{print $11}' should be 10
@@ -78,6 +74,3 @@ Provide a web-API where the user can monitor status of RP Music Server (using cu
   * BUG Should be async (nohup) => curl: (52) Empty reply from server
 * DoRebootServer
   * BUG Should be async (nohup)
-
-
-
