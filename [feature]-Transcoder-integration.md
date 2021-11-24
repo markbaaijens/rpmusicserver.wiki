@@ -39,10 +39,10 @@ Modify /media/usbdata/config/transcoder/transcoder.json; first by hand, later by
 
 # Discussion
 * use .json or .sh as the settings file? => json
-  * json is the standard for settings, but might be more difficult to manipulate in bash [Possible solutions](https://stackoverflow.com/questions/1955505/parsing-json-with-unix-tools)
+  * json is the standard for settings, but might be more difficult to manipulate in bash [Possible solutions](https://stackoverflow.com/questions/1955505/parsing-json-with-unix-tools) => use logrotate (handled in a different feature)
 * use logrotate to cut the logs (now done by a crontab entry)?
-  * can logrotate handle other locations than /var/logs? => use logrotate (handled in a different feature)
-* log to /media/usbdata/config/transcoder.og instead of /var/log? => log to /media/usbdata/config/transcoder.log (concept: move away all settings and logs from the server it self)
+  * can logrotate handle other locations than /var/logs?
+* log to /media/usbdata/config/transcoder.log instead of /var/log? => log to /media/usbdata/config/transcoder.log (concept: move away all settings and logs from the server it self)
 
 # Projects
 1. [install-rp.sh] install packages (see transcoder readme)<br/>
