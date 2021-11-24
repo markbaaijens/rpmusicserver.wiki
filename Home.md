@@ -12,9 +12,9 @@
   * ~~[feature] [done] [Upgrade to Debian version 11 (bullseye), now: Buster](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Upgrade-to-Raspbian-version-11-Bullseye)~~
   * ~~[feature] [done] [Webinterface API](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Webinterface-API)~~
   * ~~[feature] [commited] Activate transmission; modify rc.local, update readme, add line to revision.json~~
+  * [feature] [approved*] [Transcoder integration](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Transcoder-integration) - settings by cli
   * [infrastructure] Release:
-    * Git: Rename tag v1.0 to v0.1
-      * https://stackoverflow.com/questions/1028649/how-do-you-rename-a-git-tag
+    * ~~Git: Rename tag v1.0 to v0.1~~
     * ~~Update CurrentVersion in revision.json & check for completeness~~
     * Integration-test
     * Git: Merge development to master
@@ -24,7 +24,6 @@
 * 0.3
   * [bug] [approved] Time on Pi lags 1 hour
   * [bug] [approved] [Get script(s) running on Debora's 'Frankenstein' laptop](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bbug%5D-Get-script(s)-running-on-Debora's-'Frankenstein'-laptop)
-  * [feature] [approved*] [Transcoder integration](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Transcoder-integration) - settings by cli
   * [feature] [approved*] [Better logfile management](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Better-logfile-management)
   * [feature] [approved*] [Backup](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Backup)
 * 1.0
