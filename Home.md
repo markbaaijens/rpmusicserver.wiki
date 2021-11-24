@@ -22,7 +22,8 @@
 
 # Backlog
 * 0.3
-  * [bug] [approved] Time on Pi lags 1 hour
+  * [feature] [new] Prevent deleting Muziek & Downloads by setting minimal rights
+  * [bug] [new] Time on Pi lags 1 hour
   * [bug] [approved] [Get script(s) running on Debora's 'Frankenstein' laptop](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bbug%5D-Get-script(s)-running-on-Debora's-'Frankenstein'-laptop)
   * [feature] [approved*] [Better logfile management](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Better-logfile-management)
   * [feature] [approved*] [Backup](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Backup)
