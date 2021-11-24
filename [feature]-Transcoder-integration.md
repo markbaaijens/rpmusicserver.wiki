@@ -31,7 +31,8 @@ Integrate [Transcoder](https://github.com/markbaaijens/transcoder) into RP Music
 
 # API
 * view/change settings (/media/usbdata/config/transcoder.json)
-* view logfile (realtime)
+  * api/ChangeSettingTranscoder/sourcefolder, should prefix with `/media/usbdata/user/Publiek/Muziek`
+* view logfile (pseudo realtime)
 
 # Usage
 Modify /media/usbdata/config/transcoder/transcoder.json; first by hand, later by a web-interface. If no value for sourcefolder and either oggfolder or mp3folder is given, Transcoder does nothing. Quality-levels are optional: if no values are given, Transcoder resorts to its own defaults.
