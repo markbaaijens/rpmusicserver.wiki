@@ -8,7 +8,8 @@ Integrate [Transcoder](https://github.com/markbaaijens/transcoder) into RP Music
 `sudo apt install flac`<br/>
 `sudo apt install python3-mutagen # alternative $ pip3 install mutagen`<br/>
 `sudo apt install python3-pil  # alternative $ pip3 install pillow`<br/>
-* [install-rp.sh] install transcoder executable<br/>
+* [install-rp.sh] install transcoder executable
+  * download from tag v1.0 of transcoder (must be applied)<br/>
 `wget https://raw.githubusercontent.com/markbaaijens/transcoder/master/transcoder.py -O /usr/local/bin/transcoder.py -q`<br>
 `chmod +x /usr/local/bin/transcoder.py`
 * [install-rp.sh] copy settings-file to /media/usbdata/config/transcoder-settings.json and change values if needed<br/>
@@ -20,7 +21,6 @@ Integrate [Transcoder](https://github.com/markbaaijens/transcoder) into RP Music
 `mp3bitrate = 0 # If NO value is given, value comes from default of transcoder = 128`<br/>
 * [install-rp.sh] create bash script /usr/local/bin/transcode
   * stored in rpmusicserver/files/system
-  * script reads from /media/usbdata/config/transcoder/settings.json and compiles the command on the fly
   * content (sample code)<br/>
 `python3 /usr/local/bin/transcoder.py --settingsfile /media/usbdata/config/transcoder.json`<br/>
 `chmod 777 $music_root_mp3/* -R -f`<br/>
