@@ -21,7 +21,8 @@ Integrate [Transcoder](https://github.com/markbaaijens/transcoder) into RP Music
 `mp3bitrate = 0 # If NO value is given, value comes from default of transcoder = 128`<br/>
 * [install-rp.sh] create bash script /usr/local/bin/transcode
   * stored in rpmusicserver/files/system
-  * content (sample code)<br/>
+  * content (sample code)
+    * skip trancoder if no sourcefolder/oggfolder/mp3folder<br/>
 `python3 /usr/local/bin/transcoder.py --settingsfile /media/usbdata/config/transcoder.json`<br/>
 `chmod 777 $music_root_mp3/* -R -f`<br/>
 `chmod 777 $music_root_ogg/* -R -f`<br/>
