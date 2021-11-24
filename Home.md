@@ -15,7 +15,8 @@
   * [infrastructure] Release:
     * Git: Rename tag v1.0 to v0.1
       * https://stackoverflow.com/questions/1028649/how-do-you-rename-a-git-tag
-    * Update CurrentVersion in revision.json & check for completeness
+    * ~~Update CurrentVersion in revision.json & check for completeness~~
+    * Integration-test
     * Git: Merge development to master
     * Git: Tag v0.2
 
