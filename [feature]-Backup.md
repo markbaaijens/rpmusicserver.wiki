@@ -17,8 +17,7 @@ User should be able to do a backup
   * [create mountpout by mkdir]
   * LABEL=usbbackup /media/usbbackup                          ext2    auto 0 0 
 * backup by rsync:
-  * `rsync --verbose --progress --delete --update -rta /media/usbdata/* /media/usbbackup --exclude /Downloads`
-    * exclude is not working!
+  * `rsync --verbose --progress --delete --update -rta /media/usbdata/* /media/usbbackup --exclude Downloads --exclude lost+found`
 * what is copied:
   * complete contents of usbdata-disk, starting in root '/'
 * how to fire up:
