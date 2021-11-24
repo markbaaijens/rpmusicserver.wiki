@@ -23,12 +23,11 @@ Integrate [Transcoder](https://github.com/markbaaijens/transcoder) into RP Music
   * stored in rpmusicserver/files/system
   * content (sample code)
     * skip trancoder if no sourcefolder/oggfolder/mp3folder<br/>
-`python3 /usr/local/bin/transcoder.py --settingsfile /media/usbdata/config/transcoder.json`<br/>
+`python3 /usr/local/bin/transcoder.py --settingsfile /media/usbdata/config/transcoder-settings.json`<br/>
 `chmod 777 $music_root_mp3/* -R -f`<br/>
 `chmod 777 $music_root_ogg/* -R -f`<br/>
 * [install-rp.sh] create entries in /etc/crontab<br/>
 `20 *    * * *   root    transcode  # Execute every hour`<br/>
-`#52 6    1 * *   root    rm /var/log/transcoder.log # Remove log every month`<br/>
 
 # API
 * view/change settings (/media/usbdata/config/transcoder.json)
