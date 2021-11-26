@@ -19,7 +19,7 @@
     * ~~Update CurrentVersion in revision.json & check for completeness~~
     * ~~Integration-test~~
     * ~~Git: Merge development to master~~
-    * Git: Tag v0.2
+    * ~~Git: Tag v0.2~~
 
 # Backlog
 * 0.3
