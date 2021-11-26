@@ -6,14 +6,14 @@
 * 0.1
   * ~~[feature] Scripts for basic installation for first production version~~
 * 0.2 (requires a re-install b/c changing the hostname has been moved to the burn-script)
-  * ~~[infrastructure] [done] Merge branch `research-web-interface`; move from `master` to `develop` as the default branch~~
-  * ~~[feature] [done] [Update command](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Update-command) - for inline updating~~
-  * ~~[feature] [done] [Change installation defaults](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Change-installation-defaults) => hostname = rpms password = rpms~~
-  * ~~[feature] [done] [Upgrade to Debian version 11 (bullseye), now: Buster](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Upgrade-to-Raspbian-version-11-Bullseye)~~
-  * ~~[feature] [done] [Webinterface API](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Webinterface-API)~~
-  * ~~[feature] [commited] Activate transmission; modify rc.local, update readme, add line to revision.json~~
+  * ~~[infrastructure] Merge branch `research-web-interface`; move from `master` to `develop` as the default branch~~
+  * ~~[feature] [Update command](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Update-command) - for inline updating~~
+  * ~~[feature] [Change installation defaults](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Change-installation-defaults) => hostname = rpms password = rpms~~
+  * ~~[feature] [Upgrade to Debian version 11 (bullseye), now: Buster](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Upgrade-to-Raspbian-version-11-Bullseye)~~
+  * ~~[feature] [Webinterface API](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Webinterface-API)~~
+  * ~~[feature] Activate transmission; modify rc.local, update readme, add line to revision.json~~
   * [bug] [approved] If updating from other than `master`, do not check versions
-  * [feature] [approved*] [Transcoder integration](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Transcoder-integration) - settings by cli
+  * ~~[feature] [Transcoder integration](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Transcoder-integration)~~
   * [infrastructure] Release:
     * ~~Git: Rename tag v1.0 to v0.1~~
     * ~~Update CurrentVersion in revision.json & check for completeness~~
