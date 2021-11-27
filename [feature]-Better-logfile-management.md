@@ -1,5 +1,6 @@
 # Description
 Logfiles tend to grow indefinitely, so once in a while they should be truncated to prevent a full disk
+https://www.digitalocean.com/community/tutorials/how-to-manage-logfiles-with-logrotate-on-ubuntu-16-04
 
 ## Log clients
 * Transcoder => /media/usbdata/rpms/logs/transcoder.log
