@@ -39,3 +39,16 @@ User should be able to do a backup
 * monitor progress `api/GetBackupProgress` (pseudo realtime, by tailing `backup-details.log`)
 * show log backup.log `api/GetBackupLog/x`
 * extend `api/GetDiskList`
+
+## Projects
+* script for formatting usbbackup-disk as ext2
+* extend /etc/fstab
+* create command backup-server in $source/files
+* install backup-server file in /usr/local/bin
+* implement logging
+  - event-based
+  - details
+* implement API as described
+
+
+
