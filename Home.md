@@ -25,10 +25,10 @@
 
 # Backlog
 * 0.3
-  * [feature] [new] Push system messages to Telegram
+  * [feature] [new] Push messages to Telegram
     * https://www.geeksforgeeks.org/send-message-to-telegram-user-using-python/
-    * scans api-log for errors/404
-    * system-events
+    * by configuration
+      * scans api-log for errors/404
       * boot, shutdown server
       * update-command
       * ssh-access
