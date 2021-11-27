@@ -41,6 +41,7 @@ User should be able to do a backup
 * extend `api/GetDiskList`
 
 ## Projects
+* test if etx2 is readable in Linux, Windows en MacOS
 * script for formatting usbbackup-disk as ext2
 * extend /etc/fstab
 * create command backup-server in $source/files
