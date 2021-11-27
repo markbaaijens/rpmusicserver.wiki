@@ -1,7 +1,6 @@
 # Push messages to Telegram
 Push system messages of RMPS to a (personal) Telegram-bot aka push notifications. Types of messages is by user-configuration.
 
-## Info
 * https://www.geeksforgeeks.org/send-message-to-telegram-user-using-python/
 
 ## Messages
@@ -20,6 +19,6 @@ Push system messages of RMPS to a (personal) Telegram-bot aka push notifications
 1. API: modify settings in telegram-settings.json api/SetTelegramSettingApiKey etc.
 1. API: extend API-documentation /api/GetApiList
 1. API: create test for each new call
-1. Documentation in README.md and revision.json
+1. Documentation in README.md
 1. Adding feature in revision.json
 
