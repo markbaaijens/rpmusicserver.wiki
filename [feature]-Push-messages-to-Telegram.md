@@ -1,6 +1,8 @@
 # Push messages to Telegram
+Push system messages of RMPS to a Telegram-bot aka push notifications
 
-## Inf0
+
+## Info
 * https://www.geeksforgeeks.org/send-message-to-telegram-user-using-python/
 
 Messages (by userconfiguration)
