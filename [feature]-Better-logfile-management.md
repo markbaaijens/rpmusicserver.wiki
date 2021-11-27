@@ -2,10 +2,10 @@
 Logfiles tend to grow indefinitely, so once in a while they should be truncated to prevent a full disk
 
 ## Log clients
-* [not yet implemented] Transcoder => /var/log (?)
-* Web-API => /media/usbdata/config/api.log
-* Update-command => /media/usbdata/config/update.log
-* LMS /media/usbdata/config/docker/lms/logs
+* Transcoder => /media/usbdata/rpms/logs/transcoder.log
+* Web-API => /media/usbdata/rpms/logs/api.log
+* Update-command => /media/usbdata/rpms/logs/update.log
+* LMS /media/usbdata/rpms/config/docker/lms/logs
 
 # Possible solution
 * use logrotate to cut the logs (now done by a crontab entry)?
