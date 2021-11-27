@@ -25,6 +25,15 @@
 
 # Backlog
 * 0.3
+  * [feature] [new] Push system messages to Telegram
+    * https://www.geeksforgeeks.org/send-message-to-telegram-user-using-python/
+    * scans api-log for errors/404
+    * system-events
+      * boot, shutdown server
+      * update-command
+      * ssh-access
+      * files transcoded by transcoder-log: transcoded to mp3: <> 0 || transcoded to ogg: <> 0 
+      * backup start/end
   * [feature] [new] Prevent deleting Muziek & Downloads by setting minimal rights
   * [bug] [new] Time on Pi lags 1 hour
   * [bug] [approved] [Get script(s) running on Debora's 'Frankenstein' laptop](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bbug%5D-Get-script(s)-running-on-Debora's-'Frankenstein'-laptop)
