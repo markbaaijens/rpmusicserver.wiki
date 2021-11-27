@@ -1,11 +1,10 @@
 # Push messages to Telegram
-Push system messages of RMPS to a Telegram-bot aka push notifications
-
+Push system messages of RMPS to a (personal) Telegram-bot aka push notifications. Types of messages is by user-configuration.
 
 ## Info
 * https://www.geeksforgeeks.org/send-message-to-telegram-user-using-python/
 
-Messages (by userconfiguration)
+## Messages
 * scans api-log for errors/404
 * boot, shutdown server
 * update-command
