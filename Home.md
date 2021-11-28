@@ -25,7 +25,7 @@
 
 # Backlog
 * 0.3
-  * [feature] [Push messages to Telegram](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Push-messages-to-Telegram)
+  * [feature] [Push notifications to Telegram](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Push-notifications-to-Telegram)
   * [feature] Prevent deleting Muziek & Downloads by setting minimal rights
   * [bug] Time on Pi lags 1 hour
   * [bug] [Get script(s) running on Debora's 'Frankenstein' laptop](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bbug%5D-Get-script(s)-running-on-Debora's-'Frankenstein'-laptop)
