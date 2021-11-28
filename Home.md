@@ -4,22 +4,22 @@
 (see revision.json in [master](https://github.com/markbaaijens/rpmusicserver/blob/master/revision.json) or [develop](https://github.com/markbaaijens/rpmusicserver/blob/develop/revision.json))
 
 * 0.3
-  * [feature] [Push notifications to Telegram](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Push-notifications-to-Telegram)
-  * [feature] Prevent deleting Muziek & Downloads by setting minimal rights
+  * [Push notifications to Telegram](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Push-notifications-to-Telegram)
+  * Prevent deleting Muziek & Downloads by setting minimal rights
   * ~~[bug] Time on Pi lags 1 hour~~
-  * [feature] ~~[Better logfile management](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Better-logfile-management)~~
-  * [feature] [Backup](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Backup)
+  * ~~[Better logfile management](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Better-logfile-management)~~
+  * [Backup](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Backup)
 * 0.2 (requires a re-install b/c changing the hostname has been moved to the burn-script)
   * ~~[infrastructure] Merge branch `research-web-interface`; move from `master` to `develop` as the default branch~~
-  * ~~[feature] [Update command](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Update-command) - for inline updating~~
-  * ~~[feature] [Change installation defaults](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Change-installation-defaults) => hostname = rpms password = rpms~~
-  * ~~[feature] [Upgrade to Debian version 11 (bullseye), now: Buster](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Upgrade-to-Raspbian-version-11-Bullseye)~~
-  * ~~[feature] [Webinterface API](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Webinterface-API)~~
-  * ~~[feature] Activate transmission; modify rc.local, update readme, add line to revision.json~~
-  * ~~[bug] [approved] If updating from other than `master`, do not check versions~~
-  * ~~[feature] [Transcoder integration](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Transcoder-integration)~~
+  * ~~[Update command](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Update-command) - for inline updating~~
+  * ~~[Change installation defaults](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Change-installation-defaults) => hostname = rpms password = rpms~~
+  * ~~[Upgrade to Debian version 11 (bullseye), now: Buster](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Upgrade-to-Raspbian-version-11-Bullseye)~~
+  * ~~[Webinterface API](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Webinterface-API)~~
+  * ~~Activate transmission; modify rc.local, update readme, add line to revision.json~~
+  * ~~[bug] If updating from other than `master`, do not check versions~~
+  * ~~[Transcoder integration](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Transcoder-integration)~~
   * ~~[bug] Renamed LMS from to 'RP Music Server'~~
-  * ~~[feature] Splitted config-folder into /rpms/config for config and /rmps/logs for logs~~
+  * ~~Splitted config-folder into /rpms/config for config and /rmps/logs for logs~~
   * [infrastructure] Release:
     * ~~Git: Rename tag v1.0 to v0.1~~
     * ~~Update CurrentVersion in revision.json & check for completeness~~
@@ -27,26 +27,26 @@
     * ~~Git: Merge development to master~~
     * ~~Git: Tag v0.2~~
 * 0.1
-  * ~~[feature] Scripts for basic installation for first production version~~
+  * ~~Scripts for basic installation for first production version~~
 
 # Backlog
 * 1.0
-  * [feature] [Webinterface frontend (functional)](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Webinterface-frontend-(functional))
-  * [feature] [DR14Tool integration](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-DR14Tool-integration)
+  * [Webinterface frontend (functional)](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Webinterface-frontend-(functional))
+  * [DR14Tool integration](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-DR14Tool-integration)
 * 1.1
-  * [feature] [Webinterface frontend (eye-candy)](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Webinterface-frontend-(eye-candy))
+  * [Webinterface frontend (eye-candy)](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Webinterface-frontend-(eye-candy))
 * other
-  * [feature] Disable mysqueezebox.com
-  * [feature] Integration of [fakeflac](https://github.com/mevdschee/fakeflac); tool should scan source-folder, calculate for each flac-file the 'fake-value' = 0 - 100 and produce a file like dr14.txt
-  * [feature] Install squeezelite
+  * Disable mysqueezebox.com
+  * Integration of [fakeflac](https://github.com/mevdschee/fakeflac); tool should scan source-folder, calculate for each flac-file the 'fake-value' = 0 - 100 and produce a file like dr14.txt
+  * Install squeezelite
     * config in config file /media/usbdata/config/settings.json
     * API squeezelite configuration
-  * [feature] flexible mounting (webinterface/copy fstab => usbdisk, etc.)
-  * [feature] (install-rp.sh) users:
+  * Flexible mounting (webinterface/copy fstab => usbdisk, etc.)
+  * (install-rp.sh) users:
     * delete obsolete users like ubuntu, pi, etc.
     * create user 'user'(+ password)
     * change root-password
-  * [feature] Extra settings
+  * Extra settings
     * API: modify IP address (raspi-config); stored in /media/usbdata/config/settings.json
     * API: modify wifi settings (raspi-config); stored in /media/usbdata/config/settings.json
 
