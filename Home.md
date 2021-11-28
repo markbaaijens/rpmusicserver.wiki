@@ -8,7 +8,7 @@
   * [feature] Prevent deleting Muziek & Downloads by setting minimal rights
   * ~~[bug] Time on Pi lags 1 hour~~
   * [bug] [Get script(s) running on Debora's 'Frankenstein' laptop](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bbug%5D-Get-script(s)-running-on-Debora's-'Frankenstein'-laptop)
-  * [feature] [Better logfile management](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Better-logfile-management)
+  * [feature] ~~[Better logfile management](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Better-logfile-management)~~
   * [feature] [Backup](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Backup)
 * 0.2 (requires a re-install b/c changing the hostname has been moved to the burn-script)
   * ~~[infrastructure] Merge branch `research-web-interface`; move from `master` to `develop` as the default branch~~
