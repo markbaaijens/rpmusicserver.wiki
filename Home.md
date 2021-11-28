@@ -3,8 +3,13 @@
 # Revision history 
 (see revision.json in [master](https://github.com/markbaaijens/rpmusicserver/blob/master/revision.json) or [develop](https://github.com/markbaaijens/rpmusicserver/blob/develop/revision.json))
 
-* 0.1
-  * ~~[feature] Scripts for basic installation for first production version~~
+* 0.3
+  * [feature] [Push notifications to Telegram](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Push-notifications-to-Telegram)
+  * [feature] Prevent deleting Muziek & Downloads by setting minimal rights
+  * [bug] Time on Pi lags 1 hour
+  * [bug] [Get script(s) running on Debora's 'Frankenstein' laptop](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bbug%5D-Get-script(s)-running-on-Debora's-'Frankenstein'-laptop)
+  * [feature] [Better logfile management](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Better-logfile-management)
+  * [feature] [Backup](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Backup)
 * 0.2 (requires a re-install b/c changing the hostname has been moved to the burn-script)
   * ~~[infrastructure] Merge branch `research-web-interface`; move from `master` to `develop` as the default branch~~
   * ~~[feature] [Update command](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Update-command) - for inline updating~~
@@ -22,15 +27,10 @@
     * ~~Integration-test~~
     * ~~Git: Merge development to master~~
     * ~~Git: Tag v0.2~~
+* 0.1
+  * ~~[feature] Scripts for basic installation for first production version~~
 
 # Backlog
-* 0.3
-  * [feature] [Push notifications to Telegram](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Push-notifications-to-Telegram)
-  * [feature] Prevent deleting Muziek & Downloads by setting minimal rights
-  * [bug] Time on Pi lags 1 hour
-  * [bug] [Get script(s) running on Debora's 'Frankenstein' laptop](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bbug%5D-Get-script(s)-running-on-Debora's-'Frankenstein'-laptop)
-  * [feature] [Better logfile management](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Better-logfile-management)
-  * [feature] [Backup](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Backup)
 * 1.0
   * [feature] [Webinterface frontend (functional)](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Webinterface-frontend-(functional))
   * [feature] [DR14Tool integration](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-DR14Tool-integration)
