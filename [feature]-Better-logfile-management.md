@@ -7,11 +7,12 @@ https://www.digitalocean.com/community/tutorials/how-to-manage-logfiles-with-log
 * Web-API => /media/usbdata/rpms/logs/api.log
 * Update-command => /media/usbdata/rpms/logs/update.log
 * LMS /media/usbdata/rpms/config/docker/lms/logs
+* Transmissio => no log files found
 
 # Possible solution
 * use logrotate to cut the logs (now done by a crontab entry)?
   * can logrotate handle other locations than /var/logs?
 
 # Projects
-1. Streamline log locations
+1. ~~Streamline log locations~~
 1. Implement solution for truncating log files (logrotate?)
