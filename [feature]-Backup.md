@@ -31,7 +31,7 @@ User should be able to do a server-based backup. Meaning, the backup-disk is hoo
 * what is copied:
   * complete contents of usbdata-disk, starting in root '/'
 * how to fire up:
-  * bash-command: `backup-rpms`
+  * bash-command: `backup-server`
     * mount usbbackup-disk
     * backup (rsync)
     * safe disconnect `sync`
@@ -51,10 +51,10 @@ User should be able to do a server-based backup. Meaning, the backup-disk is hoo
 * extend `api/GetDiskList`
 
 ## Projects
-* test if etx2 is readable in Linux, Windows en MacOS
-* script for formatting usbbackup-disk as ext2
+* test if etx2 is readable across Linux, Windows en MacOS
+* extend script format-uskdisk.sh for formatting disk as ext2
 * extend /etc/fstab
-* create command backup-server in $source/files
+* create command `backup-server` in $source/files/usr/local/bin
 * install backup-server file in /usr/local/bin
 * implement logging
   - event-based
