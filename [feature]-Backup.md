@@ -48,7 +48,7 @@ User should be able to do a server-based backup. Meaning, the backup-disk is hoo
 # API
 * start backup `api/DoBackup`
   * must be given as async (use `nohup`) to end the call as soon as possible
-* monitor progress `api/GetBackupProgress` (pseudo realtime, by tailing `backup-details.log`)
+* monitor progress `api/GetBackupDetails` (pseudo realtime, by tailing `backup-details.log`)
 * show log backup.log `api/GetBackupLog/x`
 * extend `api/GetDiskList`
 
