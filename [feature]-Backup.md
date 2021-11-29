@@ -2,16 +2,18 @@
 User should be able to do a server-based backup. Meaning, the backup-disk is hooked up with the server, not a client machine. Server-based backup has the advantage of being much faster, in copying itself but also in transferring meta-data (seconds instead of minutes).
 
 # Implementation
-* disk-type
-  * exfat is not (yet) natively supported under Ubuntu 20.04
+* disk-type choice
+  * exfat is not (yet) natively supported under Ubuntu 20.04 b/c it is proprietary
+    * https://askubuntu.com/questions/100278/how-do-i-install-and-mount-an-exfat-partition
   * fat32 cannot backup files > 4 GB
   * NTFS is too much Windows-like
   * ext3/4
     * journaled, not suitable for mobile disks
     * rights issues when mounted as non-root
     * cannot be read in Windows without loading drivers
-  * ext2 should not have all of the disadvantages above
-  * => ext2 it should be (test for compatability across OS'es)
+  * ext2 cannot be mounted by default on Windows
+    * https://www.diskinternals.com/linux-reader/access-linux-ext2-or-ext3/
+  * => ext2 it should be (test for compatability across OS'es e.q. MacOS)
 * disk: type = ext2, label = usbbackup 
   * [wipedisk]
   * mkfs.ext2 -F -L 'usbbackup' '/dev/sda1'
