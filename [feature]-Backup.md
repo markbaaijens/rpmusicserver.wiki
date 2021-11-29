@@ -52,7 +52,7 @@ User should be able to do a server-based backup. Meaning, the backup-disk is hoo
 * show log backup.log `api/GetBackupLog/x`
 * extend `api/GetDiskList`
 
-## Projects
+# Projects
 * test if etx2 is readable across Linux, Windows en MacOS
 * extend script format-uskdisk.sh for formatting disk as ext2
 * extend /etc/fstab
