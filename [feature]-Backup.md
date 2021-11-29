@@ -1,5 +1,5 @@
 # Description
-User should be able to do a server-based backup. Meaning, the backup-disk is hooked up with the server, not a client machine. Server-based backup is the advantage of being much faster, in copying itself but also in transferring meta-data (seconds instead of minutes).
+User should be able to do a server-based backup. Meaning, the backup-disk is hooked up with the server, not a client machine. Server-based backup has the advantage of being much faster, in copying itself but also in transferring meta-data (seconds instead of minutes).
 
 # Implementation
 * disk: type = ext2, label = usbbackup (exfat is not (yet) natively supported under Ubuntu 20.04)
