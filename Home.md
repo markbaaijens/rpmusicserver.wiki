@@ -9,6 +9,7 @@
   * ~~[bug] Time on Pi lags 1 hour~~
   * ~~[Better logfile management](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Better-logfile-management)~~
   * [Backup](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Backup)
+  * Extend api/GetMachineInfo with RpModel => cat /proc/device-tree/model
 * 0.2 (requires a re-install b/c changing the hostname has been moved to the burn-script)
   * ~~[infrastructure] Merge branch `research-web-interface`; move from `master` to `develop` as the default branch~~
   * ~~[Update command](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Update-command) - for inline updating~~
