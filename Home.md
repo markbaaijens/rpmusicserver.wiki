@@ -40,6 +40,7 @@
     * [Kivy-tutorial](https://www.youtube.com/watch?v=bMHK6NDVlCM&list=PLzMcBGfZo4-kSJVMyYeOQ8CXJ3z1k7gHn&index=1); use kivy-language for a css-
 like design
     * [Android-app with kivy](https://www.youtube.com/watch?v=6gNpSuE01qE)
+    * [Rebuild WhatsApp with kivy](https://www.youtube.com/watch?v=PaaVaBNIFnM)
 * other
   * Disable mysqueezebox.com
   * Integration of [fakeflac](https://github.com/mevdschee/fakeflac); tool should scan source-folder, calculate for each flac-file the 'fake-value' = 0 - 100 and produce a file like dr14.txt
