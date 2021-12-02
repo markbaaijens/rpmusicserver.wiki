@@ -7,3 +7,7 @@ ALL api-calls (info or commands) must be handled by this web-interface.
 # Technical
 
 Webserver is based on flask, see https://github.com/markbaaijens/web-demo for inspiration.
+
+Extra
+* Use flask-function `url_for` to find the function/url instead of hardcoding
+* do not use a seperate web-server for API but instead reference the underlying function directly
