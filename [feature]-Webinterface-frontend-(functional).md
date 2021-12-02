@@ -10,4 +10,6 @@ Webserver is based on flask, see https://github.com/markbaaijens/web-demo for in
 
 Extra
 * Use flask-function `url_for` to find the function/url instead of hardcoding
+  * {{ url_for('<view-function>') }}
+  * {{ url_for('<view-function>, parameter=x') }}
 * do not use a seperate web-server for API but instead reference the underlying function directly
