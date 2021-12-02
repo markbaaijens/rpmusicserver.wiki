@@ -11,7 +11,7 @@
   * [Backup](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Backup)
   * Extend api/GetMachineInfo 
     * with RpModel => cat /proc/device-tree/model
-    * with CpuTemp => ?
+    * with CpuTemp => vcgencmd measure_temp
   * Kill docker-containers before reboot/shutdown for faster halt (now in install-rp.sh)
     * https://ccm.net/faq/3348-execute-a-script-at-startup-and-shutdown-on-ubuntu
   * [infrastructure] Release:
