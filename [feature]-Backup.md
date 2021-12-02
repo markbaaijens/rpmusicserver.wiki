@@ -7,7 +7,7 @@ User should be able to do a server-based backup. Meaning, the backup-disk is hoo
     * https://askubuntu.com/questions/100278/how-do-i-install-and-mount-an-exfat-partition
     * gparted cannot format exfat
   * fat32 cannot backup files > 4 GB
-    * universal access by all OS'es
+    * universal access by all OS'es; no rights issues
   * NTFS is too much Windows-like
   * ext3/4
     * journaled, not suitable for mobile disks
@@ -16,6 +16,7 @@ User should be able to do a server-based backup. Meaning, the backup-disk is hoo
   * ext2 cannot be mounted by default on Windows
     * https://www.diskinternals.com/linux-reader/access-linux-ext2-or-ext3/
     * ext cannot be accessed by MacOS or Windows (only with specific drivers)
+    * rights issues when mounted as non-root
   * => ext2 it should be (test for compatibility across OS'es e.q. MacOS)
 * disk: type = ext2, label = usbbackup 
   * [wipedisk]
