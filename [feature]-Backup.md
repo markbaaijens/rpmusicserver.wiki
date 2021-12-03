@@ -17,10 +17,11 @@ User should be able to do a server-based backup. Meaning, the backup-disk is hoo
     * https://www.diskinternals.com/linux-reader/access-linux-ext2-or-ext3/
     * ext cannot be accessed by MacOS or Windows (only with specific drivers)
     * rights issues when mounted as non-root
-  * => ext2 it should be (test for compatibility across OS'es e.q. MacOS)
-* disk: type = ext2, label = usbbackup 
+  * => fat32 it should be
+* format disk: type = fat32, label = usbbackup 
   * [wipedisk]
-  * mkfs.ext2 -F -L 'usbbackup' '/dev/sda1'
+  * [todo] mkfs.ext2 -F -L 'usbbackup' '/dev/sda1'
+  * sudo fatlabel /dev/sda1 usbbackup
   * samba
     * mkdir -p /media/mark/usbbackup/backup/server/publiek
     * sudo chmod 777 -R /media/mark/usbbackup
