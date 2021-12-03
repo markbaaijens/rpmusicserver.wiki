@@ -76,6 +76,7 @@ User should be able to do a server-based backup. Meaning, the backup-disk is hoo
     * sudo rsync --verbose --progress --delete --update -rt /media/usbdata/* /media/usbbackup --exclude Downloads --exclude lost+found
   * ext2 
     * rsync --verbose --progress --delete --update -rta /media/usbdata/* /media/usbbackup --exclude Downloads --exclude lost+found
+  * sync
 * install backup-server file in /usr/local/bin
 * implement logging
   - event-based
