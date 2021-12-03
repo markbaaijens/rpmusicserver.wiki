@@ -60,9 +60,22 @@ User should be able to do a server-based backup. Meaning, the backup-disk is hoo
 # Projects
 * test if etx2 is readable across Linux, Windows en MacOS
 * find out automount vfat by label (ext2 is auto-mounting)
-* extend script format-uskdisk.sh for formatting disk as ext2
+* extend script format-uskdisk.sh for formatting usbbackup-disk
+  * fat32
+    * [todo] mkfs.ext2 -F -L 'usbbackup' '/dev/sda1'
+    * sudo fatlabel /dev/sda1 usbbackup
+  * ext2 
+    * mkfs.ext2 -F -L 'usbbackup' '/dev/sda1'
 * extend /etc/fstab
+  * fat32: LABEL=usbbackup /media/usbbackup vfat auto 0 0 
+    * [todo] auto-mount is not working
+  * ext2: LABEL=usbbackup /media/usbbackup ext2 auto 0 0 
 * create command `backup-server` in $source/files/usr/local/bin
+  * fat32
+    * sudo mount -a
+    * sudo rsync --verbose --progress --delete --update -rt /media/usbdata/* /media/usbbackup --exclude Downloads --exclude lost+found
+  * ext2 
+    * rsync --verbose --progress --delete --update -rta /media/usbdata/* /media/usbbackup --exclude Downloads --exclude lost+found
 * install backup-server file in /usr/local/bin
 * implement logging
   - event-based
