@@ -59,6 +59,7 @@ User should be able to do a server-based backup. Meaning, the backup-disk is hoo
 
 # Projects
 * test if etx2 is readable across Linux, Windows en MacOS
+* find out automount vfat by label (ext2 is auto-mounting)
 * extend script format-uskdisk.sh for formatting disk as ext2
 * extend /etc/fstab
 * create command `backup-server` in $source/files/usr/local/bin
