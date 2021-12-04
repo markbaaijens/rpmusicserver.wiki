@@ -1,14 +1,14 @@
 ## Description
-Auto-mount disk, auto-start backup, notification by LED. This notification-LED on RPMS-server informs the user in each step op the mount- and backup-process.
+Auto-mount disk, auto-start backup, notification by LED. This notification-LED on the RPMS-server informs the user of each step in the mount- and backup-process.
 
 ## Use-case
-* Start: backup-LED is off
+* Start: backup-LED on RPMS-server is [off]
 * User takes his USB backup-disk and connects it to the RPMS-server
-* Disk is auto-mounted; LED turns on
-* After auto-mounting, the backup is auto-started; LED starts blinking
-* After backup, LED stops blinking and turns on, indicating backup has finished
-* Disk is auto-unmounted; LED turns off, indicating drive has been unmounted
-* User can safely disconnect the drive after LED has been turned off
+* Disk is auto-mounted; LED turns [on]
+* After auto-mounting, the backup is auto-started; LED starts [blinking]
+* After backup, LED stops blinking and turns [on], indicating backup has finished
+* Disk is auto-unmounted; LED turns [off], indicating drive has been unmounted
+* User can safely disconnect the drive after LED has been turned [off]
 
 ## LED-functions
 * off => no backup-disk present
