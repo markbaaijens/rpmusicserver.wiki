@@ -7,4 +7,5 @@ Auto-mount disk, auto-start backup, notification by LED
 * LED = blinking => backup in progress (switches to on when ready and to off after auto-unmount)
 
 ## Info
-* https://www.blinkstick.com/
+* [Simple/cheap LED on pin](https://www.circuitbasics.com/how-to-control-led-using-raspberry-pi-and-python/)
+* [USB-led commercial](https://www.blinkstick.com/)
