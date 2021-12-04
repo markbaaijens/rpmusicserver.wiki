@@ -44,7 +44,7 @@
 
 # Backlog
 * 0.4
-  * Enhanced backup: auto-mount disk, auto-start backup, n0tification by LED (pin or usb-based)
+  * [Enhanced backup: auto-mount disk, auto-start backup, notification by LED](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Enhanced-backup-(auto-iunt,-auto-start,-notification))
     * LED = off => na harddisk present
     * LED = on => harddisk mounted
     * LED = blinking => backup in progress (switches to on when ready and to off after auto-unmount)
