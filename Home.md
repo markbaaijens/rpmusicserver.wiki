@@ -43,6 +43,11 @@
   * ~~Scripts for basic installation for first production version~~
 
 # Backlog
+* 0.4
+  * Enhanced backup: auto-mount disk, auto-start backup, n0tification by LED (pin or usb-based)
+    * LED = off => na harddisk present
+    * LED = on => harddisk mounted
+    * LED = blinking => backup in progress (switches to on when ready and to off after auto-unmount)
 * 1.0
   * [Webinterface frontend (functional)](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Webinterface-frontend-(functional))
   * [DR14Tool integration](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-DR14Tool-integration)
