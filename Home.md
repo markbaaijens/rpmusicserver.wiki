@@ -44,7 +44,7 @@
 
 # Backlog
 * 0.4
-  * [Enhanced backup: auto-mount disk, auto-start backup, notification by LED]([feature] Enhanced backup (auto-mount, auto-start, notification)))
+  * [Enhanced backup: auto-mount disk, auto-start backup, notification by LED](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Enhanced-backup-(auto-mount,-auto-start,-notification)
 * 1.0
   * [Webinterface frontend (functional)](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Webinterface-frontend-(functional))
   * [DR14Tool integration](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-DR14Tool-integration)
