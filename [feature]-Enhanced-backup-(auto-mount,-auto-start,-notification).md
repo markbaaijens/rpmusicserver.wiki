@@ -11,9 +11,9 @@ Auto-mount disk, auto-start backup, notification by LED. This notification-LED o
 * User can safely disconnect the drive after LED has been turned off
 
 ## LED-functions
-* LED = off => na harddisk present
-* LED = on => harddisk mounted
-* LED = blinking => backup in progress (switches to on when ready and to off after auto-unmount)
+* off => no backup-disk present
+* on => backup-disk is connected and mounted
+* blinking => backup is in progress
 
 ## Info
 * LED-options
