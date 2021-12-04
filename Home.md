@@ -8,7 +8,7 @@
   * Prevent deleting Muziek & Downloads by setting minimal rights
   * ~~[bug] Time on Pi lags 1 hour~~
   * ~~[Better logfile management](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Better-logfile-management)~~
-  * [Backup](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Backup)
+  * [Backup - server-based](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Backup---server-based)
   * Extend api/GetMachineInfo 
     * with RpModel => cat /proc/device-tree/model
     * with CpuTemp => vcgencmd measure_temp
