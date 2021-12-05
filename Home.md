@@ -14,9 +14,7 @@
     * with CpuTemp => vcgencmd measure_temp
   * Kill docker-containers before reboot/shutdown for faster halt (now in install-rp.sh)
     * https://ccm.net/faq/3348-execute-a-script-at-startup-and-shutdown-on-ubuntu
-  * Document system requirements
-    * [minimum] Raspberry Pi 3 B+ (1 GB)
-    * [recommended] Raspberry Pi 4 B (4 GB)
+  * ~~Document system requirements~~
   * [infrastructure] Release:
     * Update CurrentVersion in revision.json & check for completeness
     * Integration-test
