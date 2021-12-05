@@ -9,9 +9,7 @@
   * ~~[bug] Time on Pi lags 1 hour~~
   * ~~[Better logfile management](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Better-logfile-management)~~
   * [Backup - server-based](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Backup---server-based)
-  * Extend api/GetMachineInfo 
-    * with RpModel => cat /proc/device-tree/model
-    * with CpuTemp => vcgencmd measure_temp
+  * ~~Extend api/GetMachineInfo with RpModel and CpuTemp~~
   * Kill docker-containers before reboot/shutdown for faster halt (now in install-rp.sh)
     * https://ccm.net/faq/3348-execute-a-script-at-startup-and-shutdown-on-ubuntu
   * ~~Document system requirements~~
