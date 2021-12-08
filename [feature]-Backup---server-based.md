@@ -68,12 +68,13 @@ User should be able to do a server-based backup. Meaning, the backup-disk is hoo
     * mkfs.ext2 -F -L 'usbbackup' '/dev/sda1'
 * extend /etc/fstab
   * fat32: LABEL=usbbackup /media/usbbackup vfat auto 0 0 
-    * [todo] auto-mount is not working
+    * => auto-mount is NOT working
   * ext2: LABEL=usbbackup /media/usbbackup ext2 auto 0 0 
 * create command `backup-server` in $source/files/usr/local/bin
   * fat32
     * sudo mount -a
     * sudo rsync --verbose --progress --delete --update -rt /media/usbdata/* /media/usbbackup --exclude Downloads --exclude lost+found
+    * => gives lots of trouble with rights issues while syncing; note that the 'a' option (-rta) has already been removed due to these problems
   * ext2 
     * rsync --verbose --progress --delete --update -rta /media/usbdata/* /media/usbbackup --exclude Downloads --exclude lost+found
   * sync
