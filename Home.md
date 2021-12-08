@@ -52,7 +52,7 @@ like design
     * [Android-app with kivy](https://www.youtube.com/watch?v=6gNpSuE01qE)
     * [Rebuild WhatsApp with kivy](https://www.youtube.com/watch?v=PaaVaBNIFnM)
 * other
-  * Disaster-recovery: copy all (user)data from usbbackup to usbdata
+  * [documentation] Disaster-recovery: burn sd-card, format usbdata-disk, copy all (user)data from usbbackup to usbdata
   * [Proper-WSGI-production-server](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Proper-WSGI-production-server)
   * Disable mysqueezebox.com
   * Integration of [fakeflac](https://github.com/mevdschee/fakeflac); tool should scan source-folder, calculate for each flac-file the 'fake-value' = 0 - 100 and produce a file like dr14.txt
