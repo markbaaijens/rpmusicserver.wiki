@@ -12,6 +12,8 @@
   * ~~Extend api/GetMachineInfo with RpModel and CpuTemp~~
   * ~~Kill docker-containers for faster reboot after install~~
   * ~~Document system requirements~~
+  * Document in readme when hostname cannot be found
+  * Remove filter in disk-detection; remove default
   * [infrastructure] Release:
     * Update CurrentVersion in revision.json & check for completeness
     * Integration-test
