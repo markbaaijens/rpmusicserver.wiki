@@ -17,7 +17,7 @@ User should be able to do a server-based backup. Meaning, the backup-disk is hoo
     * https://www.diskinternals.com/linux-reader/access-linux-ext2-or-ext3/
     * ext cannot be accessed by MacOS or Windows (only with specific drivers)
     * rights issues when mounted as non-root
-  * => fat32 it should be
+  * => ext2 it should be (by exposing backup-data as samba-share, disktype becomes mostly irrelevant)
 * format disk: type = fat32, label = usbbackup 
   * [wipedisk]
   * [todo] mkfs.ext2 -F -L 'usbbackup' '/dev/sda1'
@@ -58,8 +58,8 @@ User should be able to do a server-based backup. Meaning, the backup-disk is hoo
 * extend `api/GetDiskList`
 
 # Projects
-* test if etx2 is readable across Linux, Windows en MacOS
-* find out automount vfat by label (ext2 is auto-mounting)
+* ~~test if etx2 is readable across Linux, Windows en MacOS => no, but backup-data will be exposed by samba~~
+* ~~test ext2 automount~~
 * extend script format-uskdisk.sh for formatting usbbackup-disk
   * fat32
     * [todo] mkfs.ext2 -F -L 'usbbackup' '/dev/sda1'
