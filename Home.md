@@ -35,7 +35,7 @@
     * ~~Git: Merge development to master~~
     * ~~Git: Tag v0.2~~
 * 0.1
-  * ~~Scripts for basic installation for first production version~~
+  * ~~Scripts for basic installation for first production version; functions: LMS & Samba~~
 
 # Backlog
 * 0.4
