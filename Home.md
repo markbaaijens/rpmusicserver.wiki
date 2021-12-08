@@ -26,7 +26,7 @@
   * ~~Activate transmission; modify rc.local, update readme, add line to revision.json~~
   * ~~[bug] If updating from other than `master`, do not check versions~~
   * ~~[Transcoder integration](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Transcoder-integration)~~
-  * ~~[bug] Renamed LMS from to 'RP Music Server'~~
+  * ~~[bug] Renamed LMS to 'RP Music Server'~~
   * ~~Splitted config-folder into /rpms/config for config and /rmps/logs for logs~~
   * [infrastructure] Release:
     * ~~Git: Rename tag v1.0 to v0.1~~
