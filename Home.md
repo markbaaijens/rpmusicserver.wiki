@@ -8,6 +8,7 @@
   * ~~[bug] Time on Pi lags 1 hour~~
   * ~~[Better logfile management](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Better-logfile-management)~~
   * [Backup - server-based](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Backup---server-based)
+  * Samba-share for Contents of usbbackup-disk; read-only
   * ~~Extend api/GetMachineInfo with RpModel and CpuTemp~~
   * ~~Kill docker-containers for faster reboot after install~~
   * ~~Document system requirements~~
