@@ -2,7 +2,8 @@
 User should be able to do a server-based backup. Meaning, the backup-disk is hooked up with the server, not a client machine. Server-based backup has the advantage of being much faster, in copying itself but also in transferring meta-data (seconds instead of minutes).
 
 # Implementation
-* disk-type choice https://www.howtogeek.com/73178/what-file-system-should-i-use-for-my-usb-drive/
+* disk-type choice 
+  * https://www.howtogeek.com/73178/what-file-system-should-i-use-for-my-usb-drive/
   * exfat is not (yet) natively supported under Ubuntu 20.04 b/c it is proprietary
     * https://askubuntu.com/questions/100278/how-do-i-install-and-mount-an-exfat-partition
     * gparted cannot format exfat
