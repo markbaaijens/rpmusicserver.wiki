@@ -12,10 +12,11 @@
   * ~~Extend api/GetMachineInfo with RpModel and CpuTemp~~
   * ~~Kill docker-containers for faster reboot after install~~
   * ~~Document system requirements~~
-  * [documentation][troubleshooting] Document in readme when hostname cannot be found
   * [bug] Remove filter in disk-detection in burn-script; remove default
   * [bug] Install nmap on client-machine in readme as a separate step
-  * [documentation][troubleshooting] Steps when migrating from an existing LMS-server; reconfigure all clients (not autodetected by RPMS)
+  * [documentation] Extend readme with troubleshooting-section
+    * Steps when migrating from an existing LMS-server; reconfigure all clients (not autodetected by RPMS)
+    * Steps when hostname cannot be found
   * [infrastructure] Release:
     * Update CurrentVersion in revision.json & check for completeness
     * Integration-test
