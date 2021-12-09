@@ -63,10 +63,9 @@ User should be able to do a server-based backup. Meaning, the backup-disk is hoo
 * ~~test ext2 automount~~
 * ~~extend script format-uskdisk.sh for formatting usbbackup-disk~~
 * extend /etc/fstab
-  * ext2: LABEL=usbbackup /media/usbbackup ext2 auto 0 0 
+  * LABEL=usbbackup /media/usbbackup ext2 auto 0 0 
 * create command `backup-server` in $source/files/usr/local/bin
-  * ext2 
-    * rsync --verbose --progress --delete --update -rta /media/usbdata/* /media/usbbackup --exclude Downloads --exclude lost+found
+  * rsync --verbose --progress --delete --update -rta /media/usbdata/* /media/usbbackup --exclude Downloads --exclude lost+found
   * sync
 * install backup-server file in /usr/local/bin
 * implement logging
