@@ -13,8 +13,8 @@
   * ~~Kill docker-containers for faster reboot after install~~
   * ~~Document system requirements~~
   * [documentation] Document in readme when hostname cannot be found
-  * [bug] Remove filter in disk-detection; remove default
-  * [big] Install nmap on client-machine when running install-script
+  * [bug] Remove filter in disk-detection in burn-script; remove default
+  * [bug] Install nmap on client-machine when running install-script
   * [infrastructure] Release:
     * Update CurrentVersion in revision.json & check for completeness
     * Integration-test
