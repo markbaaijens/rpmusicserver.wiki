@@ -14,7 +14,7 @@
   * ~~Document system requirements~~
   * [documentation][troubleshooting] Document in readme when hostname cannot be found
   * [bug] Remove filter in disk-detection in burn-script; remove default
-  * [bug] Install nmap on client-machine when running install-script
+  * [bug] Install nmap on client-machine in readme as a separate step
   * [documentation][troubleshooting] Steps when migrating from an existing LMS-server; reconfigure all clients (not autodetected by RPMS)
   * [infrastructure] Release:
     * Update CurrentVersion in revision.json & check for completeness
