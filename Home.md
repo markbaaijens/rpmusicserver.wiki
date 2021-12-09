@@ -8,15 +8,10 @@
   * ~~[bug] Time on Pi lags 1 hour~~
   * ~~[Better logfile management](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Better-logfile-management)~~
   * [Backup - server-based](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Backup---server-based)
-  * Samba-share for usbbackup-disk; read-only, only expose /media/usbbackup/user/Publiek
   * ~~Extend api/GetMachineInfo with RpModel and CpuTemp~~
   * ~~Kill docker-containers for faster reboot after install~~
   * ~~Document system requirements~~
   * [bug] Remove filter in disk-detection in burn-script; remove default
-  * [bug] Install nmap on client-machine in readme as a separate step
-  * [documentation] Extend readme with troubleshooting-section
-    * Steps when migrating from an existing LMS-server; reconfigure all clients (not autodetected by RPMS)
-    * Steps when hostname cannot be found
   * [infrastructure] Release:
     * Update CurrentVersion in revision.json & check for completeness
     * Integration-test
@@ -44,6 +39,11 @@
 
 # Backlog
 * 0.4
+  * [bug] Install nmap on client-machine in readme as a separate step
+  * [documentation] Extend readme with troubleshooting-section
+    * Steps when migrating from an existing LMS-server; reconfigure all clients (not autodetected by RPMS)
+    * Steps when hostname cannot be found
+  * Samba-share for usbbackup-disk; read-only, only expose /media/usbbackup/user/Publiek
   * [DR14Tool integration](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-DR14Tool-integration)
 * 1.0
   * [Webinterface frontend (functional)](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Webinterface-frontend-(functional))
