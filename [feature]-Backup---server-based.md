@@ -73,7 +73,7 @@ User should be able to do a server-based backup. Meaning, the backup-disk is hoo
   * sync
 * install backup-server file in /usr/local/bin
 * implement logging
-  - event-based
+  - event-based, see update-rpms for inspiration
   - details
 * implement API as described
 
