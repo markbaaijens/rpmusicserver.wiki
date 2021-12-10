@@ -67,6 +67,7 @@ User should be able to do a server-based backup. Meaning, the backup-disk is hoo
   * LABEL=usbbackup /media/usbbackup ext2 auto,nofail 0 0 
   * => test if booting with no backup-disk is not blocking the boot-proces
     * https://unix.stackexchange.com/questions/53456/what-is-the-difference-between-nobootwait-and-nofail-in-fstab
+  * => test auto-mount, auto-unmount
 * create command `backup-server` in $source/files/usr/local/bin
   * rsync --verbose --progress --delete --update -rta /media/usbdata/* /media/usbbackup --exclude Downloads --exclude lost+found
   * sync
