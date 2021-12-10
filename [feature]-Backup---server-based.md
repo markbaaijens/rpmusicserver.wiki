@@ -62,6 +62,7 @@ User should be able to do a server-based backup. Meaning, the backup-disk is hoo
 * ~~test if etx2 is readable across Linux, Windows en MacOS => no, but backup-data will be exposed by samba~~
 * ~~test ext2 automount~~
 * ~~extend script format-uskdisk.sh for formatting usbbackup-disk~~
+* create mount-point in install-script
 * extend /etc/fstab
   * LABEL=usbbackup /media/usbbackup ext2 auto,nofail 0 0 
   * => test if booting with no backup-disk is not blocking the boot-proces
