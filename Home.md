@@ -10,7 +10,7 @@
   * ~~Extend api/GetMachineInfo with RpModel and CpuTemp~~
   * ~~Kill docker-containers for faster reboot after install~~
   * ~~Document system requirements~~
-  * [bug] Remove filter in disk-detection in burn-script; remove default
+  * ~~[bug] Remove filter in disk-detection in burn-script; remove default~~
   * [infrastructure] Release:
     * Update CurrentVersion in revision.json & check for completeness
     * Integration-test
