@@ -4,6 +4,8 @@
 (see revision.json in [master](https://github.com/markbaaijens/rpmusicserver/blob/master/revision.json) or [develop](https://github.com/markbaaijens/rpmusicserver/blob/develop/revision.json))
 
 * 0.4
+  * ~~[bug] In readme, instructions for formatting backup-disk pointed to burn-image script~~
+  * ~~[bug] Wrong mountpoint for backup-disk so disk could not be found~~
   * Prevent deleting Muziek & Downloads by setting minimal rights
   * [bug] Install nmap on client-machine in readme as a separate step
   * [documentation] Extend readme with troubleshooting-section
