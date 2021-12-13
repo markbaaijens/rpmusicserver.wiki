@@ -3,6 +3,15 @@
 # Revision history 
 (see revision.json in [master](https://github.com/markbaaijens/rpmusicserver/blob/master/revision.json) or [develop](https://github.com/markbaaijens/rpmusicserver/blob/develop/revision.json))
 
+* 0.4
+  * Prevent deleting Muziek & Downloads by setting minimal rights
+  * [bug] Install nmap on client-machine in readme as a separate step
+  * [documentation] Extend readme with troubleshooting-section
+    * Steps when migrating from an existing LMS-server; reconfigure all clients (not autodetected by RPMS)
+    * Steps when hostname cannot be found
+  * Samba-share for usbbackup-disk; read-only, only expose /media/usbbackup/user/Publiek
+    * [bug] USB-drive for backup (ext2) does not automount (with the same settings, the same drive DOES mount on the MSI)
+  * [DR14Tool integration](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-DR14Tool-integration)
 * 0.3
   * ~~[bug] Time on Pi lags 1 hour~~
   * ~~[Better logfile management](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Better-logfile-management)~~
@@ -38,15 +47,6 @@
   * ~~Scripts for basic installation for first production version; functions: LMS & Samba~~
 
 # Backlog
-* 0.4
-  * Prevent deleting Muziek & Downloads by setting minimal rights
-  * [bug] Install nmap on client-machine in readme as a separate step
-  * [documentation] Extend readme with troubleshooting-section
-    * Steps when migrating from an existing LMS-server; reconfigure all clients (not autodetected by RPMS)
-    * Steps when hostname cannot be found
-  * Samba-share for usbbackup-disk; read-only, only expose /media/usbbackup/user/Publiek
-    * [bug] USB-drive for backup (ext2) does not automount (with the same settings, the same drive DOES mount on the MSI)
-  * [DR14Tool integration](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-DR14Tool-integration)
 * 1.0
   * [Webinterface frontend (functional)](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Webinterface-frontend-(functional))
 * 1.1
