@@ -12,9 +12,10 @@
   * ~~Document system requirements~~
   * ~~[bug] Remove filter in disk-detection in burn-script; remove default~~
   * [infrastructure] Release:
-    * Update CurrentVersion in revision.json & check for completeness
-    * Integration-test
-    * Git: Merge development to master
+    * ~~Update CurrentVersion in revision.json & check for completeness~~
+    * ~~Integration-test~~
+    * ~~Git: Merge development to master~~
+    * Git: Merge master to development (master must not be behind develop)
     * Git: Tag v0.3
 * 0.2 (requires a re-install b/c changing the hostname has been moved to the burn-script)
   * ~~[infrastructure] Merge branch `research-web-interface`; move from `master` to `develop` as the default branch~~
