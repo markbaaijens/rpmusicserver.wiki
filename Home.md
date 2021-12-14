@@ -51,7 +51,8 @@
     * Steps when hostname cannot be found
   * Samba-share for usbbackup-disk; read-only, only expose /media/usbbackup/user/Publiek
     * [bug] USB-drive for backup (ext2) does not automount (with the same settings, the same drive DOES mount on the MSI)
-  * [DR14Tool integration](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-DR14Tool-integration)\
+* 0.6
+  * [DR14Tool integration](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-DR14Tool-integration)
 * 1.0
   * [Webinterface frontend (functional)](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Webinterface-frontend-(functional))
 * 1.1
