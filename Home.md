@@ -9,6 +9,12 @@
   * ~~api/GetDiskList: DiskStatus => IsOnline~~
   * ~~[bug] Install nmap on client-machine in readme as a separate step~~
   * ~~Reformat transcoder-section in readme: change setting by api-call via curl; link to LMS-settings~~
+  * [infrastructure] Release:
+    * ~~Update CurrentVersion in revision.json & check for completeness~~
+    * ~~Integration-test~~
+    * Git: Merge development to master
+    * Git: Merge master to development (master must not be behind develop)
+    * Git: Tag v0.4
 * 0.3
   * ~~[bug] Time on Pi lags 1 hour~~
   * ~~[Better logfile management](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Better-logfile-management)~~
