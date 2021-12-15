@@ -46,6 +46,7 @@
 # Backlog
 * 0.5
   * Enhance api-calls for modifying transcoder-settings: do not require setting-name in request-data
+  * [bug] In api/GetDiskList, remove '%' in UsedPercentage
   * Prevent deleting Muziek & Downloads by setting minimal rights
   * [documentation] Extend readme with troubleshooting-section
     * Steps when migrating from an existing LMS-server; reconfigure all clients (not autodetected by RPMS)
