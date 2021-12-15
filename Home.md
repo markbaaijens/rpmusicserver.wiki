@@ -51,6 +51,7 @@
 
 # Backlog
 * 0.5
+  * [bug] api/ is an array of nodes within a node; should be array of nodes
   * Enhance api-calls for modifying transcoder-settings: do not require setting-name in request-data
   * [bug] In api/GetDiskList, remove '%' in UsedPercentage
   * Prevent deleting Muziek & Downloads by setting minimal rights
