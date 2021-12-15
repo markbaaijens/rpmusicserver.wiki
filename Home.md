@@ -8,7 +8,7 @@
   * ~~[bug] Wrong mountpoint for backup-disk so disk could not be found~~
   * ~~api/GetDiskList: DiskStatus => IsOnline~~
   * ~~[bug] Install nmap on client-machine in readme as a separate step~~
-  * Reformat transcoder-section in readme: change setting by api-call via curl; link to LMS-settings
+  * ~~Reformat transcoder-section in readme: change setting by api-call via curl; link to LMS-settings~~
 * 0.3
   * ~~[bug] Time on Pi lags 1 hour~~
   * ~~[Better logfile management](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Better-logfile-management)~~
@@ -45,6 +45,7 @@
 
 # Backlog
 * 0.5
+  * Enhance api-calls for modifying transcoder-settings: do not require setting-name in request-data
   * Prevent deleting Muziek & Downloads by setting minimal rights
   * [documentation] Extend readme with troubleshooting-section
     * Steps when migrating from an existing LMS-server; reconfigure all clients (not autodetected by RPMS)
