@@ -3,6 +3,16 @@
 # Revision history 
 (see revision.json in [master](https://github.com/markbaaijens/rpmusicserver/blob/master/revision.json) or [develop](https://github.com/markbaaijens/rpmusicserver/blob/develop/revision.json))
 
+* 0.5
+  * [bug] api/ is an array of nodes within a node; should be array of nodes
+  * Enhance api-calls for modifying transcoder-settings: do not require setting-name in request-data
+  * [bug] In api/GetDiskList, remove '%' in UsedPercentage
+  * Prevent deleting Muziek & Downloads by setting minimal rights
+  * [documentation] Extend readme with troubleshooting-section
+    * Steps when migrating from an existing LMS-server; reconfigure all clients (not autodetected by RPMS)
+    * Steps when hostname cannot be found
+  * Samba-share for usbbackup-disk; read-only, only expose /media/usbbackup/user/Publiek
+    * [bug] USB-drive for backup (ext2) does not automount (with the same settings, the same drive DOES mount on the MSI)
 * 0.4
   * ~~[bug] In readme, instructions for formatting backup-disk pointed to burn-image script~~
   * ~~[bug] Wrong mountpoint for backup-disk so disk could not be found~~
@@ -50,16 +60,6 @@
   * ~~Scripts for basic installation for first production version; functions: LMS & Samba~~
 
 # Backlog
-* 0.5
-  * [bug] api/ is an array of nodes within a node; should be array of nodes
-  * Enhance api-calls for modifying transcoder-settings: do not require setting-name in request-data
-  * [bug] In api/GetDiskList, remove '%' in UsedPercentage
-  * Prevent deleting Muziek & Downloads by setting minimal rights
-  * [documentation] Extend readme with troubleshooting-section
-    * Steps when migrating from an existing LMS-server; reconfigure all clients (not autodetected by RPMS)
-    * Steps when hostname cannot be found
-  * Samba-share for usbbackup-disk; read-only, only expose /media/usbbackup/user/Publiek
-    * [bug] USB-drive for backup (ext2) does not automount (with the same settings, the same drive DOES mount on the MSI)
 * 0.6
   * [DR14Tool integration](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-DR14Tool-integration)
 * 1.0
