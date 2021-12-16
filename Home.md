@@ -4,6 +4,11 @@
 (see revision.json in [master](https://github.com/markbaaijens/rpmusicserver/blob/master/revision.json) or [develop](https://github.com/markbaaijens/rpmusicserver/blob/develop/revision.json))
 
 * 0.5
+  * [bug] Very slow formatting of backup-disk (ext2)
+    * https://serverfault.com/questions/413143/is-there-such-a-thing-as-a-quick-format-for-ext4
+    * -E lazy_itable_init => don't change the result, only speed up the process
+    * `mkfs.ext2 /dev/sdXX -O sparse_super,large_file -m 0 -T largefile4`
+      * using `-m 0` is not handy....
   * ~~[bug] api/ is an array of nodes within a node; should be array of nodes~~
   * [bug] Do not require setting-name in request-data in api-calls for modifying transcoder-settings
   * ~~[bug] In api/GetDiskList, remove '%' in UsedPercentage; return as int~~
