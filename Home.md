@@ -5,11 +5,7 @@
 
 * 0.5
   * [bug] Each link in readme should open a new tab (append `target="_blank"` to link)
-  * [bug] Very slow formatting of backup-disk (ext2); format as ext4
-    * https://serverfault.com/questions/413143/is-there-such-a-thing-as-a-quick-format-for-ext4
-    * `-E lazy_itable_init` => don't change the result, only speed up the process
-    * `mkfs.ext2 /dev/sdXX -O sparse_super,large_file -m 0 -T largefile4`
-      * using `-m 0` is not handy....
+  * ~~[bug] Very slow formatting of backup-disk (ext2); format as ext4~~
   * ~~[bug] api/ is an array of nodes within a node; should be array of nodes~~
   * ~~[bug] In api-calls for modifying transcoder-settings: remove setting-name in request-data; simplify api-names~~
   * ~~[bug] In api/GetDiskList, remove '%' in UsedPercentage; return as int~~
