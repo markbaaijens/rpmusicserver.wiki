@@ -5,7 +5,7 @@
 
 * 0.5
   * [bug] Each link in readme should open a new tab (append `target="_blank"` to link)
-  * [bug] Very slow formatting of backup-disk (ext2)
+  * [bug] Very slow formatting of backup-disk (ext2); format as ext4
     * https://serverfault.com/questions/413143/is-there-such-a-thing-as-a-quick-format-for-ext4
     * `-E lazy_itable_init` => don't change the result, only speed up the process
     * `mkfs.ext2 /dev/sdXX -O sparse_super,large_file -m 0 -T largefile4`
