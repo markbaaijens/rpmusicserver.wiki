@@ -10,7 +10,7 @@
     * `mkfs.ext2 /dev/sdXX -O sparse_super,large_file -m 0 -T largefile4`
       * using `-m 0` is not handy....
   * ~~[bug] api/ is an array of nodes within a node; should be array of nodes~~
-  * [bug] Do not require setting-name in request-data in api-calls for modifying transcoder-settings; simplified api-names
+  * [bug] In api-calls for modifying transcoder-settings: remove setting-name in request-data; simplify api-names
   * ~~[bug] In api/GetDiskList, remove '%' in UsedPercentage; return as int~~
   * Prevent deleting Muziek & Downloads by setting minimal rights
   * [documentation] Extend readme with troubleshooting-section
