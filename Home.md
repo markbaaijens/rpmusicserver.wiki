@@ -4,6 +4,7 @@
 (see revision.json in [master](https://github.com/markbaaijens/rpmusicserver/blob/master/revision.json) or [develop](https://github.com/markbaaijens/rpmusicserver/blob/develop/revision.json))
 
 * 0.5
+  * [bug] Each link in reademe should open a new tab (append `target="_blank` to link)
   * [bug] Very slow formatting of backup-disk (ext2)
     * https://serverfault.com/questions/413143/is-there-such-a-thing-as-a-quick-format-for-ext4
     * `-E lazy_itable_init` => don't change the result, only speed up the process
