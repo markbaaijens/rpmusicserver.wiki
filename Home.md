@@ -4,7 +4,6 @@
 (see revision.json in [master](https://github.com/markbaaijens/rpmusicserver/blob/master/revision.json) or [develop](https://github.com/markbaaijens/rpmusicserver/blob/develop/revision.json))
 
 * 0.5
-  * [bug] Each link in readme should open a new tab (append `target="_blank"` to link)
   * ~~[bug] Very slow formatting of backup-disk (ext2); format as ext4~~
   * ~~[bug] api/ is an array of nodes within a node; should be array of nodes~~
   * ~~[bug] In api-calls for modifying transcoder-settings: remove setting-name in request-data; simplify api-names~~
