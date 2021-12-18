@@ -62,7 +62,7 @@
   * ~~Scripts for basic installation for first production version; functions: LMS & Samba~~
 
 # Backlog
-0.7
+* 0.7
   * [DR14Tool integration](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-DR14Tool-integration)
 * 1.0
   * [Webinterface frontend (functional)](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Webinterface-frontend-(functional))
