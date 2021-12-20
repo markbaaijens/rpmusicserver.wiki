@@ -11,6 +11,7 @@
     * Steps when hostname cannot be found
   * Samba-share for usbbackup-disk; read-only, only expose /media/usbbackup/user/Publiek
     * [bug] USB-drive for backup (ext2) does not automount (with the same settings, the same drive DOES mount on the MSI)
+    * share does detect a unmount, but not a mount; samba should be restarted (sudo docker kill lms && sudo /etc/rc.local)
     * udev => 
       * https://opensource.com/article/18/11/udev
       * https://www.tecmint.com/udev-for-device-detection-management-in-linux/
