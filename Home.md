@@ -11,7 +11,9 @@
     * Steps when hostname cannot be found
   * Samba-share for usbbackup-disk; read-only, only expose /media/usbbackup/user/Publiek
     * [bug] USB-drive for backup (ext2) does not automount (with the same settings, the same drive DOES mount on the MSI)
-    * udev => https://opensource.com/article/18/11/udev
+    * udev => 
+      * https://opensource.com/article/18/11/udev
+      * https://www.tecmint.com/udev-for-device-detection-management-in-linux/
 * 0.5
   * ~~[bug] Very slow formatting of backup-disk (ext2); format as ext4~~
   * ~~[bug] api/ is an array of nodes within a node; should be array of nodes~~
