@@ -7,7 +7,7 @@
   * ~~Choice for development installation, hostname = `rpmsdev`~~
   * Prevent deleting Muziek by setting minimal rights
   * [documentation] Extend readme with troubleshooting-section
-    * Steps when migrating from an existing LMS-server; reconfigure all clients (not autodetected by RPMS)
+    * Steps when migrating from an existing LMS-server; reconfigure all clients (not autodetected by RPMS; except piCorePlayer)
     * Steps when hostname cannot be found
   * Samba-share for usbbackup-disk; read-only, only expose /media/usbbackup/user/Publiek
     * [bug] USB-drive for backup (ext2) does not automount (with the same settings, the same drive DOES mount on the MSI)
