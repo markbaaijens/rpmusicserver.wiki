@@ -5,6 +5,7 @@
 
 * 0.6
   * ~~Choice for development installation, hostname = `rpmsdev`~~
+  * Faster reboot/halt: define bash-script kill-docker, then reboot-server & halt-server which execute kill-docker; redifine api-calls DoHaltServer & DoRebootServer; use kill-docker script also in install-script
   * Extend readme
     * command for viewing transcoder-progress
     * command for viewing detailed backup-progress
