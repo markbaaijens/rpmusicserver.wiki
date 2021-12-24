@@ -6,12 +6,7 @@
 * 0.6
   * ~~Choice for development installation, hostname = `rpmsdev`~~
   * ~~Faster reboot/halt by first killing docker-containers~~
-  * Extend readme
-    * command for viewing transcoder-progress
-    * command for viewing detailed backup-progress
-    * extend disaster-recovery: 
-      * corrupt sd card (software/hardware): (buy card) - burn - install
-      * broken Pi: buy new Pi, swap SD-card
+  * ~~Enhance readme, commands for transcoder- and backup-progress, extended disaster-recovery~~
   * Prevent deleting Muziek by setting minimal rights
   * [documentation] Extend readme with troubleshooting-section
     * Steps when migrating from an existing LMS-server; reconfigure all clients (not autodetected by RPMS; except piCorePlayer)
