@@ -5,7 +5,7 @@
 
 * 0.6
   * ~~Choice for development installation, hostname = `rpmsdev`~~
-  * Faster reboot/halt by first killing docker-containers
+  * ~~Faster reboot/halt by first killing docker-containers~~
   * Extend readme
     * command for viewing transcoder-progress
     * command for viewing detailed backup-progress
