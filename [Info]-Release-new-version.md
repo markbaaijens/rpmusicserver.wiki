@@ -20,3 +20,7 @@ Create a new tag
 * `git push origin v0.8`
 * `git tag # Show all tags`
 
+Update revision.json
+* insert next version 
+* Update CurrentVeriosn
+
