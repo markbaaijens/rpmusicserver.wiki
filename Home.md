@@ -3,6 +3,20 @@
 # Revision history 
 (see revision.json in [master](https://github.com/markbaaijens/rpmusicserver/blob/master/revision.json) or [develop](https://github.com/markbaaijens/rpmusicserver/blob/develop/revision.json))
 
+* 0.7
+  * Store date/time of last succesfull backup; show in web
+  * [Web] dark mode
+  * [Web] prevent flickering, load css-file first
+  * [Web] Players
+  * Prevent deleting Muziek by setting minimal rights
+  * [documentation] Extend readme with troubleshooting-section
+    * Steps when migrating from an existing LMS-server; reconfigure all clients (not autodetected by RPMS; except piCorePlayer)
+  * Samba-share for usbbackup-disk; read-only, only expose /media/usbbackup/user/Publiek
+    * [bug] USB-drive for backup (ext2) does not automount (with the same settings, the same drive DOES mount on the MSI)
+    * [bug] samba-share on backup does detect a unmount, but not a mount; samba should be restarted (sudo docker kill lms && sudo /etc/rc.local)
+    * udev => 
+      * https://opensource.com/article/18/11/udev
+      * https://www.tecmint.com/udev-for-device-detection-management-in-linux/
 * 0.6
   * ~~Choice for development installation, hostname = `rpmsdev`~~
   * ~~Faster reboot/halt by first killing docker-containers~~
@@ -44,18 +58,6 @@
   * ~~Scripts for basic installation for first production version; functions: LMS & Samba~~
 
 # Backlog
-* 0.7
-  * Players in web
-  * Prevent deleting Muziek by setting minimal rights
-  * [documentation] Extend readme with troubleshooting-section
-    * Steps when migrating from an existing LMS-server; reconfigure all clients (not autodetected by RPMS; except piCorePlayer)
-    * Steps when hostname cannot be found
-  * Samba-share for usbbackup-disk; read-only, only expose /media/usbbackup/user/Publiek
-    * [bug] USB-drive for backup (ext2) does not automount (with the same settings, the same drive DOES mount on the MSI)
-    * [bug] samba-share on backup does detect a unmount, but not a mount; samba should be restarted (sudo docker kill lms && sudo /etc/rc.local)
-    * udev => 
-      * https://opensource.com/article/18/11/udev
-      * https://www.tecmint.com/udev-for-device-detection-management-in-linux/
 * 1.0
   * [DR14Tool integration](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-DR14Tool-integration)
 * 1.1
