@@ -8,8 +8,8 @@
   * ~~Faster reboot/halt by first killing docker-containers~~
   * ~~Enhance readme, commands for transcoder- and backup-progress, extended disaster-recovery~~
   * ~~[Webinterface frontend (functional)](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Webinterface-frontend-(functional))~~
-  * Install nmap as standard tool
-  * Service-detection (api + web)
+  * ~~Install nmap as standard tool~~
+  * ~~Service-detection (api + web)~~
 * 0.5
   * ~~[bug] Very slow formatting of backup-disk (ext2); format as ext4~~
   * ~~[bug] api/ is an array of nodes within a node; should be array of nodes~~
@@ -63,6 +63,7 @@
 
 # Backlog
 * 0.7
+  * Players in web
   * Prevent deleting Muziek by setting minimal rights
   * [documentation] Extend readme with troubleshooting-section
     * Steps when migrating from an existing LMS-server; reconfigure all clients (not autodetected by RPMS; except piCorePlayer)
