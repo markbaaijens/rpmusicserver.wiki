@@ -4,6 +4,7 @@
 (see revision.json in [master](https://github.com/markbaaijens/rpmusicserver/blob/master/revision.json) or [develop](https://github.com/markbaaijens/rpmusicserver/blob/develop/revision.json))
 
 * 0.7
+  * Provide feedback in update-log from install-rp.sh while updating
   * Store date/time of last succesfull backup; show in web
   * [Web] dark mode
   * [Web] prevent flickering, load css-file first
