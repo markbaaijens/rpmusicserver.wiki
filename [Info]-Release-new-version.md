@@ -11,7 +11,7 @@ Merge master to development (master must not be behind develop)
 * `git checkout develop`
 * `git merge master`
 * `git push`
-* Check if master not behind and not ahead
+* Check if master is not behind and not ahead
 
 Create a new tag
 * `git checkout master`
