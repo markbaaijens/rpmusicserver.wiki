@@ -7,7 +7,8 @@
   * Store date/time of last succesfull backup; show in web
   * [Web] dark mode
   * [Web] prevent flickering, load css-file first
-  * [Web] Players
+  * [Web] Players + link if port 80 is available
+  * [Web] Faster execution of service-detection (takes 5s now)
   * Prevent deleting Muziek by setting minimal rights
   * [documentation] Extend readme with troubleshooting-section
     * Steps when migrating from an existing LMS-server; reconfigure all clients (not autodetected by RPMS; except piCorePlayer)
