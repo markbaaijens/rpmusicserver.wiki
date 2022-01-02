@@ -1,4 +1,4 @@
-[Feature status tags](https://github.com/markbaaijens/rpmusicserver/wiki/%5Binfo%5D-Feature-status-tags) | [Tagging in git for versioning](https://github.com/markbaaijens/rpmusicserver/wiki/%5Binfo%5D-Tagging-in-git) | [Questions and decisions](https://github.com/markbaaijens/rpmusicserver/wiki/%5Binfo%5D-Questions-and-decisions)
+[Release a new version](https://github.com/markbaaijens/rpmusicserver/wiki/%5BInfo%5D-Release-new-version) | [Feature status tags](https://github.com/markbaaijens/rpmusicserver/wiki/%5Binfo%5D-Feature-status-tags) |  [Questions and decisions](https://github.com/markbaaijens/rpmusicserver/wiki/%5Binfo%5D-Questions-and-decisions)
 
 # Revision history 
 (see revision.json in [master](https://github.com/markbaaijens/rpmusicserver/blob/master/revision.json) or [develop](https://github.com/markbaaijens/rpmusicserver/blob/develop/revision.json))
