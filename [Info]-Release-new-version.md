@@ -1,12 +1,12 @@
 Functional
-* Update CurrentVersion in revision.json & check for completeness
-* Integration-test
+* check `revision.json` for completeness 
+* integration-test
 
-Merge development to master
-* by pull request from develop to master
+Merge `develop` to `master`
+* by pull request from `develop` to `master`
 * normal merge, no squash, no rebase
 
-Merge master to development (master must not be behind develop)
+Merge this new commit in `master` to `develop`
 * `git checkout master`
 * `git pull`
 * `git checkout develop`
@@ -21,7 +21,7 @@ Create a new tag
 * `git push origin v0.8`
 * `git tag # Show all tags`
 
-Update revision.json
+Update `revision.json` in `development`
 * insert next version 
-* Update CurrentVeriosn
+* update CurrentVersion
 
