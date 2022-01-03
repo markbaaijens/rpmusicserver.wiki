@@ -4,7 +4,7 @@
 (see revision.json in [master](https://github.com/markbaaijens/rpmusicserver/blob/master/revision.json) or [develop](https://github.com/markbaaijens/rpmusicserver/blob/develop/revision.json))
 
 * 0.7
-  * [bug] After a clean install, update-time is not correct b/c timezone is not set at that moment
+  * [bug] After a clean install, update-time is not correct b/c timezone is set but not effectuated at that moment
   * Auto-refresh log-pages
   * [bug] Update-script cannot handle version-numbers > 9; alternative: get CanUpdate from API (avoiding duplicate code, but creating dependency an API, which is bad)
   * Provide feedback in update-log from install-rp.sh while updating; let update-script do the reboot instead of install
