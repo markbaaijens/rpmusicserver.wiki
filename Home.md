@@ -4,6 +4,7 @@
 (see revision.json in [master](https://github.com/markbaaijens/rpmusicserver/blob/master/revision.json) or [develop](https://github.com/markbaaijens/rpmusicserver/blob/develop/revision.json))
 
 * 0.7
+  * Some small cosmetic updates to web
   * [DR14Tool integration](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-DR14Tool-integration)
   * [bug] Do not exclude `Downloads` on backup; b/c otherwise, backup is *not* a mirror of the data-disk
   * [bug] After a clean install, update-time is not correct b/c timezone is set but not effectuated at that moment
