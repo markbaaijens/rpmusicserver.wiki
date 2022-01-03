@@ -8,7 +8,7 @@
   * Auto-refresh log-pages
   * [bug] Update-script cannot handle version-numbers > 9; alternative: get CanUpdate from API (avoiding duplicate code, but creating dependency an API, which is bad)
   * Provide feedback in update-log from install-rp.sh while updating; let update-script do the reboot instead of install
-  * Store date/time of last succesfull backup; show in web
+  * Store date/time of last succesfull backup (read from backup.log?); show in web
   * [Web] dark mode
   * [Web] prevent flickering, load css-file first
   * [Web] Players + link if port 80 is available
