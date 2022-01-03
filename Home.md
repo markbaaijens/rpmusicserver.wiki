@@ -12,7 +12,6 @@
   * ~~[bug] Timestamp of last update was not in local time~~
   * ~~Expose revision.json from github~~
   * [DR14Tool integration](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-DR14Tool-integration)
-  * Prevent deleting Muziek by setting minimal rights
   * [documentation] Extend readme with troubleshooting-section
     * Steps when migrating from an existing LMS-server; reconfigure all clients (not autodetected by RPMS; except piCorePlayer)
   * Samba-share for usbbackup-disk; read-only, only expose /media/usbbackup/user/Publiek
@@ -82,8 +81,7 @@ like design
     * [Android-app with kivy](https://www.youtube.com/watch?v=6gNpSuE01qE)
     * [Rebuild WhatsApp with kivy](https://www.youtube.com/watch?v=PaaVaBNIFnM)
 * other
-  * [bug] After a clean install, update-time is not correct b/c timezone is set but not effectuated at that moment
-    * cannot reproduce  
+  * Prevent deleting Muziek by setting minimal rights
   * [Proper-WSGI-production-server](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Proper-WSGI-production-server)
   * Disable mysqueezebox.com
   * Integration of [fakeflac](https://github.com/mevdschee/fakeflac); tool should scan source-folder, calculate for each flac-file the 'fake-value' = 0 - 100 and produce a file like dr14.txt
