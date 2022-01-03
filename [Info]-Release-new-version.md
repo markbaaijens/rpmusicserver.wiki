@@ -2,8 +2,9 @@ Functional
 * Update CurrentVersion in revision.json & check for completeness
 * Integration-test
 
-Merge development to master (normal merge, na squash, no rebase)
+Merge development to master
 * by pull request from develop to master
+* normal merge, no squash, no rebase
 
 Merge master to development (master must not be behind develop)
 * `git checkout master`
