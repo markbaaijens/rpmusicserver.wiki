@@ -8,7 +8,7 @@
   * ~~Some small cosmetic updates to web~~
   * ~~[bug] Do not exclude `Downloads` on backup; b/c otherwise, backup is *not* a mirror of the data-disk~~
   * ~~[bug] Update-script cannot handle version-numbers > 9; alternative: get CanUpdate from API (avoiding duplicate code, but creating dependency an API, which is bad)~~
-  * [bug] logrotate is (still) to agressive, does not respect setting of minimal file-size; thus creating empty log-files
+  * ~~[bug] logrotate is (still) to agressive, does not respect setting of minimal file-size; thus creating empty log-files~~
   * [DR14Tool integration](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-DR14Tool-integration)
   * Prevent deleting Muziek by setting minimal rights
   * [documentation] Extend readme with troubleshooting-section
