@@ -4,6 +4,7 @@
 (see revision.json in [master](https://github.com/markbaaijens/rpmusicserver/blob/master/revision.json) or [develop](https://github.com/markbaaijens/rpmusicserver/blob/develop/revision.json))
 
 * 0.7
+  * Auto-refresh log-pages
   * [bug] Update-script cannot handle version-numbers > 9; alternative: get CanUpdate from API (avoiding duplicate code)
   * Provide feedback in update-log from install-rp.sh while updating; let update-script do the reboot instead of install
   * Store date/time of last succesfull backup; show in web
