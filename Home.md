@@ -7,7 +7,6 @@
   * ~~Some small cosmetic updates to web~~
   * [DR14Tool integration](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-DR14Tool-integration)
   * ~~[bug] Do not exclude `Downloads` on backup; b/c otherwise, backup is *not* a mirror of the data-disk~~
-  * [bug] After a clean install, update-time is not correct b/c timezone is set but not effectuated at that moment
   * ~~[bug] Update-script cannot handle version-numbers > 9; alternative: get CanUpdate from API (avoiding duplicate code, but creating dependency an API, which is bad)~~
   * [bug] logrotate is (still) to agressive, does not respect setting of minimal file-size; thus creating empty log-files
   * Prevent deleting Muziek by setting minimal rights
@@ -80,6 +79,8 @@ like design
     * [Android-app with kivy](https://www.youtube.com/watch?v=6gNpSuE01qE)
     * [Rebuild WhatsApp with kivy](https://www.youtube.com/watch?v=PaaVaBNIFnM)
 * other
+  * [bug] After a clean install, update-time is not correct b/c timezone is set but not effectuated at that moment
+    * cannot reproduce  
   * [Proper-WSGI-production-server](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Proper-WSGI-production-server)
   * Disable mysqueezebox.com
   * Integration of [fakeflac](https://github.com/mevdschee/fakeflac); tool should scan source-folder, calculate for each flac-file the 'fake-value' = 0 - 100 and produce a file like dr14.txt
