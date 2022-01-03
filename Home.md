@@ -4,15 +4,9 @@
 (see revision.json in [master](https://github.com/markbaaijens/rpmusicserver/blob/master/revision.json) or [develop](https://github.com/markbaaijens/rpmusicserver/blob/develop/revision.json))
 
 * 0.7
+  * [DR14Tool integration](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-DR14Tool-integration)
   * [bug] After a clean install, update-time is not correct b/c timezone is set but not effectuated at that moment
-  * Auto-refresh log-pages
   * [bug] Update-script cannot handle version-numbers > 9; alternative: get CanUpdate from API (avoiding duplicate code, but creating dependency an API, which is bad)
-  * Provide feedback in update-log from install-rp.sh while updating; let update-script do the reboot instead of install
-  * Store date/time of last succesfull backup (read from backup.log?); show in web
-  * [Web] dark mode
-  * [Web] prevent flickering, load css-file first
-  * [Web] Players + link if port 80 is available
-  * [Web] Faster execution of service-detection (takes 5s now)
   * Prevent deleting Muziek by setting minimal rights
   * [documentation] Extend readme with troubleshooting-section
     * Steps when migrating from an existing LMS-server; reconfigure all clients (not autodetected by RPMS; except piCorePlayer)
@@ -64,7 +58,14 @@
 
 # Backlog
 * 1.0
-  * [DR14Tool integration](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-DR14Tool-integration)
+  * Provide feedback in update-log from install-rp.sh while updating; let update-script do the reboot instead of install
+  * Store date/time of last succesfull backup (read from backup.log?); show in web
+  * Auto-refresh log-pages
+  * [Web] dark mode
+  * [Web] prevent flickering, load css-file first
+  * [Web] Players + link if port 80 is available
+  * [Web] Faster execution of service-detection (takes 5s now)
+
 * 1.1
   * [Push notifications to Telegram](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Push-notifications-to-Telegram)
   * [Enhanced backup: auto-mount disk, auto-start backup, notification by LED](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Enhanced-backup-(auto-mount,-auto-start,-notification))
