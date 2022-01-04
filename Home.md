@@ -3,14 +3,7 @@
 # Revision history 
 (see revision.json in [master](https://github.com/markbaaijens/rpmusicserver/blob/master/revision.json) or [develop](https://github.com/markbaaijens/rpmusicserver/blob/develop/revision.json))
 
-* 0.7
-  * ~~[bug] Fixed font-size to have a uniform appearance~~
-  * ~~Some small cosmetic updates to web~~
-  * ~~[bug] Do not exclude `Downloads` on backup; b/c otherwise, backup is *not* a mirror of the data-disk~~
-  * ~~[bug] Update-script cannot handle version-numbers > 9; alternative: get CanUpdate from API (avoiding duplicate code, but creating dependency an API, which is bad)~~
-  * ~~[bug] logrotate is (still) to agressive, does not respect setting of minimal file-size; thus creating empty log-files~~
-  * ~~[bug] Timestamp of last update was not in local time~~
-  * ~~Expose revision.json through web~~
+* 0.8
   * [DR14Tool integration](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-DR14Tool-integration)
   * [documentation] Extend readme with troubleshooting-section
     * Steps when migrating from an existing LMS-server; reconfigure all clients (not autodetected by RPMS; except piCorePlayer)
@@ -20,6 +13,14 @@
     * udev => 
       * https://opensource.com/article/18/11/udev
       * https://www.tecmint.com/udev-for-device-detection-management-in-linux/
+* 0.7
+  * ~~[bug] Fixed font-size to have a uniform appearance~~
+  * ~~Some small cosmetic updates to web~~
+  * ~~[bug] Do not exclude `Downloads` on backup; b/c otherwise, backup is *not* a mirror of the data-disk~~
+  * ~~[bug] Update-script cannot handle version-numbers > 9; alternative: get CanUpdate from API (avoiding duplicate code, but creating dependency an API, which is bad)~~
+  * ~~[bug] logrotate is (still) to agressive, does not respect setting of minimal file-size; thus creating empty log-files~~
+  * ~~[bug] Timestamp of last update was not in local time~~
+  * ~~Expose revision.json through web~~
 * 0.6
   * ~~Choice for development installation, hostname = `rpmsdev`~~
   * ~~Faster reboot/halt by first killing docker-containers~~
