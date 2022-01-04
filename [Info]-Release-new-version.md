@@ -28,7 +28,7 @@ Update `revision.json` in `development`
 
 Update [wiki](https://github.com/markbaaijens/rpmusicserver/wiki)
 * insert next version 
-* move items from backup into new version
+* move items from backlog into new version
 
 Cleanup local branches
 * `git checkout master && git remote prune origin && git branch -vv | grep ': gone]' | awk '{print $1}' | xargs git branch -D && git fetch && git pull`
