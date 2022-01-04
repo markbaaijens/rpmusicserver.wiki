@@ -5,8 +5,6 @@
 
 * 0.8
   * [DR14Tool integration](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-DR14Tool-integration)
-  * [documentation] Extend readme with troubleshooting-section
-    * Steps when migrating from an existing LMS-server; reconfigure all clients (not autodetected by RPMS; except piCorePlayer)
   * Samba-share for usbbackup-disk; read-only, only expose /media/usbbackup/user/Publiek
     * [bug] USB-drive for backup (ext2) does not automount (with the same settings, the same drive DOES mount on the MSI)
     * [bug] samba-share on backup does detect a unmount, but not a mount; samba should be restarted (sudo docker kill lms && sudo /etc/rc.local)
@@ -21,6 +19,7 @@
   * ~~[bug] logrotate is (still) to agressive, does not respect setting of minimal file-size; thus creating empty log-files~~
   * ~~[bug] Timestamp of last update was not in local time~~
   * ~~Expose revision.json through web~~
+  * ~~[documentation] Extend readme with troubleshooting-section, steps when migrating from an existing LMS-server~~
 * 0.6
   * ~~Choice for development installation, hostname = `rpmsdev`~~
   * ~~Faster reboot/halt by first killing docker-containers~~
