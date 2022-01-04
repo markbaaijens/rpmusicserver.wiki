@@ -10,7 +10,7 @@
   * ~~[bug] Update-script cannot handle version-numbers > 9; alternative: get CanUpdate from API (avoiding duplicate code, but creating dependency an API, which is bad)~~
   * ~~[bug] logrotate is (still) to agressive, does not respect setting of minimal file-size; thus creating empty log-files~~
   * ~~[bug] Timestamp of last update was not in local time~~
-  * ~~Expose revision.json from github~~
+  * ~~Expose revision.json through web~~
   * [DR14Tool integration](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-DR14Tool-integration)
   * [documentation] Extend readme with troubleshooting-section
     * Steps when migrating from an existing LMS-server; reconfigure all clients (not autodetected by RPMS; except piCorePlayer)
