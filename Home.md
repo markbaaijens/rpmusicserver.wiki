@@ -71,6 +71,7 @@
     * https://www.youtube.com/watch?v=PE9ZGniSDW8 ( user {{ super }}
     * https://www.youtube.com/watch?v=BKoiXBxUIX0
     * Themes https://bootswatch.com/slate/
+    * Icons https://icons8.com/icons
   * [Web] prevent flickering, load css-file first
   * [Web] Players + link if port 80 is available
   * [Web] Faster execution of service-detection (takes 5s now)
