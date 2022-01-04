@@ -61,10 +61,12 @@
   * ~~Scripts for basic installation for first production version; functions: LMS & Samba~~
 
 # Backlog
-* 1.0
+* 0.9
   * Use caching (60s) for api/web https://flask-caching.readthedocs.io/en/latest/; GetVersionInfo, Root
   * Provide feedback in update-log from install-rp.sh while updating; let update-script do the reboot instead of install
   * Store date/time of last succesfull backup (read from backup.log?); show in web
+* 1.0
+  * [web] Shorter labels in tooltip CanUpdate on commands.html
   * [web] Auto-refresh log-pages
   * [web] Bread-crumbs
   * [web] dark mode, eye candy (bootstrap?) 
