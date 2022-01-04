@@ -65,16 +65,17 @@
   * Use caching (60s) for api/web https://flask-caching.readthedocs.io/en/latest/; GetVersionInfo, Root
   * Provide feedback in update-log from install-rp.sh while updating; let update-script do the reboot instead of install
   * Store date/time of last succesfull backup (read from backup.log?); show in web
-  * Auto-refresh log-pages
-  * [Web] dark mode, eye candy (bootstrap?) 
+  * [web] Auto-refresh log-pages
+  * [web] Bread-crumbs
+  * [web] dark mode, eye candy (bootstrap?) 
     * https://pythonhosted.org/Flask-Bootstrap/basic-usage.html 
     * https://www.youtube.com/watch?v=PE9ZGniSDW8 ( user {{ super }}
     * https://www.youtube.com/watch?v=BKoiXBxUIX0
     * Themes https://bootswatch.com/slate/
     * Icons https://icons8.com/icons
-  * [Web] prevent flickering, load css-file first
-  * [Web] Players + link if port 80 is available
-  * [Web] Faster execution of service-detection (takes 5s now)
+  * [web] prevent flickering, load css-file first (maybe obsolete once bootstrap is used)
+  * [web] Players + link if port 80 is available
+  * [web] Faster execution of service-detection (takes 5s now)
 
 * 1.1
   * [Push notifications to Telegram](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Push-notifications-to-Telegram)
