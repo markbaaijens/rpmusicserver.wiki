@@ -10,6 +10,7 @@ Merge this new commit in `master` to `develop`
 * `git checkout master`
 * `git pull`
 * `git checkout develop`
+* `git pull`
 * `git merge master`
 * `git push`
 * Check if master is not behind and not ahead
@@ -25,3 +26,6 @@ Update `revision.json` in `development`
 * insert next version 
 * update CurrentVersion
 
+Update [wiki](https://github.com/markbaaijens/rpmusicserver/wiki)
+* move old version below
+* insert next version 
