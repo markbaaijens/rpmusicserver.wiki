@@ -66,7 +66,7 @@
   * Provide feedback in update-log from install-rp.sh while updating; let update-script do the reboot instead of install
   * Store date/time of last succesfull backup (read from backup.log?); show in web
   * Auto-refresh log-pages
-  * [Web] dark mode
+  * [Web] dark mode, eye candy (bootstrap?)
   * [Web] prevent flickering, load css-file first
   * [Web] Players + link if port 80 is available
   * [Web] Faster execution of service-detection (takes 5s now)
