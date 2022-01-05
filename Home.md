@@ -68,7 +68,7 @@
   * Provide feedback in update-log from install-rp.sh while updating; let update-script do the reboot instead of install
   * Store date/time of last succesfull backup (read from backup.log?); show in web
 * 1.0
-  * [web] When opened from a shortcut in Android, [open without adressbar](https://stackoverflow.com/questions/44535687/add-website-to-home-screen-without-address-bar)
+  * [web] When opened from a shortcut in Android, [open without addressbar](https://stackoverflow.com/questions/44535687/add-website-to-home-screen-without-address-bar)
   * [web] Transform Home to dashboard 
     * datadisk-usage (gauge)
     * memory-usage (gauge)
