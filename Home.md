@@ -68,7 +68,8 @@
   * Provide feedback in update-log from install-rp.sh while updating; let update-script do the reboot instead of install
   * Store date/time of last succesfull backup (read from backup.log?); show in web
 * 1.0
-  * [web] Shorter labels in tooltip CanUpdate on commands.html
+  * [web] Proper and shorter labels everywhere
+    * tooltip CanUpdate on commands.html
   * [web] Auto-refresh log-pages
   * [web] Bread-crumbs
   * [web] dark mode, eye candy (bootstrap?) 
