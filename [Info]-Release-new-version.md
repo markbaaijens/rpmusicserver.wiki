@@ -6,7 +6,7 @@ Merge `develop` to `master`
 * by pull request from `develop` to `master`
 * (regular) merge: no squash, no rebase!!!
 
-Merge this new commit in `master` to `develop`
+Merge the merge-commit in `master` to `develop`
 * `git checkout master`
 * `git pull`
 * `git checkout develop`
