@@ -79,6 +79,7 @@
     * https://www.youtube.com/watch?v=BKoiXBxUIX0
     * Themes https://bootswatch.com/slate/
     * Icons https://icons8.com/icons
+      * halt, reboot, etc.
   * [web] prevent flickering, load css-file first (maybe obsolete once bootstrap is used)
   * [web] Players + link if port 80 is available
   * [web] Faster execution of service-detection (takes 5s now)
