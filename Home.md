@@ -82,7 +82,7 @@
   * [web] Proper and shorter labels everywhere
     * tooltip CanUpdate on commands.html
   * [web] Auto-refresh log-pages
-  * [web] Auto-update data like average load, services, cpu-temp, etc.
+  * [web] Auto-update data like average load, services, cpu-temp, backup-status, etc.
   * [web] Bread-crumbs
   * [web] dark mode, eye candy (bootstrap?) 
     * https://pythonhosted.org/Flask-Bootstrap/basic-usage.html 
