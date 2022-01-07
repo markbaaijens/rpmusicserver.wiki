@@ -13,6 +13,9 @@
     * udev => 
       * https://opensource.com/article/18/11/udev
       * https://www.tecmint.com/udev-for-device-detection-management-in-linux/
+  * [documentation] Troubleshooting:
+    * multiple ip-adresses for hostname: reboot router
+    * hostname of RPMS not found: find by nmap and reboot from rpms-site (same for piDAC)
 * 0.7
   * ~~[bug] Fixed font-size to have a uniform appearance~~
   * ~~Some small cosmetic updates to web~~
