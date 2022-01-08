@@ -97,6 +97,7 @@
   * [web] prevent flickering, load css-file first (maybe obsolete once bootstrap is used)
   * [web] Players + link if port 80 is available
   * [web] Faster execution of service-detection (takes 5s now)
+  * [web] Use buttons for tasks; show confirmation-dialog
 
 * 1.1
   * [Push notifications to Telegram](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Push-notifications-to-Telegram)
