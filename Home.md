@@ -98,7 +98,7 @@
   * [web] Players + link if port 80 is available
   * [web] Faster execution of service-detection (takes 5s now)
   * [web] Use buttons for tasks; show confirmation-dialog
-
+  * [web] Export list of music-library to a file for sharing
 * 1.1
   * [Push notifications to Telegram](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Push-notifications-to-Telegram)
   * [Enhanced backup: auto-mount disk, auto-start backup, notification by LED](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Enhanced-backup-(auto-mount,-auto-start,-notification))
@@ -109,6 +109,7 @@ like design
     * [Android-app with kivy](https://www.youtube.com/watch?v=6gNpSuE01qE)
     * [Rebuild WhatsApp with kivy](https://www.youtube.com/watch?v=PaaVaBNIFnM)
 * other
+  * cloud-backup (fase 1: dedicated pi at a private location (bandwidth throtteling! fase 2: rented location at a data centre)
   * Prevent deleting Muziek by setting minimal rights
   * [Proper-WSGI-production-server](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Proper-WSGI-production-server)
   * Disable mysqueezebox.com
