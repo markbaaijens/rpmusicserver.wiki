@@ -98,7 +98,7 @@
   * [web] Players + link if port 80 is available
   * [web] Faster execution of service-detection (takes 5s now)
   * [web] Use buttons for tasks; show confirmation-dialog
-  * [web] Export list of music-library to a file for sharing
+  * [web] Export list of music-library to a file for sharing (make use of DR14Tool)
 * 1.1
   * [Push notifications to Telegram](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Push-notifications-to-Telegram)
   * [Enhanced backup: auto-mount disk, auto-start backup, notification by LED](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Enhanced-backup-(auto-mount,-auto-start,-notification))
