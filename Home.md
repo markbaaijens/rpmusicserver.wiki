@@ -1,7 +1,9 @@
 [Release a new version](https://github.com/markbaaijens/rpmusicserver/wiki/%5BInfo%5D-Release-new-version) | [Feature status tags](https://github.com/markbaaijens/rpmusicserver/wiki/%5Binfo%5D-Feature-status-tags) |  [Questions and decisions](https://github.com/markbaaijens/rpmusicserver/wiki/%5Binfo%5D-Questions-and-decisions)
 
-# Revision history 
+# Revisions
 (see revision.json in [master](https://github.com/markbaaijens/rpmusicserver/blob/master/revision.json) or [develop](https://github.com/markbaaijens/rpmusicserver/blob/develop/revision.json))
+
+## Next version
 
 * 0.8
   * [DR14Tool integration](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-DR14Tool-integration)
@@ -17,7 +19,7 @@
     * multiple ip-adresses for hostname: reboot router
     * hostname of RPMS not found (after reboot): find by nmap-scan and reboot from rpms-site (same for piDAC)
 
-# Backlog
+## Backlog
 * 0.9
   * Lower swappines (cat /proc/sys/vm/swappiness); despite 4 GB of RAM and using only 20%, swap is still used
     * https://github.com/markbaaijens/upis/blob/master/ubuntu-postinstall
@@ -80,7 +82,7 @@ like design
     * API: modify IP address (raspi-config); stored in /media/usbdata/config/settings.json
     * API: modify wifi settings (raspi-config); stored in /media/usbdata/config/settings.json
 
-# Past
+## Past
 * 0.7
   * ~~[bug] Fixed font-size to have a uniform appearance~~
   * ~~Some small cosmetic updates to web~~
