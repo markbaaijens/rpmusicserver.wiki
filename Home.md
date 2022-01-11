@@ -68,6 +68,7 @@
 # Backlog
 * 0.9
   * Lower swappines (cat /proc/sys/vm/swappiness); despite 4 GB of RAM and using only 20%, swap is still used
+    8 https://github.com/markbaaijens/upis/blob/master/ubuntu-postinstall
   * Use caching (60s) for api/web https://flask-caching.readthedocs.io/en/latest/; GetVersionInfo, Root
   * Provide feedback in update-log from install-rp.sh while updating; let update-script do the reboot instead of install
   * Store date/time of last succesfull backup (read from backup.log?); show in web
