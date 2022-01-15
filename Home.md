@@ -23,7 +23,10 @@
 * 0.9
   * Lower swappines (cat /proc/sys/vm/swappiness) to 10; despite 4 GB of RAM and using only 20%, swap is still used
     * cat /proc/sys/vm/swappiness
-    * https://github.com/markbaaijens/upis/blob/master/ubuntu-postinstall
+    * if ([ $(grep -c 'vm.swappiness=10' /etc/sysctl.conf) -eq 0 ]) 
+    * then
+    *   sudo /bin/sh -c 'echo "vm.swappiness=10" >> /etc/sysctl.conf'
+    * fi
   * Use caching (60s) for api/web https://flask-caching.readthedocs.io/en/latest/; GetVersionInfo, Root
   * Provide feedback in update-log from install-rp.sh while updating; let update-script do the reboot instead of install
   * Store date/time of last succesfull backup (read from backup.log?); show in web
