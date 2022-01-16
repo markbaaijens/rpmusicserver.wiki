@@ -6,7 +6,7 @@
 ## Next version
 
 * 0.8
-  * [bug] weblog disappeared after logrotate (other rpms-logs work fine)
+  * [bug] weblog disappeared after logrotate (other rpms-logs work fine); works again after reboot
   * [bug] User is unable to delete complete downloads from Samba-share (only transmission has rights on /Downloads/complete)
     * (crontab hour) chmod 777 -R /media/usbdata/user/Publiek/Downloads
   * [bug] Sometimes a torrent will not start b/c no rights on /downloads/complete (that is the message in transmission/web)
