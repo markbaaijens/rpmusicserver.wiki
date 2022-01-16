@@ -39,6 +39,7 @@
   * Provide feedback in update-log from install-rp.sh while updating; let update-script do the reboot instead of install
   * Store date/time of last succesfull backup (read from backup.log?); show in web
 * 1.0
+  * [web] Task transcode on 'Commands' ans 'Transcoder'
   * [web] Move Services and Docker to the back
   * [web] Show 'used' in the following format: Used: <used> x% of <total>; for memory/swap/disk
   * [web] Show memory in conjuction with RpModel
