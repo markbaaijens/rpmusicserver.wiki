@@ -33,6 +33,8 @@
   * Provide feedback in update-log from install-rp.sh while updating; let update-script do the reboot instead of install
   * Store date/time of last succesfull backup (read from backup.log?); show in web
 * 1.0
+  * [web] Move Services and Docker to the back
+  * [web] Show 'used' in the following format: Used: <used> x% of <total>; for memory/swap/disk
   * [web] Show memory in conjuction with RpModel
   * [web] Rename Commands tp Tasks
   * [web] When opened from a shortcut in Android, [open without addressbar](https://stackoverflow.com/questions/44535687/add-website-to-home-screen-without-address-bar)
