@@ -6,6 +6,7 @@
 ## Next version
 
 * 0.8
+  * [bug] weblog disappeared after logrotate (other rpms-logs work fine)
   * Lower swappines (cat /proc/sys/vm/swappiness) to 10; despite 4 GB of RAM and using only 20%, swap is still used
     * cat /proc/sys/vm/swappiness
     * `if ([ $(grep -c 'vm.swappiness=10' /etc/sysctl.conf) -eq 0 ])`
