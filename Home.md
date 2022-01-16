@@ -7,6 +7,8 @@
 
 * 0.8
   * [DR14Tool integration](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-DR14Tool-integration)
+  * Automatic update of docker-images; log to docker-update.log; by crontab
+    * https://stackoverflow.com/questions/26423515/how-to-automatically-update-your-docker-containers-if-base-images-are-updated
   * [bug] Link to revision list should open a new tab
   * [bug] In weblog, frequent 'Starting new HTTP connection', seems to hang, maybe use [proper wsgi-server](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Proper-WSGI-production-server)
   * Samba-share for usbbackup-disk; read-only, only expose /media/usbbackup/user/Publiek
