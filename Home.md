@@ -6,6 +6,12 @@
 ## Next version
 
 * 0.8
+  * Lower swappines (cat /proc/sys/vm/swappiness) to 10; despite 4 GB of RAM and using only 20%, swap is still used
+    * cat /proc/sys/vm/swappiness
+    * `if ([ $(grep -c 'vm.swappiness=10' /etc/sysctl.conf) -eq 0 ])`
+    * `then`
+    * `  sudo /bin/sh -c 'echo "vm.swappiness=10" >> /etc/sysctl.conf'`
+    * `fi`
   * [DR14Tool integration](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-DR14Tool-integration)
   * Automatic update of docker-images; log to docker-update.log; by crontab
     * https://stackoverflow.com/questions/26423515/how-to-automatically-update-your-docker-containers-if-base-images-are-updated
@@ -23,12 +29,6 @@
 
 ## Backlog
 * 0.9
-  * Lower swappines (cat /proc/sys/vm/swappiness) to 10; despite 4 GB of RAM and using only 20%, swap is still used
-    * cat /proc/sys/vm/swappiness
-    * if ([ $(grep -c 'vm.swappiness=10' /etc/sysctl.conf) -eq 0 ]) 
-    * then
-    *   sudo /bin/sh -c 'echo "vm.swappiness=10" >> /etc/sysctl.conf'
-    * fi
   * Use caching (60s) for api/web https://flask-caching.readthedocs.io/en/latest/; GetVersionInfo, Root
   * Provide feedback in update-log from install-rp.sh while updating; let update-script do the reboot instead of install
   * Store date/time of last succesfull backup (read from backup.log?); show in web
