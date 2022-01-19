@@ -37,10 +37,15 @@
 * 0.9
   * Use caching (60s) for api/web https://flask-caching.readthedocs.io/en/latest/; GetVersionInfo, Root
   * Provide feedback in update-log from install-rp.sh while updating; let update-script do the reboot instead of install
-  * Store date/time of last succesfull backup (read from backup.log?); show in web
+
 * 1.0
+  * [web] get date/time of last succesfull backup (read from backup.log?); show in web
+    * cat /media/usbdata/rpms/logs/backup.log | grep 'executing backup' | tail -n 1 | cut -c1-19
+    * add parameter searchTerm in logic/TailFromFile; or create special purpose=function
   * [web] On transcoder-page, show prefix of foldername small and separated from user-value
   * [web] Transcoder-log: extra entry for showing only transcoded files
+    * cat /media/usbdata/rpms/logs/transcoder.log | grep 'transcoding file' | tail -n 20
+    * add parameter searchTerm in logic/TailFromFile
   * [web] Export collection to a file in a tree-view
   * [web] Task transcode on 'Commands' and 'Transcoder' pages
   * [web] Move Services and Docker to the back
