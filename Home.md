@@ -39,9 +39,10 @@
   * Provide feedback in update-log from install-rp.sh while updating; let update-script do the reboot instead of install
   * Store date/time of last succesfull backup (read from backup.log?); show in web
 * 1.0
+  * [web] On transcoder-page, show prefix of foldername small and separated from user-value
   * [web] Transcoder-log: extra entry for showing only transcoded files
   * [web] Export collection to a file in a tree-view
-  * [web] Task transcode on 'Commands' ans 'Transcoder'
+  * [web] Task transcode on 'Commands' and 'Transcoder' pages
   * [web] Move Services and Docker to the back
   * [web] Show 'used' in the following format: Used: <used> x% of <total>; for memory/swap/disk
   * [web] Show memory in conjuction with RpModel
