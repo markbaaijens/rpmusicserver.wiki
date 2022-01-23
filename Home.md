@@ -35,6 +35,8 @@
 
 ## Backlog
 * 0.9
+  * Move documentation to ReadTheDocs (feeded from a separate github-repo dedicated for documentation)
+    * https://docs.readthedocs.io/en/stable/tutorial/
   * Use caching (60s) for api/web https://flask-caching.readthedocs.io/en/latest/; GetVersionInfo, Root
   * Provide feedback in update-log from install-rp.sh while updating; let update-script do the reboot instead of install
 * 1.0
