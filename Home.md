@@ -40,20 +40,19 @@
   * Use caching (60s) for api/web https://flask-caching.readthedocs.io/en/latest/; GetVersionInfo, Root
   * Provide feedback in update-log from install-rp.sh while updating; let update-script do the reboot instead of install
 * 1.0
+  * [web] Show list op players, url to local site (like pyCorePlyer) is available
   * [web] Disks: combine size & used (like resources); combine device & mountpoint: "DeviceName /dev/sda1 at /media/usbdata"
-  * [web] get date/time of last executed backup (read from backup.log); show history as log-output
+  * [web] Get date/time of last executed backup (read from backup.log); show history as log-output
     * cat /media/usbdata/rpms/logs/backup.log | grep 'executing backup' | tail -n 1 | cut -c1-19
     * add parameter searchTerm in logic/TailFromFile; or create special purpose=function
   * [web] On transcoder-page, show prefix of foldername small and separated from user-value
   * [web] Transcoder-log: extra entry for showing only transcoded files
     * cat /media/usbdata/rpms/logs/transcoder.log | grep 'transcoding file' | tail -n 20
     * add parameter searchTerm in logic/TailFromFile
-  * [web] Export collection to a file in a tree-view
   * [web] Task transcode on 'Commands' and 'Transcoder' pages
   * [web] Move Services and Docker to the back
-  * [web] Show 'used' in the following format: Used: <used> x% of <total>; for memory/swap/disk
-  * [web] Show memory in conjuction with RpModel
-  * [web] Rename Commands tp Tasks
+  * [web] Show memory after with RpModel
+  * [web] Rename Commands to Tasks
   * [web] When opened from a shortcut in Android, [open without addressbar](https://stackoverflow.com/questions/44535687/add-website-to-home-screen-without-address-bar)
   * [web] Transform Home to dashboard 
     * datadisk-usage (gauge)
@@ -76,10 +75,10 @@
     * Icons https://icons8.com/icons
       * halt, reboot, etc.
   * [web] prevent flickering, load css-file first (maybe obsolete once bootstrap is used)
-  * [web] Players + link if port 80 is available
   * [web] Faster execution of service-detection (takes 5s now)
   * [web] Use buttons for tasks; show confirmation-dialog
   * [web] Export list of music-library to a file for sharing (make use of DR14Tool)
+    * commandline 'tree'? Shows the physical structure (may not be needed); maybe as an option?
 * 1.1
   * [Push notifications to Telegram](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Push-notifications-to-Telegram)
   * [Enhanced backup: auto-mount disk, auto-start backup, notification by LED](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Enhanced-backup-(auto-mount,-auto-start,-notification))
