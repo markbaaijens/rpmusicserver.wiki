@@ -84,7 +84,7 @@
     * Themes https://bootswatch.com/slate/
     * Icons https://icons8.com/icons
       * halt, reboot, etc.
-* 1.1
+* 2.0
   * [Push notifications to Telegram](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Push-notifications-to-Telegram)
   * [Enhanced backup: auto-mount disk, auto-start backup, notification by LED](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Enhanced-backup-(auto-mount,-auto-start,-notification))
   * [Webinterface frontend (eye-candy)](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Webinterface-frontend-(eye-candy))
@@ -95,9 +95,9 @@ like design
     * [Rebuild WhatsApp with kivy](https://www.youtube.com/watch?v=PaaVaBNIFnM)
   * cloud-backup (fase 1: dedicated pi at a private location (bandwidth throtteling! fase 2: rented location at a data centre)
   * Prevent deleting Muziek by setting minimal rights
+  * Integration of [fakeflac](https://github.com/mevdschee/fakeflac); tool should scan source-folder, calculate for each flac-file the 'fake-value' = 0 - 100 and produce a file like dr14.txt
 * obsolete
   * Disable mysqueezebox.com
-  * Integration of [fakeflac](https://github.com/mevdschee/fakeflac); tool should scan source-folder, calculate for each flac-file the 'fake-value' = 0 - 100 and produce a file like dr14.txt
   * Install squeezelite
     * config in config file /media/usbdata/config/settings.json
     * API squeezelite configuration
