@@ -19,7 +19,7 @@
     * `fi`
   * [DR14Tool integration](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-DR14Tool-integration)
   * [bug] Link to revision list should open a new tab
-  * [bug] In weblog, frequent 'Starting new HTTP connection', seems to hang, maybe use [proper wsgi-server](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Proper-WSGI-production-server)
+  * [bug] In weblog, frequent 'Starting new HTTP connection', seems to hang, use a [proper wsgi-server](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Proper-WSGI-production-server) like gunicorn
   * [documentation] Troubleshooting:
     * multiple ip-adresses for hostname: reboot router
     * hostname of RPMS not found (after reboot): find by nmap-scan and reboot from rpms-site (same for piDAC)
@@ -92,8 +92,8 @@
 like design
     * [Android-app with kivy](https://www.youtube.com/watch?v=6gNpSuE01qE)
     * [Rebuild WhatsApp with kivy](https://www.youtube.com/watch?v=PaaVaBNIFnM)
-* other
   * cloud-backup (fase 1: dedicated pi at a private location (bandwidth throtteling! fase 2: rented location at a data centre)
+* other
   * Prevent deleting Muziek by setting minimal rights
   * [Proper-WSGI-production-server](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Proper-WSGI-production-server)
   * Disable mysqueezebox.com
