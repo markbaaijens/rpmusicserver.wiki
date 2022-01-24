@@ -41,7 +41,7 @@
 * 1.0
   * [web] All resources: 10GB 5% used of 200GB
   * [web] On log-pages, show download-button
-  * [web] On log-pages, radiobutton/combobox for number of lines, default = 20; remove '0 20 50 100' from calling pages
+  * [web] On log-pages, links/radiobutton/combobox for number of lines, default = 20; remove '0 20 50 100' from calling pages
   * [web] Show list op players, url to local site (like pyCorePlyer) is available
   * [web] Disks: (1) combine size & used (like resources); (2) combine device & mountpoint: "DeviceName /dev/sda1 mounted at /media/usbdata"
   * [web] Get date/time of last executed backup (read from backup.log); show history as log-output
