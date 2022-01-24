@@ -30,6 +30,7 @@
   * [web] All resources: 10GB 5% used of 200GB
   * [web] On log-pages, show download-button
   * [web] On log-pages, links/radiobutton/combobox for number of lines, default = 20; remove '0 20 50 100' from calling pages
+  * [web] Rename Commands to Tasks
   * [web] Show list of players, url to local site (like pyCorePlyer) if available
   * [web] Disks: (1) combine size & used (like resources); (2) combine device & mountpoint: "DeviceName /dev/sda1 mounted at /media/usbdata"
   * [web] Get date/time of last executed backup (read from backup.log); show history as log-output
@@ -42,7 +43,6 @@
   * [web] Task transcode on 'Commands' and 'Transcoder' pages
   * [web] Move Services and Docker to the back
   * [web] Show memory after with RpModel
-  * [web] Rename Commands to Tasks
   * [web] When opened from a shortcut in Android, [open without addressbar](https://stackoverflow.com/questions/44535687/add-website-to-home-screen-without-address-bar)
   * [web] Transform Home to dashboard 
     * datadisk-usage (gauge)
