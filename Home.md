@@ -26,19 +26,6 @@
 
 ## Backlog
 * 0.9
-  * Samba-share for usbbackup-disk; read-only, only expose /media/usbbackup/user/Publiek
-    * [bug] USB-drive for backup (ext2) does not automount (with the same settings, the same drive DOES mount on the MSI)
-    * [bug] samba-share on backup does detect a unmount, but not a mount; samba should be restarted (sudo docker kill lms && sudo /etc/rc.local)
-    * udev => 
-      * https://opensource.com/article/18/11/udev
-      * https://www.tecmint.com/udev-for-device-detection-management-in-linux/
-  * Automatic update of docker-images; log to docker-update.log; by crontab
-    * https://stackoverflow.com/questions/26423515/how-to-automatically-update-your-docker-containers-if-base-images-are-updated
-  * Move documentation to ReadTheDocs (feeded from a separate github-repo dedicated for documentation)
-    * https://docs.readthedocs.io/en/stable/tutorial/
-  * Use caching (60s) for api/web https://flask-caching.readthedocs.io/en/latest/; GetVersionInfo, Root
-  * Provide feedback in update-log from install-rp.sh while updating; let update-script do the reboot instead of install
-* 1.0
   * [web] All resources: 10GB 5% used of 200GB
   * [web] On log-pages, show download-button
   * [web] On log-pages, links/radiobutton/combobox for number of lines, default = 20; remove '0 20 50 100' from calling pages
@@ -69,6 +56,26 @@
   * [web] Auto-refresh log-pages
   * [web] Auto-update data like average load, services, cpu-temp, backup-status, etc.
   * [web] Bread-crumbs
+  * [web] Prevent flickering, load css-file first (maybe obsolete once bootstrap is used)
+  * [web] Faster execution of service-detection (takes 5s now)
+  * [web] Use buttons for tasks; show confirmation-dialog
+  * [web] Export list of music-library to a file for sharing (make use of DR14Tool)
+    * commandline 'tree'? Shows the physical structure (may not be needed); maybe as an option?
+* 0.10
+  * Samba-share for usbbackup-disk; read-only, only expose /media/usbbackup/user/Publiek
+    * [bug] USB-drive for backup (ext2) does not automount (with the same settings, the same drive DOES mount on the MSI)
+    * [bug] samba-share on backup does detect a unmount, but not a mount; samba should be restarted (sudo docker kill lms && sudo /etc/rc.local)
+    * udev => 
+      * https://opensource.com/article/18/11/udev
+      * https://www.tecmint.com/udev-for-device-detection-management-in-linux/
+    * simple solution: create a task + link for mounting and restarting samba/docker
+  * Automatic update of docker-images; log to docker-update.log; by crontab
+    * https://stackoverflow.com/questions/26423515/how-to-automatically-update-your-docker-containers-if-base-images-are-updated
+  * Move documentation to ReadTheDocs (feeded from a separate github-repo dedicated for documentation)
+    * https://docs.readthedocs.io/en/stable/tutorial/
+  * Use caching (60s) for api/web https://flask-caching.readthedocs.io/en/latest/; GetVersionInfo, Root
+  * Provide feedback in update-log from install-rp.sh while updating; let update-script do the reboot instead of install
+* 1.0
   * [web] dark mode, eye candy (bootstrap?) 
     * https://pythonhosted.org/Flask-Bootstrap/basic-usage.html 
     * https://www.youtube.com/watch?v=PE9ZGniSDW8 ( user {{ super }}
@@ -76,11 +83,6 @@
     * Themes https://bootswatch.com/slate/
     * Icons https://icons8.com/icons
       * halt, reboot, etc.
-  * [web] Prevent flickering, load css-file first (maybe obsolete once bootstrap is used)
-  * [web] Faster execution of service-detection (takes 5s now)
-  * [web] Use buttons for tasks; show confirmation-dialog
-  * [web] Export list of music-library to a file for sharing (make use of DR14Tool)
-    * commandline 'tree'? Shows the physical structure (may not be needed); maybe as an option?
 * 1.1
   * [Push notifications to Telegram](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Push-notifications-to-Telegram)
   * [Enhanced backup: auto-mount disk, auto-start backup, notification by LED](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Enhanced-backup-(auto-mount,-auto-start,-notification))
