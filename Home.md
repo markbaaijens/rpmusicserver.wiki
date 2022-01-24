@@ -40,8 +40,9 @@
   * Use caching (60s) for api/web https://flask-caching.readthedocs.io/en/latest/; GetVersionInfo, Root
   * Provide feedback in update-log from install-rp.sh while updating; let update-script do the reboot instead of install
 * 1.0
+  * [web] On log-pages, show download-button
   * [web] Show list op players, url to local site (like pyCorePlyer) is available
-  * [web] Disks: combine size & used (like resources); combine device & mountpoint: "DeviceName /dev/sda1 at /media/usbdata"
+  * [web] Disks: (1) combine size & used (like resources); (2) combine device & mountpoint: "DeviceName /dev/sda1 mounted at /media/usbdata"
   * [web] Get date/time of last executed backup (read from backup.log); show history as log-output
     * cat /media/usbdata/rpms/logs/backup.log | grep 'executing backup' | tail -n 1 | cut -c1-19
     * add parameter searchTerm in logic/TailFromFile; or create special purpose=function
