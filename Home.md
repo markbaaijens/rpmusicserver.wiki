@@ -17,6 +17,7 @@
     * `then`
     * `  sudo /bin/sh -c 'echo "vm.swappiness=10" >> /etc/sysctl.conf'`
     * `fi`
+    * tested in production => solution works (swap-usage stays below 20%)
   * [DR14Tool integration](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-DR14Tool-integration)
   * [bug] Link to revision list should open a new tab
   * [bug] In weblog, frequent 'Starting new HTTP connection', seems to hang, use a [proper wsgi-server](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Proper-WSGI-production-server) like gunicorn
