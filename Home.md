@@ -18,22 +18,22 @@
     * `  sudo /bin/sh -c 'echo "vm.swappiness=10" >> /etc/sysctl.conf'`
     * `fi`
   * [DR14Tool integration](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-DR14Tool-integration)
-  * Automatic update of docker-images; log to docker-update.log; by crontab
-    * https://stackoverflow.com/questions/26423515/how-to-automatically-update-your-docker-containers-if-base-images-are-updated
   * [bug] Link to revision list should open a new tab
   * [bug] In weblog, frequent 'Starting new HTTP connection', seems to hang, maybe use [proper wsgi-server](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Proper-WSGI-production-server)
-  * Samba-share for usbbackup-disk; read-only, only expose /media/usbbackup/user/Publiek
-    * [bug] USB-drive for backup (ext2) does not automount (with the same settings, the same drive DOES mount on the MSI)
-    * [bug] samba-share on backup does detect a unmount, but not a mount; samba should be restarted (sudo docker kill lms && sudo /etc/rc.local)
-    * udev => 
-      * https://opensource.com/article/18/11/udev
-      * https://www.tecmint.com/udev-for-device-detection-management-in-linux/
   * [documentation] Troubleshooting:
     * multiple ip-adresses for hostname: reboot router
     * hostname of RPMS not found (after reboot): find by nmap-scan and reboot from rpms-site (same for piDAC)
 
 ## Backlog
 * 0.9
+  * Samba-share for usbbackup-disk; read-only, only expose /media/usbbackup/user/Publiek
+    * [bug] USB-drive for backup (ext2) does not automount (with the same settings, the same drive DOES mount on the MSI)
+    * [bug] samba-share on backup does detect a unmount, but not a mount; samba should be restarted (sudo docker kill lms && sudo /etc/rc.local)
+    * udev => 
+      * https://opensource.com/article/18/11/udev
+      * https://www.tecmint.com/udev-for-device-detection-management-in-linux/
+  * Automatic update of docker-images; log to docker-update.log; by crontab
+    * https://stackoverflow.com/questions/26423515/how-to-automatically-update-your-docker-containers-if-base-images-are-updated
   * Move documentation to ReadTheDocs (feeded from a separate github-repo dedicated for documentation)
     * https://docs.readthedocs.io/en/stable/tutorial/
   * Use caching (60s) for api/web https://flask-caching.readthedocs.io/en/latest/; GetVersionInfo, Root
