@@ -94,9 +94,7 @@ like design
     * [Android-app with kivy](https://www.youtube.com/watch?v=6gNpSuE01qE)
     * [Rebuild WhatsApp with kivy](https://www.youtube.com/watch?v=PaaVaBNIFnM)
   * cloud-backup (fase 1: dedicated pi at a private location (bandwidth throtteling! fase 2: rented location at a data centre)
-* other
   * Prevent deleting Muziek by setting minimal rights
-  * [Proper-WSGI-production-server](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Proper-WSGI-production-server)
 * obsolete
   * Disable mysqueezebox.com
   * Integration of [fakeflac](https://github.com/mevdschee/fakeflac); tool should scan source-folder, calculate for each flac-file the 'fake-value' = 0 - 100 and produce a file like dr14.txt
