@@ -39,6 +39,7 @@
   * Use caching (60s) for api/web https://flask-caching.readthedocs.io/en/latest/; GetVersionInfo, Root
   * Provide feedback in update-log from install-rp.sh while updating; let update-script do the reboot instead of install
 * 1.0
+  * [web] All resources: 10GB 5% used of 200GB
   * [web] On log-pages, show download-button
   * [web] On log-pages, radiobutton/combobox for number of lines, default = 20; remove '0 20 50 100' from calling pages
   * [web] Show list op players, url to local site (like pyCorePlyer) is available
@@ -75,7 +76,7 @@
     * Themes https://bootswatch.com/slate/
     * Icons https://icons8.com/icons
       * halt, reboot, etc.
-  * [web] prevent flickering, load css-file first (maybe obsolete once bootstrap is used)
+  * [web] Prevent flickering, load css-file first (maybe obsolete once bootstrap is used)
   * [web] Faster execution of service-detection (takes 5s now)
   * [web] Use buttons for tasks; show confirmation-dialog
   * [web] Export list of music-library to a file for sharing (make use of DR14Tool)
