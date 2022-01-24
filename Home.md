@@ -52,6 +52,7 @@
     * Transcoder active yes/no
     * Button for backup
   * [web] Make backup more prominent, in a separate page/menu-item
+    * implement/use logic/GetBackupInfo()
   * [web] Proper and shorter labels everywhere
     * tooltip CanUpdate on commands.html
   * [web] Auto-refresh log-pages
