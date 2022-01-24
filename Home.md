@@ -6,12 +6,11 @@
 ## Next version
 
 * 0.8
-  * [bug] weblog disappeared after logrotate (other rpms-logs work fine); works again after reboot
   * [bug] User is unable to delete complete downloads from Samba-share (only transmission has rights on /Downloads/complete)
     * (crontab hour) chmod 777 -R /media/usbdata/user/Publiek/Downloads
   * [bug] Sometimes a torrent will not start b/c no rights on /downloads/complete (that is the message in transmission/web)
     * (crontab hour) chmod 777 -R /media/usbdata/user/Publiek/Downloads
-    * maybe change PUID/PGID from 1000 = docker-user to 0 = root
+    * (or) change PUID/PGID from 1000 = docker-user to 0 = root
   * Lower swappines (cat /proc/sys/vm/swappiness) to 10; despite 4 GB of RAM and using only 20%, swap is still used
     * cat /proc/sys/vm/swappiness
     * `if ([ $(grep -c 'vm.swappiness=10' /etc/sysctl.conf) -eq 0 ])`
