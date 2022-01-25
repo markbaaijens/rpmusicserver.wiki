@@ -69,6 +69,7 @@
   * [web] Darkmode
   * [web] Faster execution of service-detection (takes 5s now)
   * [web] Use buttons for tasks; show confirmation-dialog
+  * [web] Provide a confirmation-dialog for each task (to prevent accidental activation)
   * [web] Export list of music-library to a file for sharing (make use of DR14Tool)
     * commandline 'tree'? Shows the physical structure (may not be needed); maybe as an option?
 * 0.10
