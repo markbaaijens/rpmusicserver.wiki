@@ -32,7 +32,8 @@
   * [web] On log-pages, show download-button
   * [web] On log-pages, links/radiobutton/combobox for number of lines, default = 20; remove '0 20 50 100' from calling pages
   * [web] Rename Commands to Tasks
-  * [web] Show task as button (css)
+  * [web] Show task as button (css); see github for inspiration
+    * https://www.w3schools.com/css/css3_buttons.asp
   * [web] Disks: show unmounted disks (as a separate item)
   * [web] Disks: mount-button to mount all (unmounted) disks; reload samba docker-image if needed (usbbackup)
   * [web] Show list of players, url to local site (like pyCorePlyer) if available
