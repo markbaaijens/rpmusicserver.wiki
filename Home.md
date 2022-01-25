@@ -61,6 +61,7 @@
   * [web] Auto-update data like average load, services, cpu-temp, backup-status, etc.
   * [web] Bread-crumbs
   * [web] Prevent flickering, load css-file first (maybe obsolete once bootstrap is used)
+  * [web] Darkmode
   * [web] Faster execution of service-detection (takes 5s now)
   * [web] Use buttons for tasks; show confirmation-dialog
   * [web] Export list of music-library to a file for sharing (make use of DR14Tool)
