@@ -57,7 +57,10 @@
   * [web] Make backup more prominent, in a separate page/menu-item
     * implement/use logic/GetBackupInfo()
   * [web] Proper and shorter labels everywhere
-    * tooltip CanUpdate on commands.html
+  * [web] Remove tooltips to be more touch-friendly
+    * CanUpdate (several pages)
+    * AverageLoad
+    * Transcoder/edit
   * [web] Auto-refresh log-pages
   * [web] Auto-update data like average load, services, cpu-temp, backup-status, etc.
   * [web] Bread-crumbs
