@@ -73,6 +73,7 @@
   * [web] Provide a confirmation-dialog for each task (to prevent accidental activation)
   * [web] Export list of music-library to a file for sharing (make use of DR14Tool)
     * commandline 'tree'? Shows the physical structure (may not be needed); maybe as an option?
+  * [web] Horizontal navigation-bar https://www.w3schools.com/css/css_navbar_horizontal.asp
 * 0.10
   * Samba-share for usbbackup-disk; read-only, only expose /media/usbbackup/user/Publiek
     * [bug] USB-drive for backup (ext2) does not automount (with the same settings, the same drive DOES mount on the MSI)
