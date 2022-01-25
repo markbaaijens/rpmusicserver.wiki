@@ -24,7 +24,8 @@
   * [documentation] Troubleshooting:
     * multiple ip-adresses for hostname: reboot router
     * hostname of RPMS not found (after reboot): find by nmap-scan and reboot from rpms-site (same for piDAC)
-
+  * Use NFS (parallel to Samba) for file sharing (might be must faster in transfer/metadata)
+    * https://blog.ruanbekker.com/blog/2020/09/20/setup-a-nfs-server-with-docker/
 ## Backlog
 * 0.9
   * [web] All resources: 10GB 5% used of 200GB
