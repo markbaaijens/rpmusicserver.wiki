@@ -31,6 +31,8 @@
   * [web] On log-pages, show download-button
   * [web] On log-pages, links/radiobutton/combobox for number of lines, default = 20; remove '0 20 50 100' from calling pages
   * [web] Rename Commands to Tasks
+  * [web] Disks: show unmounted disks (as a separate item)
+  * [web] Disks: mount-button to mount all (unmounted) disks; reload samba docker-image if needed (usbbackup)
   * [web] Show list of players, url to local site (like pyCorePlyer) if available
   * [web] Disks: (1) combine size & used (like resources); (2) combine device & mountpoint: "DeviceName /dev/sda1 mounted at /media/usbdata"
   * [web] Get date/time of last executed backup (read from backup.log); show history as log-output
