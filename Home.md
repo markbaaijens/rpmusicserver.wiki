@@ -45,7 +45,7 @@
   * [web] Transcoder-log: extra entry for showing only transcoded files
     * cat /media/usbdata/rpms/logs/transcoder.log | grep 'transcoding file' | tail -n 20
     * add parameter searchTerm in logic/TailFromFile
-  * [web] Task transcode on 'Commands' and 'Transcoder' pages
+  * [web] Task 'Transcode now' on 'Tasks' and 'Transcoder' pages
   * [web] Move Services and Docker to the back
   * [web] Show memory after with RpModel
   * [web] When opened from a shortcut in Android, [open without addressbar](https://stackoverflow.com/questions/44535687/add-website-to-home-screen-without-address-bar)
