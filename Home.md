@@ -41,6 +41,7 @@
   * [web] Get date/time of last executed backup (read from backup.log); show history as log-output
     * cat /media/usbdata/rpms/logs/backup.log | grep 'executing backup' | tail -n 1 | cut -c1-19
     * add parameter searchTerm in logic/TailFromFile; or create special purpose=function
+    * extend api/GetBackupInfo
   * [web] On transcoder-page, show prefix of foldername small and separated from user-value
   * [web] Transcoder-log: extra entry for showing only transcoded files
     * cat /media/usbdata/rpms/logs/transcoder.log | grep 'transcoding file' | tail -n 20
