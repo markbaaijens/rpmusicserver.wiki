@@ -28,6 +28,7 @@
     * https://blog.ruanbekker.com/blog/2020/09/20/setup-a-nfs-server-with-docker/
 ## Backlog
 * 0.9
+  * [web] Show checkmark in green and cross as red
   * [web] All resources: 10GB 5% used of 200GB
   * [web] On log-pages, show download-button
   * [web] On log-pages, links/radiobutton/combobox for number of lines, default = 20; remove '0 20 50 100' from calling pages
