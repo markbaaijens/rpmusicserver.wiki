@@ -70,7 +70,8 @@
   * [web] Bread-crumbs
   * [web] Prevent flickering, load css-file first (maybe obsolete once bootstrap is used)
   * [web] Darkmode
-  * [web] Faster execution of service-detection (takes 5s now)
+  * [web] Faster execution of service-detection (takes 3s now)
+    * execute nmap-command once, store result
   * [web] Use buttons for tasks; show confirmation-dialog
   * [web] Provide a confirmation-dialog for each task (to prevent accidental activation)
   * [web] Export list of music-library to a file for sharing (make use of DR14Tool)
