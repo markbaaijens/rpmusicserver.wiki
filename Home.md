@@ -49,7 +49,8 @@
     * add parameter searchTerm in logic/TailFromFile
   * [web] Task 'Transcode now' on 'Tasks' and 'Transcoder' pages
   * [web] Move Services and Docker to the back
-  * [web] Show memory after with RpModel
+  * [web] Show memory after with RpModel, delimiter is a dot
+  * [web] Show checkmark/cross after VersionOverride
   * [web] When opened from a shortcut in Android, [open without addressbar](https://stackoverflow.com/questions/44535687/add-website-to-home-screen-without-address-bar)
   * [web] Transform Home to dashboard 
     * datadisk-usage (gauge)
