@@ -31,8 +31,6 @@
 * 0.9
   * [web] Generic:
     * Display hourglass on long running operations (Services)
-    * Show task as button (css); see github for inspiration
-      * https://www.w3schools.com/css/css3_buttons.asp
     * Auto-update data like average load, services, cpu-temp, backup-status, etc.
     * Prevent flickering, pre-load css-file (maybe obsolete once bootstrap is used)
   * [web] Navigation
@@ -41,7 +39,9 @@
     * Bread-crumbs
   * [web] Commands
     * Rename Commands to Tasks
-    * Use buttons for tasks; show confirmation-dialog
+    * Show task as button (css); see github for inspiration
+      * https://www.w3schools.com/css/css3_buttons.asp
+    * Show confirmation-dialog for each task
     * Rename 'HaltServer' tp 'StopServer'
   * [web] Provide a confirmation-dialog for each task (to prevent accidental activation)
   * [web] Show Info
