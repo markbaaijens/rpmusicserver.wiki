@@ -29,32 +29,52 @@
     * https://blog.ruanbekker.com/blog/2020/09/20/setup-a-nfs-server-with-docker/
 ## Backlog
 * 0.9
-  * [web] Transcoder: replca edit-icon with button
-  * [web] Show checkmark in green and cross as red
-  * [web] Display hourglass on long running operations (Services)
-  * [web] All resources: 10GB <small>5% used</small> of 200GB
-  * [web] On log-pages, show download-button
-  * [web] On log-pages, links/radiobutton/combobox for number of lines, default = 20; remove '0 20 50 100' from calling pages
-  * [web] Rename Commands to Tasks
-  * [web] Show task as button (css); see github for inspiration
-    * https://www.w3schools.com/css/css3_buttons.asp
-  * [web] Disks: show unmounted disks (as a separate item)
-  * [web] Disks: mount-button to mount all (unmounted) disks; reload samba docker-image if needed (usbbackup)
-  * [web] Show list of players, url to local site (like pyCorePlyer) if available
-  * [web] Disks: (1) combine size & used (like resources); (2) combine device & mountpoint: "DeviceName /dev/sda1 mounted at /media/usbdata"
-  * [web] Get date/time of last executed backup (read from backup.log); show history as log-output
-    * cat /media/usbdata/rpms/logs/backup.log | grep 'executing backup' | tail -n 1 | cut -c1-19
-    * add parameter searchTerm in logic/TailFromFile; or create special purpose=function
-    * extend api/GetBackupInfo
-  * [web] On transcoder-page, show prefix of foldername small and separated from user-value
-  * [web] Transcoder-log: extra entry for showing only transcoded files
-    * cat /media/usbdata/rpms/logs/transcoder.log | grep 'transcoding file' | tail -n 20
-    * add parameter searchTerm in logic/TailFromFile
-  * [web] Task 'Transcode now' on 'Tasks' and 'Transcoder' pages
-  * [web] Move Services and Docker to the back
-  * [web] Show memory after with RpModel, delimiter is a dot
-  * [web] Show checkmark/cross after VersionOverride
-  * [web] When opened from a shortcut in Android, [open without addressbar](https://stackoverflow.com/questions/44535687/add-website-to-home-screen-without-address-bar)
+  * [web] Generic:
+    * Display hourglass on long running operations (Services)
+    * Show task as button (css); see github for inspiration
+      * https://www.w3schools.com/css/css3_buttons.asp
+    * Auto-update data like average load, services, cpu-temp, backup-status, etc.
+    * Prevent flickering, pre-load css-file (maybe obsolete once bootstrap is used)
+  * [web] Navigation
+    * Move Services and Docker to the back
+    * Horizontal navigation-bar https://www.w3schools.com/css/css_navbar_horizontal.asp
+    * Bread-crumbs
+  * [web] Commands
+    * Rename Commands to Tasks
+    * Use buttons for tasks; show confirmation-dialog
+    * Rename 'HaltServer' tp 'StopServer'
+  * [web] Provide a confirmation-dialog for each task (to prevent accidental activation)
+  * [web] Show Info
+    * Show checkmark/cross after VersionOverride
+    * Show memory after with RpModel, delimiter is a dot
+    * All resources: 10GB <small>5% used</small> of 200GB
+    * Show checkmark in green and cross as red
+  * [web] Transcoder: 
+    * replace edit-icon with button
+    * show prefix of foldername small and separated from user-value
+    * transcoder-log: extra entry for showing only transcoded files
+      * cat /media/usbdata/rpms/logs/transcoder.log | grep 'transcoding file' | tail -n 20
+      * add parameter searchTerm in logic/TailFromFile
+    * task 'Transcode now' on 'Tasks' and 'Transcoder' pages
+    * transcoder-log: extra entry for showing error entries
+  * [web] Backup
+    * Make backup more prominent, in a separate page/menu-item
+    * implement/use logic/GetBackupInfo()
+    * Get date/time of last executed backup (read from backup.log); show history as log-output
+      * cat /media/usbdata/rpms/logs/backup.log | grep 'executing backup' | tail -n 1 | cut -c1-19
+      * add parameter searchTerm in logic/TailFromFile; or create special purpose=function
+      * extend api/GetBackupInfo
+  * [web] Log-pages
+    * show download-button
+    * links/radiobutton/combobox for number of lines, default = 20; remove '0 20 50 100' from calling pages
+    * Auto-refresh log-pages
+  * [web] Disks: 
+    * show unmounted disks (as a separate item)
+    * mount-button to mount all (unmounted) disks; reload samba docker-image if needed (usbbackup)
+    * combine size & used (like resources)
+    * combine device & mountpoint: "DeviceName /dev/sda1 mounted at /media/usbdata"
+  * [web] LMS
+    * Show list of players, url to local site (like pyCorePlyer) if available
   * [web] Transform Home to dashboard 
     * datadisk-usage (gauge)
     * memory-usage (gauge)
@@ -62,25 +82,19 @@
     * can update (move other info to separate page)
     * Transcoder active yes/no
     * Button for backup
-  * [web] Make backup more prominent, in a separate page/menu-item
-    * implement/use logic/GetBackupInfo()
-  * [web] Proper and shorter labels everywhere
-  * [web] Remove tooltips to be more touch-friendly
-    * CanUpdate (several pages)
-    * AverageLoad
-    * Transcoder/edit
-  * [web] Auto-refresh log-pages
-  * [web] Auto-update data like average load, services, cpu-temp, backup-status, etc.
-  * [web] Bread-crumbs
-  * [web] Prevent flickering, load css-file first (maybe obsolete once bootstrap is used)
-  * [web] Darkmode
-  * [web] Faster execution of service-detection (takes 3s now)
-    * execute nmap-command once, store result
-  * [web] Use buttons for tasks; show confirmation-dialog
-  * [web] Provide a confirmation-dialog for each task (to prevent accidental activation)
-  * [web] Export list of music-library to a file for sharing (make use of DR14Tool)
-    * commandline 'tree'? Shows the physical structure (may not be needed); maybe as an option?
-  * [web] Horizontal navigation-bar https://www.w3schools.com/css/css_navbar_horizontal.asp
+  * [web] Eye-candy
+    * Proper and shorter labels everywhere
+    * Remove tooltips to be more touch-friendly
+      * CanUpdate (several pages)
+      * AverageLoad
+      * Transcoder/edit
+    * Darkmode (prevent flickering)
+  * [web] Misc
+    * When opened from a shortcut in Android, [open without addressbar](https://stackoverflow.com/questions/44535687/add-website-to-home-screen-without-address-bar)
+    * Faster execution of service-detection (takes 3s now)
+      * execute nmap-command once, store result
+    * Export list of music-library to a file for sharing (make use of DR14Tool)
+      * commandline 'tree'? Shows the physical structure (may not be needed); maybe as an option?
 * 0.10
   * Samba-share for usbbackup-disk; read-only, only expose /media/usbbackup/user/Publiek
     * [bug] USB-drive for backup (ext2) does not automount (with the same settings, the same drive DOES mount on the MSI)
