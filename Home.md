@@ -56,7 +56,7 @@
       * cat /media/usbdata/rpms/logs/transcoder.log | grep 'transcoding file' | tail -n 20
       * add parameter searchTerm in logic/TailFromFile
     * task 'Transcode now' on 'Tasks' and 'Transcoder' pages
-    * transcoder-log: extra entry for showing error entries
+    * transcoder-log: extra entry for showing error entries; search for 'an error occured during transcoding'
   * [web] Backup
     * Make backup more prominent, in a separate page/menu-item
     * implement/use logic/GetBackupInfo()
