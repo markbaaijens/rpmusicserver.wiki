@@ -57,7 +57,9 @@
   * [web] Show Info
     * Show checkmark/cross after VersionOverride
     * Show memory after with RpModel, delimiter is a dot
-    * All resources: 10GB <small>5% used</small> of 200GB
+    * All resources: 
+      * 10GB <small>5% used</small> of 200GB
+      * show gauge
     * Show checkmark in green and cross as red
   * [web] Transcoder: 
     * replace edit-icon with button
