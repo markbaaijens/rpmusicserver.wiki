@@ -23,8 +23,18 @@
   * [bug] Link to revision list should open a new tab
   * [bug] In weblog, frequent 'Starting new HTTP connection', seems to hang, use a [proper wsgi-server](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Proper-WSGI-production-server) like gunicorn
   * [documentation] Troubleshooting:
-    * multiple ip-adresses for hostname: reboot router
-    * hostname of RPMS not found (after reboot): find by nmap-scan and reboot from rpms-site (same for piDAC)
+    * if rpms cannot be found, ping for rpms
+      * ~ping rpms~
+    * if no response, check if pi is running and properly connected to the network (watch network-leds on the pi)
+    * if there is a response from the ping-command:
+      * nmap 192.168.x.*
+      * fill for x your personal subnet-number; use ~hostname -I~ for retrieving that info
+    * try to ping by ip-address (if rpms is visible through nmap)
+      * ~ping 192.168.x.y~
+    * if no hostname is shown for rpms or multiple ip-addresses for hostname or having trouble to ping on hostname: 
+      * reboot router
+    * if hostname of RPMS not found (after reboot router): 
+      * reboot from rpms-site (same for piDAC)
   * Use NFS (parallel to Samba) for file sharing (might be must faster in transfer/metadata)
     * https://blog.ruanbekker.com/blog/2020/09/20/setup-a-nfs-server-with-docker/
 ## Backlog
