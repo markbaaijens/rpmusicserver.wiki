@@ -17,6 +17,8 @@
     * web-interface: docker-page, resources-page, link to webpage
     * syncthing (operating under user pi = 1000) might have unsufficient rights for writing
       * (crontab) 0  2 * * * chmod 777 /media/usbdata/user/Publiek -R
+    * transcoder: exclude file .stfolder from folder clean-up
+      * work-a-round /usr/local/bin/transcode: touch /media/usbdata/user/Publiek/Muziek/ogg/.stfolder
   * Lower swappines (cat /proc/sys/vm/swappiness) to 10; despite 4 GB of RAM and using only 20%, swap is still used
     * cat /proc/sys/vm/swappiness
     * `if ([ $(grep -c 'vm.swappiness=10' /etc/sysctl.conf) -eq 0 ])`
