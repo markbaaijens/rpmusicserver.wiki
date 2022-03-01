@@ -6,6 +6,7 @@
 ## Future
 
 * 0.8
+  * [bug] While burning, the confirmation always is 'usbbackup' (despite choosing 'usbdata')
   * [web] Show OS-number and bit-variant (32/64-bit)
   * [bug] Swapping usbbackup to usbdata seems to works (web/disk-info shows a mounted disk) but no data is seen on /media/usbdata (by ssh); probably a rights issue
   * [bug] User is unable to delete complete downloads from Samba-share (only transmission has rights on /Downloads/complete)
