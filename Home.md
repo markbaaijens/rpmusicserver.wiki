@@ -7,7 +7,7 @@
 
 * 0.8
   * [bug] While formatting, the confirmation always is 'usbbackup' (despite choosing 'usbdata')
-  * [doc] Document in readme if hostname ('rpms') cannot be resolved => access trough IP-address
+  * ~~[doc] Document in readme if hostname ('rpms') cannot be resolved => access trough IP-address~~
   * [web] If hostname cannot be resolved, change external links to lms + transmission to ip-address instead of name
   * [web] Show OS-number and bit-variant (32/64-bit)
   * [bug] Swapping usbbackup to usbdata seems to works (web/disk-info shows a mounted disk) but no data is seen on /media/usbdata (by ssh); probably a rights issue
