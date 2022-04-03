@@ -6,6 +6,7 @@
 ## Future
 
 * 0.8
+  * [web] Show Home next to icon
   * [doc] Show url (in plant text) for transcoder-settings in readme
   * [doc] If hostname or ip of rpms does not show up, mention to connect a display and keyboard to the pi (readme)
   * [bug] While formatting, the confirmation always is 'usbbackup' (despite choosing 'usbdata')
