@@ -9,7 +9,7 @@
   * 
   * [web] Show Home next to icon
   * [doc] Explain connection between (Samba) smb://rpms/Publiek/Muziek and LMS-setting /music (= due to docker-nature/virtual drive)
-  * [doc] Show url (in plant text) for transcoder-settings in readme
+  * [doc] Show url (in plain text) for transcoder-settings in readme
   * [doc] If hostname or ip of rpms does not show up, mention to connect a display and keyboard to the pi (readme)
   * [bug] While formatting, the confirmation always is 'usbbackup' (despite choosing 'usbdata')
   * ~~[doc] Document in readme if hostname ('rpms') cannot be resolved => access trough IP-address~~
