@@ -6,7 +6,7 @@
 ## Future
 
 * 0.8
-  * 
+  * [bug] No command StartDocker
   * [web] Show Home next to icon
   * [doc] Explain connection between (Samba) smb://rpms/Publiek/Muziek and LMS-setting /music (= due to docker-nature/virtual drive)
   * [doc] Show url (in plain text) for transcoder-settings in readme
