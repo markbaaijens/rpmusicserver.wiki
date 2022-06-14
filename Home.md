@@ -121,9 +121,9 @@
   * Automatic update of docker-images; log to docker-update.log; by crontab
     * Detect new version: https://stackoverflow.com/questions/26423515/how-to-automatically-update-your-docker-containers-if-base-images-are-updated
     * Update:
-      * sudo stop <container-name>  # Container is automatically removed thorough the -rm start-parameter
-      * sudo pull <registry-name>
-      * <start container>
+      * sudo stop [container-name]  # Container is automatically removed thorough the -rm start-parameter
+      * sudo pull [registry-name]
+      * [start container]
   * Move documentation to ReadTheDocs (feeded from a separate github-repo dedicated for documentation)
     * https://docs.readthedocs.io/en/stable/tutorial/
   * Use caching (60s) for api/web https://flask-caching.readthedocs.io/en/latest/; GetVersionInfo, Root
