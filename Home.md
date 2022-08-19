@@ -8,7 +8,6 @@
 * 0.8
   * [bug] While formatting, the confirmation always is 'usbbackup' (despite choosing 'usbdata')
   * ~~[doc] Document in readme if hostname ('rpms') cannot be resolved => access trough IP-address~~
-  * [bug] Swapping usbbackup to usbdata seems to works (web/disk-info shows a mounted disk) but no data is seen on /media/usbdata (by ssh); probably a rights issue
   * [bug] User is unable to delete complete downloads from Samba-share (only transmission has rights on /Downloads/complete)
     * (crontab) 0  2 * * * root chmod 777 /media/usbdata/user/Publiek -R
   * [bug] Sometimes a torrent will not start b/c no rights on /downloads/complete (that is the message in transmission/web)
@@ -27,10 +26,11 @@
     * `  sudo /bin/sh -c 'echo "vm.swappiness=10" >> /etc/sysctl.conf'`
     * `fi`
     * tested in production => solution works (swap-usage stays below 20%)
-  * [DR14Tool integration](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-DR14Tool-integration)
-  * [bug] In weblog, frequent 'Starting new HTTP connection', seems to hang, use a [proper wsgi-server](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Proper-WSGI-production-server) like gunicorn
   * ~[documentation] Troubleshooting/network~
 * 0.9
+  * [DR14Tool integration](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-DR14Tool-integration)
+  * [bug] In weblog, frequent 'Starting new HTTP connection', seems to hang, use a [proper wsgi-server](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Proper-WSGI-production-server) like gunicorn
+  * [bug] Swapping usbbackup to usbdata seems to works (web/disk-info shows a mounted disk) but no data is seen on /media/usbdata (by ssh); probably a rights issue
   * [bug] No command StartDocker
   * [doc] Explain connection between (Samba) smb://rpms/Publiek/Muziek and LMS-setting /music (= due to docker-nature/virtual drive)
   * [doc] Show url (in plain text) for transcoder-settings in readme
