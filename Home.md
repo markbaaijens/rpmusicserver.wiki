@@ -13,7 +13,7 @@
   * [doc] If hostname or ip of rpms does not show up, mention to connect a display and keyboard to the pi (readme)
   * [bug] While formatting, the confirmation always is 'usbbackup' (despite choosing 'usbdata')
   * ~~[doc] Document in readme if hostname ('rpms') cannot be resolved => access trough IP-address~~
-  * [web] If hostname cannot be resolved, change external links to lms + transmission to ip-address instead of name
+  * [web] If hostname cannot be resolved, change external links to lms + transmission (etc.) to ip-address instead of name
   * [web] Show OS-number and bit-variant (32/64-bit)
   * [bug] Swapping usbbackup to usbdata seems to works (web/disk-info shows a mounted disk) but no data is seen on /media/usbdata (by ssh); probably a rights issue
   * [bug] User is unable to delete complete downloads from Samba-share (only transmission has rights on /Downloads/complete)
@@ -35,7 +35,7 @@
     * `fi`
     * tested in production => solution works (swap-usage stays below 20%)
   * [DR14Tool integration](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-DR14Tool-integration)
-  * [bug] Link to revision list should open a new tab
+  * [bug] Link to revision list should open a new tab (incorporate target="_blank" in class "external-link"?)
   * [bug] In weblog, frequent 'Starting new HTTP connection', seems to hang, use a [proper wsgi-server](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Proper-WSGI-production-server) like gunicorn
   * ~[documentation] Troubleshooting/network~
   * Use NFS (parallel to Samba) for file sharing (might be must faster in transfer/metadata)
