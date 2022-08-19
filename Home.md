@@ -8,13 +8,7 @@
 * 0.8
   * [bug] While formatting, the confirmation always is 'usbbackup' (despite choosing 'usbdata') [Issue 95](https://github.com/markbaaijens/rpmusicserver/issues/95)
   * [bug] Sometimes, file rights issues comes to surface [Issue 96](https://github.com/markbaaijens/rpmusicserver/issues/96)
-  * Lower swappines (cat /proc/sys/vm/swappiness) to 1; despite 4 GB of RAM and using only 20%, swap is still used
-    * cat /proc/sys/vm/swappiness
-    * `if ([ $(grep -c 'vm.swappiness=1' /etc/sysctl.conf) -eq 0 ])`
-    * `then`
-    * `  sudo /bin/sh -c 'echo "vm.swappiness=1" >> /etc/sysctl.conf'`
-    * `fi`
-    * tested in production => solution works (swap-usage stays below 20%)
+  * Lower swappines (cat /proc/sys/vm/swappiness) to 1 [Issue 97](https://github.com/markbaaijens/rpmusicserver/issues/97)
   * Implement synthing
     * expand /etc/rc.local with syncthing docker-container
     * web-interface: docker-page, resources-page, link to webpage
