@@ -1,6 +1,6 @@
 [Release a new version](https://github.com/markbaaijens/rpmusicserver/wiki/%5BInfo%5D-Release-new-version) | [Feature status tags](https://github.com/markbaaijens/rpmusicserver/wiki/%5Binfo%5D-Feature-status-tags) |  [Questions and decisions](https://github.com/markbaaijens/rpmusicserver/wiki/%5Binfo%5D-Questions-and-decisions)
 
-# Revisions
+# Issues
 (see revision.json in [master](https://github.com/markbaaijens/rpmusicserver/blob/master/revision.json) or [develop](https://github.com/markbaaijens/rpmusicserver/blob/develop/revision.json))
 
 ## Backlog
@@ -131,7 +131,7 @@ like design
   * Prevent deleting Muziek by setting minimal rights
   * Integration of [fakeflac](https://github.com/mevdschee/fakeflac); tool should scan source-folder, calculate for each flac-file the 'fake-value' = 0 - 100 and produce a file like dr14.txt
 
-## obsolete
+## Obsolete
 * Use NFS (parallel to Samba) for file sharing (might be must faster in transfer/metadata)
   * https://blog.ruanbekker.com/blog/2020/09/20/setup-a-nfs-server-with-docker/
 * Disable mysqueezebox.com
