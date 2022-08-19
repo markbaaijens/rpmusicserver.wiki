@@ -25,7 +25,7 @@
     * cat /proc/sys/vm/swappiness
     * `if ([ $(grep -c 'vm.swappiness=1' /etc/sysctl.conf) -eq 0 ])`
     * `then`
-    * `  sudo /bin/sh -c 'echo "vm.swappiness=10" >> /etc/sysctl.conf'`
+    * `  sudo /bin/sh -c 'echo "vm.swappiness=1" >> /etc/sysctl.conf'`
     * `fi`
     * tested in production => solution works (swap-usage stays below 20%)
   * ~[documentation] Troubleshooting/network~
