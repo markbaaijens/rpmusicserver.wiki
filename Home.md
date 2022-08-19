@@ -7,13 +7,19 @@
 
 * 0.8
   * [bug] While formatting, the confirmation always is 'usbbackup' (despite choosing 'usbdata')
-  * ~~[doc] Document in readme if hostname ('rpms') cannot be resolved => access trough IP-address~~
   * [bug] Sometimes, file rights issues comes to surface
     * solution
       * (crontab) 0  2 * * * root chmod 777 /media/usbdata/user/Publiek -R
     * cases:
       * User is unable to delete complete downloads from Samba-share (only transmission has rights on /Downloads/complete)
       * Sometimes a torrent will not start b/c no rights on /downloads/complete (that is the message in transmission/web)
+  * Lower swappines (cat /proc/sys/vm/swappiness) to 1; despite 4 GB of RAM and using only 20%, swap is still used
+    * cat /proc/sys/vm/swappiness
+    * `if ([ $(grep -c 'vm.swappiness=1' /etc/sysctl.conf) -eq 0 ])`
+    * `then`
+    * `  sudo /bin/sh -c 'echo "vm.swappiness=1" >> /etc/sysctl.conf'`
+    * `fi`
+    * tested in production => solution works (swap-usage stays below 20%)
   * Implement synthing
     * expand /etc/rc.local with syncthing docker-container
     * web-interface: docker-page, resources-page, link to webpage
@@ -29,14 +35,8 @@
         * (transcoder) implement extra parameter --ignore-files (multiple files separated by ;)
           * when clean-up, check if file at hand is contained in value of --ignore-files
         * (rpms) implement new parameter --ignore-files=/media/usbdata/user/Publiek/Muziek/ogg/.stfolder in transcode bash-file
-  * Lower swappines (cat /proc/sys/vm/swappiness) to 1; despite 4 GB of RAM and using only 20%, swap is still used
-    * cat /proc/sys/vm/swappiness
-    * `if ([ $(grep -c 'vm.swappiness=1' /etc/sysctl.conf) -eq 0 ])`
-    * `then`
-    * `  sudo /bin/sh -c 'echo "vm.swappiness=1" >> /etc/sysctl.conf'`
-    * `fi`
-    * tested in production => solution works (swap-usage stays below 20%)
   * ~[documentation] Troubleshooting/network~
+  * ~~[doc] Document in readme if hostname ('rpms') cannot be resolved => access trough IP-address~~
 * 0.9
   * [DR14Tool integration](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-DR14Tool-integration)
   * [bug] In weblog, frequent 'Starting new HTTP connection', seems to hang, use a [proper wsgi-server](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Proper-WSGI-production-server) like gunicorn
