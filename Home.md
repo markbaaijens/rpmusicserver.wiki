@@ -130,21 +130,22 @@ like design
   * cloud-backup (fase 1: dedicated pi at a private location (bandwidth throtteling! fase 2: rented location at a data centre)
   * Prevent deleting Muziek by setting minimal rights
   * Integration of [fakeflac](https://github.com/mevdschee/fakeflac); tool should scan source-folder, calculate for each flac-file the 'fake-value' = 0 - 100 and produce a file like dr14.txt
-* obsolete
-  * Use NFS (parallel to Samba) for file sharing (might be must faster in transfer/metadata)
-    * https://blog.ruanbekker.com/blog/2020/09/20/setup-a-nfs-server-with-docker/
-  * Disable mysqueezebox.com
-  * Install squeezelite
-    * config in config file /media/usbdata/config/settings.json
-    * API squeezelite configuration
-  * Flexible mounting (webinterface/copy fstab => usbdisk, etc.)
-  * (install-rp.sh) users:
-    * delete obsolete users like ubuntu, pi, etc.
-    * create user 'user'(+ password)
-    * change root-password
-  * Extra settings
-    * API: modify IP address (raspi-config); stored in /media/usbdata/config/settings.json
-    * API: modify wifi settings (raspi-config); stored in /media/usbdata/config/settings.json
+
+## obsolete
+* Use NFS (parallel to Samba) for file sharing (might be must faster in transfer/metadata)
+  * https://blog.ruanbekker.com/blog/2020/09/20/setup-a-nfs-server-with-docker/
+* Disable mysqueezebox.com
+* Install squeezelite
+  * config in config file /media/usbdata/config/settings.json
+  * API squeezelite configuration
+* Flexible mounting (webinterface/copy fstab => usbdisk, etc.)
+* (install-rp.sh) users:
+  * delete obsolete users like ubuntu, pi, etc.
+  * create user 'user'(+ password)
+  * change root-password
+* Extra settings
+  * API: modify IP address (raspi-config); stored in /media/usbdata/config/settings.json
+  * API: modify wifi settings (raspi-config); stored in /media/usbdata/config/settings.json
 
 ## Past
 * 0.7
