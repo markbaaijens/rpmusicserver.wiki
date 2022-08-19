@@ -9,21 +9,7 @@
   * [bug] While formatting, the confirmation always is 'usbbackup' (despite choosing 'usbdata') [Issue 95](https://github.com/markbaaijens/rpmusicserver/issues/95)
   * [bug] Sometimes, file rights issues comes to surface [Issue 96](https://github.com/markbaaijens/rpmusicserver/issues/96)
   * [bug] Lower swappines (cat /proc/sys/vm/swappiness) to 1 [Issue 97](https://github.com/markbaaijens/rpmusicserver/issues/97)
-  * [improvement] Implement synthing
-    * expand /etc/rc.local with syncthing docker-container
-    * web-interface: docker-page, resources-page, link to webpage
-    * syncthing (operating under user pi = 1000) might have unsufficient rights for writing
-      * (crontab) 0  2 * * * root chmod 777 /media/usbdata/user/Publiek -R
-    * transcoder: exclude file .stfolder from folder clean-up
-      * work-a-round /usr/local/bin/transcode: touch /media/usbdata/user/Publiek/Muziek/ogg/.stfolder
-      * structural solution
-        * (rpms) reimplement placement of transcoder-settings.json (by install-rp,sh)
-          * exclude dry-run, verbose, logflder
-        * (rpms) reimplement transcode bash-file (read settings from transcoder-settings.json, pass them as parameter)
-        * (transcoder) remove feature transcoder-settings.json
-        * (transcoder) implement extra parameter --ignore-files (multiple files separated by ;)
-          * when clean-up, check if file at hand is contained in value of --ignore-files
-        * (rpms) implement new parameter --ignore-files=/media/usbdata/user/Publiek/Muziek/ogg/.stfolder in transcode bash-file
+  * [improvement] Implement synthing [Issue 98](https://github.com/markbaaijens/rpmusicserver/issues/98)
   * ~[documentation] Troubleshooting/network~
   * ~~[doc] Document in readme if hostname ('rpms') cannot be resolved => access trough IP-address~~
 * 0.9
