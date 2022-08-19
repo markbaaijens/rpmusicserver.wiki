@@ -6,13 +6,8 @@
 ## Backlog
 
 * 0.8
-  * [bug] While formatting, the confirmation always is 'usbbackup' (despite choosing 'usbdata') [issue](https://github.com/markbaaijens/rpmusicserver/issues/95)
-  * [bug] Sometimes, file rights issues comes to surface
-    * solution
-      * (crontab) 0  2 * * * root chmod 777 /media/usbdata/user/Publiek -R
-    * cases:
-      * User is unable to delete complete downloads from Samba-share (only transmission has rights on /Downloads/complete)
-      * Sometimes a torrent will not start b/c no rights on /downloads/complete (that is the message in transmission/web)
+  * [bug] While formatting, the confirmation always is 'usbbackup' (despite choosing 'usbdata') [Issue 95](https://github.com/markbaaijens/rpmusicserver/issues/95)
+  * [bug] Sometimes, file rights issues comes to surface [Issue 96](https://github.com/markbaaijens/rpmusicserver/issues/96)
   * Lower swappines (cat /proc/sys/vm/swappiness) to 1; despite 4 GB of RAM and using only 20%, swap is still used
     * cat /proc/sys/vm/swappiness
     * `if ([ $(grep -c 'vm.swappiness=1' /etc/sysctl.conf) -eq 0 ])`
