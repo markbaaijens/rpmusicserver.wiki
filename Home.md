@@ -8,8 +8,8 @@
 * 0.8
   * [bug] While formatting, the confirmation always is 'usbbackup' (despite choosing 'usbdata') [Issue 95](https://github.com/markbaaijens/rpmusicserver/issues/95)
   * [bug] Sometimes, file rights issues comes to surface [Issue 96](https://github.com/markbaaijens/rpmusicserver/issues/96)
-  * Lower swappines (cat /proc/sys/vm/swappiness) to 1 [Issue 97](https://github.com/markbaaijens/rpmusicserver/issues/97)
-  * Implement synthing
+  * [bug] Lower swappines (cat /proc/sys/vm/swappiness) to 1 [Issue 97](https://github.com/markbaaijens/rpmusicserver/issues/97)
+  * [improvement] Implement synthing
     * expand /etc/rc.local with syncthing docker-container
     * web-interface: docker-page, resources-page, link to webpage
     * syncthing (operating under user pi = 1000) might have unsufficient rights for writing
