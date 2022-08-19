@@ -21,6 +21,14 @@
       * (crontab) 0  2 * * * root chmod 777 /media/usbdata/user/Publiek -R
     * transcoder: exclude file .stfolder from folder clean-up
       * work-a-round /usr/local/bin/transcode: touch /media/usbdata/user/Publiek/Muziek/ogg/.stfolder
+      * structural solution
+        * (rpms) reimplement placement of transcoder-settings.json (by install-rp,sh)
+          * exclude dry-run, verbose, logflder
+        * (rpms) reimplement transcode bash-file (read settings from transcoder-settings.json, pass them as parameter)
+        * (transcoder) remove feature transcoder-settings.json
+        * (transcoder) implement extra parameter --ignore-files (multiple files separated by ;)
+          * when clean-up, check if file at hand is contained in value of --ignore-files
+        * (rpms) implement new parameter --ignore-files=/media/usbdata/user/Publiek/Muziek/ogg/.stfolder in transcode bash-file
   * Lower swappines (cat /proc/sys/vm/swappiness) to 1; despite 4 GB of RAM and using only 20%, swap is still used
     * cat /proc/sys/vm/swappiness
     * `if ([ $(grep -c 'vm.swappiness=1' /etc/sysctl.conf) -eq 0 ])`
