@@ -9,7 +9,7 @@
   * [bug] While formatting, the confirmation always is 'usbbackup' (despite choosing 'usbdata') [Issue 95](https://github.com/markbaaijens/rpmusicserver/issues/95)
   * [bug] Sometimes, file rights issues comes to surface [Issue 96](https://github.com/markbaaijens/rpmusicserver/issues/96)
   * [bug] Lower swappines (cat /proc/sys/vm/swappiness) to 1 [Issue 97](https://github.com/markbaaijens/rpmusicserver/issues/97)
-  * [improvement] Implement synthing [Issue 98](https://github.com/markbaaijens/rpmusicserver/issues/98)
+  * [enhancement] Implement synthing [Issue 98](https://github.com/markbaaijens/rpmusicserver/issues/98)
   * ~[documentation] Troubleshooting/network~
   * ~~[doc] Document in readme if hostname ('rpms') cannot be resolved => access trough IP-address~~
 * 0.9
