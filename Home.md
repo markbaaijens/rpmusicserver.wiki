@@ -3,13 +3,9 @@
 # Revisions
 (see revision.json in [master](https://github.com/markbaaijens/rpmusicserver/blob/master/revision.json) or [develop](https://github.com/markbaaijens/rpmusicserver/blob/develop/revision.json))
 
-## Future
+## Backlog
 
 * 0.8
-  * [bug] No command StartDocker
-  * [doc] Explain connection between (Samba) smb://rpms/Publiek/Muziek and LMS-setting /music (= due to docker-nature/virtual drive)
-  * [doc] Show url (in plain text) for transcoder-settings in readme
-  * [doc] If hostname or ip of rpms does not show up, mention to connect a display and keyboard to the pi (readme)
   * [bug] While formatting, the confirmation always is 'usbbackup' (despite choosing 'usbdata')
   * ~~[doc] Document in readme if hostname ('rpms') cannot be resolved => access trough IP-address~~
   * [bug] Swapping usbbackup to usbdata seems to works (web/disk-info shows a mounted disk) but no data is seen on /media/usbdata (by ssh); probably a rights issue
@@ -34,10 +30,11 @@
   * [DR14Tool integration](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-DR14Tool-integration)
   * [bug] In weblog, frequent 'Starting new HTTP connection', seems to hang, use a [proper wsgi-server](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Proper-WSGI-production-server) like gunicorn
   * ~[documentation] Troubleshooting/network~
-  * Use NFS (parallel to Samba) for file sharing (might be must faster in transfer/metadata)
-    * https://blog.ruanbekker.com/blog/2020/09/20/setup-a-nfs-server-with-docker/
-## Backlog
 * 0.9
+  * [bug] No command StartDocker
+  * [doc] Explain connection between (Samba) smb://rpms/Publiek/Muziek and LMS-setting /music (= due to docker-nature/virtual drive)
+  * [doc] Show url (in plain text) for transcoder-settings in readme
+  * [doc] If hostname or ip of rpms does not show up, mention to connect a display and keyboard to the pi (readme)
   * [bug] [web] Link to revision list should open a new tab (incorporate target="_blank" in class "external-link"?)
   * [web] If hostname cannot be resolved, change external links to lms + transmission (etc.) to ip-address instead of name
   * [web] Show OS-number and bit-variant (32/64-bit)
@@ -149,6 +146,8 @@ like design
   * Prevent deleting Muziek by setting minimal rights
   * Integration of [fakeflac](https://github.com/mevdschee/fakeflac); tool should scan source-folder, calculate for each flac-file the 'fake-value' = 0 - 100 and produce a file like dr14.txt
 * obsolete
+  * Use NFS (parallel to Samba) for file sharing (might be must faster in transfer/metadata)
+    * https://blog.ruanbekker.com/blog/2020/09/20/setup-a-nfs-server-with-docker/
   * Disable mysqueezebox.com
   * Install squeezelite
     * config in config file /media/usbdata/config/settings.json
