@@ -6,7 +6,7 @@
 ## Backlog
 
 * 0.8
-  * [bug] While formatting, the confirmation always is 'usbbackup' (despite choosing 'usbdata')
+  * [bug] While formatting, the confirmation always is 'usbbackup' (despite choosing 'usbdata') [issue](https://github.com/markbaaijens/rpmusicserver/issues/95)
   * [bug] Sometimes, file rights issues comes to surface
     * solution
       * (crontab) 0  2 * * * root chmod 777 /media/usbdata/user/Publiek -R
