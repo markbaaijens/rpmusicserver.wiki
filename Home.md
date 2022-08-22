@@ -7,8 +7,6 @@
 
 * [0.8](https://github.com/markbaaijens/rpmusicserver/milestone/1)
 * 0.9
-  * [web] Navigation: move Services and Docker to the back, behing Logs
-  * [bug] [web] Link to revision list should open a new tab (incorporate target="_blank" in class "external-link"?)
   * [web] Commands: Rename Commands to Tasks
   * [web] Show Info: Show checkmark/cross after VersionOverride
   * [bug] No command StartDocker
