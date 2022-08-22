@@ -24,13 +24,7 @@
     * Show task as button (css); see github for inspiration
       * https://www.w3schools.com/css/css3_buttons.asp
     * Show confirmation-dialog for each task
-    * Rename 'HaltServer' tp 'StopServer'
   * [web] Provide a confirmation-dialog for each task (to prevent accidental activation)
-  * [web] Show Info
-    * Show memory after with RpModel, delimiter is a dot
-    * All resources: 
-      * 10GB <small>5% used</small> of 200GB
-      * show gauge
   * [web] Transcoder: 
     * replace edit-icon with button
     * show prefix of foldername small and separated from user-value
