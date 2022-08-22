@@ -7,34 +7,31 @@
 
 * [0.8](https://github.com/markbaaijens/rpmusicserver/milestone/1)
 * 0.9
-  * [DR14Tool integration](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-DR14Tool-integration)
-  * [bug] In weblog, frequent 'Starting new HTTP connection', seems to hang, use a [proper wsgi-server](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Proper-WSGI-production-server) like gunicorn
-  * [bug] Swapping usbbackup to usbdata seems to works (web/disk-info shows a mounted disk) but no data is seen on /media/usbdata (by ssh); probably a rights issue
+  * [web] Show Home next to icon
+  * [web] Navigation: move Services and Docker to the back, behing Logs
+  * [bug] [web] Link to revision list should open a new tab (incorporate target="_blank" in class "external-link"?)
+  * [web] Commands: Rename Commands to Tasks
+  * [web] Show Info: Show checkmark/cross after VersionOverride
   * [bug] No command StartDocker
   * [doc] Explain connection between (Samba) smb://rpms/Publiek/Muziek and LMS-setting /music (= due to docker-nature/virtual drive)
   * [doc] Show url (in plain text) for transcoder-settings in readme
   * [doc] If hostname or ip of rpms does not show up, mention to connect a display and keyboard to the pi (readme)
-  * [bug] [web] Link to revision list should open a new tab (incorporate target="_blank" in class "external-link"?)
   * [web] If hostname cannot be resolved, change external links to lms + transmission (etc.) to ip-address instead of name
   * [web] Show OS-number and bit-variant (32/64-bit)
-  * [web] Show Home next to icon
   * [web] Generic:
     * Display hourglass on long running operations (Services)
     * Auto-update data like average load, services, cpu-temp, backup-status, etc.
     * Prevent flickering, pre-load css-file (maybe obsolete once bootstrap is used)
   * [web] Navigation
-    * Move Services and Docker to the back
-    * Horizontal navigation-bar https://www.w3schools.com/css/css_navbar_horizontal.asp
+    * Implement horizontal navigation-bar https://www.w3schools.com/css/css_navbar_horizontal.asp (to prevent scrolling on for small screens)
     * Bread-crumbs
   * [web] Commands
-    * Rename Commands to Tasks
     * Show task as button (css); see github for inspiration
       * https://www.w3schools.com/css/css3_buttons.asp
     * Show confirmation-dialog for each task
     * Rename 'HaltServer' tp 'StopServer'
   * [web] Provide a confirmation-dialog for each task (to prevent accidental activation)
   * [web] Show Info
-    * Show checkmark/cross after VersionOverride
     * Show memory after with RpModel, delimiter is a dot
     * All resources: 
       * 10GB <small>5% used</small> of 200GB
@@ -104,6 +101,10 @@
     * https://docs.readthedocs.io/en/stable/tutorial/
   * Use caching (60s) for api/web https://flask-caching.readthedocs.io/en/latest/; GetVersionInfo, Root
   * Provide feedback in update-log from install-rp.sh while updating; let update-script do the reboot instead of install
+* 0.10
+  * [DR14Tool integration](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-DR14Tool-integration)
+  * [bug] In weblog, frequent 'Starting new HTTP connection', seems to hang, use a [proper wsgi-server](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Proper-WSGI-production-server) like gunicorn
+  * [bug] Swapping usbbackup to usbdata seems to works (web/disk-info shows a mounted disk) but no data is seen on /media/usbdata (by ssh); probably a rights issue
 * 1.0
   * [web] dark mode, eye candy (bootstrap?) 
     * https://pythonhosted.org/Flask-Bootstrap/basic-usage.html 
