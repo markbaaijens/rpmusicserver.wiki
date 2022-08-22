@@ -11,7 +11,7 @@
   * [bug] Lower swappines (cat /proc/sys/vm/swappiness) to 1 [Issue 97](https://github.com/markbaaijens/rpmusicserver/issues/97)
   * [enhancement] Implement synthing [Issue 98](https://github.com/markbaaijens/rpmusicserver/issues/98)
   * ~[documentation] Troubleshooting/network~
-  * ~~[doc] Document in readme if hostname ('rpms') cannot be resolved => access trough IP-address~~
+  * [doc] Document in readme if hostname ('rpms') cannot be resolved => access trough IP-address
 * 0.9
   * [DR14Tool integration](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-DR14Tool-integration)
   * [bug] In weblog, frequent 'Starting new HTTP connection', seems to hang, use a [proper wsgi-server](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Proper-WSGI-production-server) like gunicorn
