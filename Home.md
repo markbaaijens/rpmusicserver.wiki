@@ -7,8 +7,6 @@
 
 * [0.8](https://github.com/markbaaijens/rpmusicserver/milestone/1)
 * 0.9
-  * [web] Commands: Rename Commands to Tasks
-  * [web] Show Info: Show checkmark/cross after VersionOverride
   * [bug] No command StartDocker
   * [doc] Explain connection between (Samba) smb://rpms/Publiek/Muziek and LMS-setting /music (= due to docker-nature/virtual drive)
   * [doc] Show url (in plain text) for transcoder-settings in readme
