@@ -31,7 +31,6 @@
     * All resources: 
       * 10GB <small>5% used</small> of 200GB
       * show gauge
-    * Show checkmark in green and cross as red
   * [web] Transcoder: 
     * replace edit-icon with button
     * show prefix of foldername small and separated from user-value
