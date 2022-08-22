@@ -10,7 +10,7 @@
   * [bug] Sometimes, file rights issues comes to surface [Issue 96](https://github.com/markbaaijens/rpmusicserver/issues/96)
   * [bug] Lower swappines (cat /proc/sys/vm/swappiness) to 1 [Issue 97](https://github.com/markbaaijens/rpmusicserver/issues/97)
   * [enhancement] Implement synthing [Issue 98](https://github.com/markbaaijens/rpmusicserver/issues/98)
-  * ~[documentation] Troubleshooting/network~
+  * ~In readme, add section 'Pi/rpms cannot be reached on the network' in Troubleshooting [Issue 100](https://github.com/markbaaijens/rpmusicserver/issues/100)~
   * [doc] Document in readme if hostname ('rpms') cannot be resolved => access trough IP-address
 * 0.9
   * [DR14Tool integration](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-DR14Tool-integration)
