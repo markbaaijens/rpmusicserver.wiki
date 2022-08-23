@@ -6,7 +6,7 @@
 ## Backlog
 
 * [0.8](https://github.com/markbaaijens/rpmusicserver/milestone/1)
-* 0.9
+* [0.9](https://github.com/markbaaijens/rpmusicserver/milestone/2)
   * [bug] No command StartDocker
   * [doc] Explain connection between (Samba) smb://rpms/Publiek/Muziek and LMS-setting /music (= due to docker-nature/virtual drive)
   * [doc] Show url (in plain text) for transcoder-settings in readme
