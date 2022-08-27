@@ -19,13 +19,11 @@
   * [web] Navigation
     * Implement horizontal navigation-bar https://www.w3schools.com/css/css_navbar_horizontal.asp (to prevent scrolling on for small screens)
     * Bread-crumbs
-  * [web] Commands
-    * Show task as button (css); see github for inspiration
+  * [web] Show task as button (css); see github for inspiration
       * https://www.w3schools.com/css/css3_buttons.asp
-    * Show confirmation-dialog for each task
   * [web] Provide a confirmation-dialog for each task (to prevent accidental activation)
   * [web] Transcoder: 
-    * replace edit-icon with button
+    * Add 'Edit' after the icon
     * show prefix of foldername small and separated from user-value
     * transcoder-log: extra entry for showing only transcoded files
       * cat /media/usbdata/rpms/logs/transcoder.log | grep 'transcoding file' | tail -n 20
