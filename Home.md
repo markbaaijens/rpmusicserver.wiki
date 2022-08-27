@@ -7,7 +7,6 @@
 
 * [0.8](https://github.com/markbaaijens/rpmusicserver/milestone/1)
 * [0.9](https://github.com/markbaaijens/rpmusicserver/milestone/2)
-  * [bug] No command StartDocker
   * [doc] Explain connection between (Samba) smb://rpms/Publiek/Muziek and LMS-setting /music (= due to docker-nature/virtual drive)
   * [doc] Show url (in plain text) for transcoder-settings in readme
   * [doc] If hostname or ip of rpms does not show up, mention to connect a display and keyboard to the pi (readme)
@@ -89,10 +88,8 @@
     * https://docs.readthedocs.io/en/stable/tutorial/
   * Use caching (60s) for api/web https://flask-caching.readthedocs.io/en/latest/; GetVersionInfo, Root
   * Provide feedback in update-log from install-rp.sh while updating; let update-script do the reboot instead of install
-* 0.10
   * [DR14Tool integration](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-DR14Tool-integration)
   * [bug] In weblog, frequent 'Starting new HTTP connection', seems to hang, use a [proper wsgi-server](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Proper-WSGI-production-server) like gunicorn
-  * [bug] Swapping usbbackup to usbdata seems to works (web/disk-info shows a mounted disk) but no data is seen on /media/usbdata (by ssh); probably a rights issue
 * 1.0
   * [web] dark mode, eye candy (bootstrap?) 
     * https://pythonhosted.org/Flask-Bootstrap/basic-usage.html 
