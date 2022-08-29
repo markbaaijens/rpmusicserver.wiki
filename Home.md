@@ -10,15 +10,6 @@
   * [web] Generic:
     * Auto-update data like average load, services, cpu-temp, backup-status, etc.
 small screens)
-  * [web] Transcoder: 
-    * Add 'Edit' after the icon
-    * Add 'Cancel' button on edit-page
-    * show prefix of foldername small and separated from user-value
-    * transcoder-log: extra entry for showing only transcoded files
-      * cat /media/usbdata/rpms/logs/transcoder.log | grep 'transcoding file' | tail -n 20
-      * add parameter searchTerm in logic/TailFromFile
-    * task 'Transcode now' on 'Tasks' and 'Transcoder' pages
-    * transcoder-log: extra entry for showing error entries; search for 'an error occured during transcoding'
   * [web] Backup
     * Make backup more prominent, in a separate page/menu-item
     * implement/use logic/GetBackupInfo()
