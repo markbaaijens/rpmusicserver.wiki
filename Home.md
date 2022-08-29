@@ -55,21 +55,13 @@ small screens)
     * make use of DR14Tool)
     * commandline 'tree'? Shows the physical structure (may not be needed); maybe as an option?
     * use meta-data (provided by LMS) for making a tree based on genre?
-* 0.10
-  * Samba-share for usbbackup-disk; read-only, only expose /media/usbbackup/user/Publiek
-    * [bug] USB-drive for backup (ext2) does not automount (with the same settings, the same drive DOES mount on the MSI)
-    * [bug] samba-share on backup does detect a unmount, but not a mount; samba should be restarted (sudo docker kill lms && sudo /etc/rc.local)
-    * udev => 
-      * https://opensource.com/article/18/11/udev
-      * https://www.tecmint.com/udev-for-device-detection-management-in-linux/
-    * simple solution: create a task + link for mounting and restarting samba/docker
+* 1.0
   * Automatic update of docker-images; log to docker-update.log; by crontab
     * Detect new version: https://stackoverflow.com/questions/26423515/how-to-automatically-update-your-docker-containers-if-base-images-are-updated
     * Update:
       * sudo stop [container-name]  # Container is automatically removed thorough the -rm start-parameter
       * sudo pull [registry-name]
       * [start container]
-* 1.0
   * [web] dark mode, eye candy (bootstrap?) 
     * https://pythonhosted.org/Flask-Bootstrap/basic-usage.html 
     * https://www.youtube.com/watch?v=PE9ZGniSDW8 ( user {{ super }}
@@ -85,6 +77,13 @@ small screens)
   * [bug] In weblog, frequent 'Starting new HTTP connection', seems to hang, use a [proper wsgi-server](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Proper-WSGI-production-server) like gunicorn
 
 * 2.0
+  * Samba-share for usbbackup-disk; read-only, only expose /media/usbbackup/user/Publiek
+    * [bug] USB-drive for backup (ext2) does not automount (with the same settings, the same drive DOES mount on the MSI)
+    * [bug] samba-share on backup does detect a unmount, but not a mount; samba should be restarted (sudo docker kill lms && sudo /etc/rc.local)
+    * udev => 
+      * https://opensource.com/article/18/11/udev
+      * https://www.tecmint.com/udev-for-device-detection-management-in-linux/
+    * simple solution: create a task + link for mounting and restarting samba/docker
   * [Push notifications to Telegram](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Push-notifications-to-Telegram)
   * [Enhanced backup: auto-mount disk, auto-start backup, notification by LED](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Enhanced-backup-(auto-mount,-auto-start,-notification))
   * [Webinterface frontend (eye-candy)](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Webinterface-frontend-(eye-candy))
