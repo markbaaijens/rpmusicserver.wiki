@@ -10,7 +10,6 @@
   * [doc] Explain connection between (Samba) smb://rpms/Publiek/Muziek and LMS-setting /music (= due to docker-nature/virtual drive)
   * [doc] Show url (in plain text) for transcoder-settings in readme
   * [doc] If hostname or ip of rpms does not show up, mention to connect a display and keyboard to the pi (readme)
-  * [web] If hostname cannot be resolved, change external links to lms + transmission (etc.) to ip-address instead of name
   * [web] Show OS-number and bit-variant (32/64-bit)
   * [web] Generic:
     * Display hourglass on long running operations (Services)
