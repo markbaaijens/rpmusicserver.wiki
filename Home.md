@@ -7,14 +7,9 @@
 
 * [0.8](https://github.com/markbaaijens/rpmusicserver/milestone/1)
 * [0.9](https://github.com/markbaaijens/rpmusicserver/milestone/2)
-  * [doc] Explain connection between (Samba) smb://rpms/Publiek/Muziek and LMS-setting /music (= due to docker-nature/virtual drive)
-  * [doc] Show url (in plain text) for transcoder-settings in readme
-  * [doc] If hostname or ip of rpms does not show up, mention to connect a display and keyboard to the pi (readme)
-  * [web] Show OS-number and bit-variant (32/64-bit)
   * [web] Generic:
     * Auto-update data like average load, services, cpu-temp, backup-status, etc.
 small screens)
-  * [web] Provide a confirmation-dialog for each task (to prevent accidental activation)
   * [web] Transcoder: 
     * Add 'Edit' after the icon
     * Add 'Cancel' button on edit-page
@@ -49,7 +44,8 @@ small screens)
     * can update (move other info to separate page)
     * Transcoder active yes/no
     * Button for backup
-  * [web] When opened from a shortcut in Android, [open without addressbar](https://stackoverflow.com/questions/44535687/add-website-to-home-screen-without-address-bar)
+  * [web] When opened from a shortcut in Android, open without addressbar
+    * https://riptutorial.com/html/example/30797/web-app
   * [web] [bug] Faster execution of service-detection (takes 3s now); execute nmap-command once, store result
   * [web] Export list of music-library to a file for sharing 
     * make use of DR14Tool)
