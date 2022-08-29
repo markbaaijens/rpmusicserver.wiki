@@ -44,9 +44,6 @@ small screens)
     * can update (move other info to separate page)
     * Transcoder active yes/no
     * Button for backup
-  * [web] When opened from a shortcut in Android, open without addressbar
-    * https://riptutorial.com/html/example/30797/web-app
-  * [web] [bug] Faster execution of service-detection (takes 3s now); execute nmap-command once, store result
   * [web] Export list of music-library to a file for sharing 
     * make use of DR14Tool)
     * commandline 'tree'? Shows the physical structure (may not be needed); maybe as an option?
