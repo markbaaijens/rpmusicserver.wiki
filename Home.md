@@ -69,12 +69,6 @@ small screens)
       * sudo stop [container-name]  # Container is automatically removed thorough the -rm start-parameter
       * sudo pull [registry-name]
       * [start container]
-  * Move documentation to ReadTheDocs (feeded from a separate github-repo dedicated for documentation)
-    * https://docs.readthedocs.io/en/stable/tutorial/
-  * Use caching (60s) for api/web https://flask-caching.readthedocs.io/en/latest/; GetVersionInfo, Root
-  * Provide feedback in update-log from install-rp.sh while updating; let update-script do the reboot instead of install
-  * [DR14Tool integration](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-DR14Tool-integration)
-  * [bug] In weblog, frequent 'Starting new HTTP connection', seems to hang, use a [proper wsgi-server](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Proper-WSGI-production-server) like gunicorn
 * 1.0
   * [web] dark mode, eye candy (bootstrap?) 
     * https://pythonhosted.org/Flask-Bootstrap/basic-usage.html 
@@ -83,6 +77,13 @@ small screens)
     * Themes https://bootswatch.com/slate/
     * Icons https://icons8.com/icons
       * halt, reboot, etc.
+  * Move documentation to ReadTheDocs (feeded from a separate github-repo dedicated for documentation)
+    * https://docs.readthedocs.io/en/stable/tutorial/
+  * Use caching (60s) for api/web https://flask-caching.readthedocs.io/en/latest/; GetVersionInfo, Root
+  * Provide feedback in update-log from install-rp.sh while updating; let update-script do the reboot instead of install
+  * [DR14Tool integration](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-DR14Tool-integration)
+  * [bug] In weblog, frequent 'Starting new HTTP connection', seems to hang, use a [proper wsgi-server](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Proper-WSGI-production-server) like gunicorn
+
 * 2.0
   * [Push notifications to Telegram](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Push-notifications-to-Telegram)
   * [Enhanced backup: auto-mount disk, auto-start backup, notification by LED](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Enhanced-backup-(auto-mount,-auto-start,-notification))
