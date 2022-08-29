@@ -110,5 +110,5 @@ like design
   * change root-password
 * Extra settings
   * API: modify IP address (raspi-config); stored in /media/usbdata/config/settings.json
-  * API: modify wifi settings (raspi-config); stored in /media/usbdata/config/settings.json
+
 
