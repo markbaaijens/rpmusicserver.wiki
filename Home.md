@@ -7,6 +7,9 @@
 
 * [0.8](https://github.com/markbaaijens/rpmusicserver/milestone/1)
 * [0.9](https://github.com/markbaaijens/rpmusicserver/milestone/2)
+  * [web] Shorten menu-options
+    * move Disks under Resources
+    * move Docker under Services
   * [web] Generic:
     * Auto-update data like average load, services, cpu-temp, backup-status, etc.
 small screens)
