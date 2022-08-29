@@ -12,14 +12,8 @@
   * [doc] If hostname or ip of rpms does not show up, mention to connect a display and keyboard to the pi (readme)
   * [web] Show OS-number and bit-variant (32/64-bit)
   * [web] Generic:
-    * Display hourglass on long running operations (Services)
     * Auto-update data like average load, services, cpu-temp, backup-status, etc.
-    * Prevent flickering, pre-load css-file (maybe obsolete once bootstrap is used)
-  * [web] Navigation
-    * Implement horizontal navigation-bar https://www.w3schools.com/css/css_navbar_horizontal.asp (to prevent scrolling on for small screens)
-    * Bread-crumbs
-  * [web] Show task as button (css); see github for inspiration
-      * https://www.w3schools.com/css/css3_buttons.asp
+small screens)
   * [web] Provide a confirmation-dialog for each task (to prevent accidental activation)
   * [web] Transcoder: 
     * Add 'Edit' after the icon
@@ -50,23 +44,16 @@
   * [web] Transform Home to dashboard 
     * datadisk-usage (gauge)
     * memory-usage (gauge)
-    * avaerage load (graphical indicator); change to cpu% (average over all cpu's?)
+    * average load (graphical indicator); change to cpu% (average over all cpu's?)
     * can update (move other info to separate page)
     * Transcoder active yes/no
     * Button for backup
-  * [web] Eye-candy
-    * Proper and shorter labels everywhere
-    * Remove tooltips to be more touch-friendly
-      * CanUpdate (several pages)
-      * AverageLoad
-      * Transcoder/edit
-    * Darkmode (prevent flickering)
-  * [web] Misc
-    * When opened from a shortcut in Android, [open without addressbar](https://stackoverflow.com/questions/44535687/add-website-to-home-screen-without-address-bar)
-    * Faster execution of service-detection (takes 3s now)
-      * execute nmap-command once, store result
-    * Export list of music-library to a file for sharing (make use of DR14Tool)
-      * commandline 'tree'? Shows the physical structure (may not be needed); maybe as an option?
+  * [web] When opened from a shortcut in Android, [open without addressbar](https://stackoverflow.com/questions/44535687/add-website-to-home-screen-without-address-bar)
+  * [web] [bug] Faster execution of service-detection (takes 3s now); execute nmap-command once, store result
+  * [web] Export list of music-library to a file for sharing 
+    * make use of DR14Tool)
+    * commandline 'tree'? Shows the physical structure (may not be needed); maybe as an option?
+    * use meta-data (provided by LMS) for making a tree based on genre?
 * 0.10
   * Samba-share for usbbackup-disk; read-only, only expose /media/usbbackup/user/Publiek
     * [bug] USB-drive for backup (ext2) does not automount (with the same settings, the same drive DOES mount on the MSI)
