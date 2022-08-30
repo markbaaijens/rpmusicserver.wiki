@@ -16,6 +16,7 @@ small screens)
   * [web] Backup
     * Make backup more prominent, in a separate page/menu-item
     * implement/use logic/GetBackupInfo()
+      * isBackupInProgress
     * Get date/time of last executed backup (read from backup.log); show history as log-output
       * cat /media/usbdata/rpms/logs/backup.log | grep 'executing backup' | tail -n 1 | cut -c1-19
       * add parameter searchTerm in logic/TailFromFile; or create special purpose=function
