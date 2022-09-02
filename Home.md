@@ -7,12 +7,10 @@
 
 * [0.8](https://github.com/markbaaijens/rpmusicserver/milestone/1)
 * [0.9](https://github.com/markbaaijens/rpmusicserver/milestone/2)
+* 1.0
   * [web] Shorten menu-options
     * move Disks under Resources
     * move Docker under Services
-  * [web] Generic:
-    * Auto-update data like average load, services, cpu-temp, backup-status, etc.
-small screens)
   * [web] LMS
     * Show list of players, url to local site (like pyCorePlyer) if available
   * [web] Transform Home to dashboard 
@@ -26,7 +24,6 @@ small screens)
     * make use of DR14Tool)
     * commandline 'tree'? Shows the physical structure (may not be needed); maybe as an option?
     * use meta-data (provided by LMS) for making a tree based on genre?
-* 1.0
   * Automatic update of docker-images; log to docker-update.log; by crontab
     * Detect new version: https://stackoverflow.com/questions/26423515/how-to-automatically-update-your-docker-containers-if-base-images-are-updated
     * Update:
@@ -40,11 +37,11 @@ small screens)
     * Themes https://bootswatch.com/slate/
     * Icons https://icons8.com/icons
       * halt, reboot, etc.
-  * Use caching (60s) for api/web https://flask-caching.readthedocs.io/en/latest/; GetVersionInfo, Root
   * Provide feedback in update-log from install-rp.sh while updating; let update-script do the reboot instead of install
-  * [bug] In weblog, frequent 'Starting new HTTP connection', seems to hang, use a [proper wsgi-server](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Proper-WSGI-production-server) like gunicorn
-
 * 2.0
+  * [bug] In weblog, frequent 'Starting new HTTP connection', seems to hang, use a [proper wsgi-server](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Proper-WSGI-production-server) like gunicorn
+  * Use caching (60s) for api/web https://flask-caching.readthedocs.io/en/latest/; GetVersionInfo, Root
+  * [web] Auto-update data like average load, services, cpu-temp, backup-status, etc.
   * Move documentation to ReadTheDocs (feeded from a separate github-repo dedicated for documentation)
     * https://docs.readthedocs.io/en/stable/tutorial/
   * [DR14Tool integration](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-DR14Tool-integration)
