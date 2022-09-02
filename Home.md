@@ -8,13 +8,6 @@
 * [0.8](https://github.com/markbaaijens/rpmusicserver/milestone/1)
 * [0.9](https://github.com/markbaaijens/rpmusicserver/milestone/2)
 * 1.0
-  * [web] Transform Home to dashboard 
-    * datadisk-usage (gauge)
-    * memory-usage (gauge)
-    * average load (graphical indicator); change to cpu% (average over all cpu's?)
-    * can update (move other info to separate page)
-    * Transcoder active yes/no
-    * Button for backup
 * 2.0
   * [bug] In weblog, frequent 'Starting new HTTP connection', seems to hang, use a [proper wsgi-server](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Proper-WSGI-production-server) like gunicorn
   * Use caching (60s) for api/web https://flask-caching.readthedocs.io/en/latest/; GetVersionInfo, Root
