@@ -19,12 +19,6 @@
     * make use of DR14Tool)
     * commandline 'tree'? Shows the physical structure (may not be needed); maybe as an option?
     * use meta-data (provided by LMS) for making a tree based on genre?
-  * Automatic update of docker-images; log to docker-update.log; by crontab
-    * Detect new version: https://stackoverflow.com/questions/26423515/how-to-automatically-update-your-docker-containers-if-base-images-are-updated
-    * Update:
-      * sudo stop [container-name]  # Container is automatically removed thorough the -rm start-parameter
-      * sudo pull [registry-name]
-      * [start container]
   * Provide feedback in update-log from install-rp.sh while updating; let update-script do the reboot instead of install
 * 2.0
   * [bug] In weblog, frequent 'Starting new HTTP connection', seems to hang, use a [proper wsgi-server](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Proper-WSGI-production-server) like gunicorn
