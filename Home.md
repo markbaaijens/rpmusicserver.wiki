@@ -21,9 +21,6 @@ small screens)
       * cat /media/usbdata/rpms/logs/backup.log | grep 'executing backup' | tail -n 1 | cut -c1-19
       * add parameter searchTerm in logic/TailFromFile; or create special purpose=function
       * extend api/GetBackupInfo
-  * [web] Disks: 
-    * combine size & used (like resources)
-    * combine device & mountpoint: "DeviceName /dev/sda1 mounted at /media/usbdata"
   * [web] LMS
     * Show list of players, url to local site (like pyCorePlyer) if available
   * [web] Transform Home to dashboard 
