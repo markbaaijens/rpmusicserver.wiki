@@ -15,11 +15,6 @@
     * can update (move other info to separate page)
     * Transcoder active yes/no
     * Button for backup
-  * [web] Export list of music-library to a file for sharing 
-    * make use of DR14Tool)
-    * commandline 'tree'? Shows the physical structure (may not be needed); maybe as an option?
-    * use meta-data (provided by LMS) for making a tree based on genre?
-  * Provide feedback in update-log from install-rp.sh while updating; let update-script do the reboot instead of install
 * 2.0
   * [bug] In weblog, frequent 'Starting new HTTP connection', seems to hang, use a [proper wsgi-server](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Proper-WSGI-production-server) like gunicorn
   * Use caching (60s) for api/web https://flask-caching.readthedocs.io/en/latest/; GetVersionInfo, Root
