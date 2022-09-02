@@ -8,11 +8,6 @@
 * [0.8](https://github.com/markbaaijens/rpmusicserver/milestone/1)
 * [0.9](https://github.com/markbaaijens/rpmusicserver/milestone/2)
 * 1.0
-  * [web] Shorten menu-options
-    * move Disks under Resources
-    * move Docker under Services
-  * [web] LMS
-    * Show list of players, url to local site (like pyCorePlyer) if available
   * [web] Transform Home to dashboard 
     * datadisk-usage (gauge)
     * memory-usage (gauge)
