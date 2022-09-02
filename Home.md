@@ -21,11 +21,6 @@ small screens)
       * cat /media/usbdata/rpms/logs/backup.log | grep 'executing backup' | tail -n 1 | cut -c1-19
       * add parameter searchTerm in logic/TailFromFile; or create special purpose=function
       * extend api/GetBackupInfo
-  * [web] Log-pages
-    * show download-button
-    * links/radiobutton/combobox for number of lines, default = 20; remove '0 20 50 100' from calling pages
-    * Auto-refresh log-pages
-    * Implement search option
   * [web] Disks: 
     * combine size & used (like resources)
     * combine device & mountpoint: "DeviceName /dev/sda1 mounted at /media/usbdata"
