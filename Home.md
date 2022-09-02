@@ -25,6 +25,7 @@ small screens)
     * show download-button
     * links/radiobutton/combobox for number of lines, default = 20; remove '0 20 50 100' from calling pages
     * Auto-refresh log-pages
+    * Implement search option
   * [web] Disks: 
     * combine size & used (like resources)
     * combine device & mountpoint: "DeviceName /dev/sda1 mounted at /media/usbdata"
