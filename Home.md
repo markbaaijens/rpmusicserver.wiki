@@ -26,8 +26,6 @@ small screens)
     * links/radiobutton/combobox for number of lines, default = 20; remove '0 20 50 100' from calling pages
     * Auto-refresh log-pages
   * [web] Disks: 
-    * show unmounted disks (as a separate item)
-    * mount-button to mount all (unmounted) disks; reload samba docker-image if needed (usbbackup)
     * combine size & used (like resources)
     * combine device & mountpoint: "DeviceName /dev/sda1 mounted at /media/usbdata"
   * [web] LMS
@@ -68,6 +66,7 @@ small screens)
   * Samba-share for usbbackup-disk; read-only, only expose /media/usbbackup/user/Publiek
     * [bug] USB-drive for backup (ext2) does not automount (with the same settings, the same drive DOES mount on the MSI)
     * [bug] samba-share on backup does detect a unmount, but not a mount; samba should be restarted (sudo docker kill lms && sudo /etc/rc.local)
+      * mount-button to mount all (unmounted) disks; reload samba docker-image if needed (usbbackup)
     * udev => 
       * https://opensource.com/article/18/11/udev
       * https://www.tecmint.com/udev-for-device-detection-management-in-linux/
