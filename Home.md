@@ -1,4 +1,4 @@
-[Release a new version](https://github.com/markbaaijens/rpmusicserver/wiki/%5BInfo%5D-Release-new-version) | [Feature status tags](https://github.com/markbaaijens/rpmusicserver/wiki/%5Binfo%5D-Feature-status-tags) |  [Questions and decisions](https://github.com/markbaaijens/rpmusicserver/wiki/%5Binfo%5D-Questions-and-decisions)
+[Release a new version](https://github.com/markbaaijens/rpmusicserver/wiki/%5BInfo%5D-Release-new-version)
 
 # Issues
 (see revision.json in [master](https://github.com/markbaaijens/rpmusicserver/blob/master/revision.json) or [develop](https://github.com/markbaaijens/rpmusicserver/blob/develop/revision.json))
@@ -35,19 +35,6 @@ like design
   * Prevent deleting Muziek by setting minimal rights
   * Integration of [fakeflac](https://github.com/mevdschee/fakeflac); tool should scan source-folder, calculate for each flac-file the 'fake-value' = 0 - 100 and produce a file like dr14.txt
 
-## Obsolete
-* Use NFS (parallel to Samba) for file sharing (might be must faster in transfer/metadata)
-  * https://blog.ruanbekker.com/blog/2020/09/20/setup-a-nfs-server-with-docker/
-* Disable mysqueezebox.com
-* Install squeezelite
-  * config in config file /media/usbdata/config/settings.json
-  * API squeezelite configuration
-* Flexible mounting (webinterface/copy fstab => usbdisk, etc.)
-* (install-rp.sh) users:
-  * delete obsolete users like ubuntu, pi, etc.
-  * create user 'user'(+ password)
-  * change root-password
-* Extra settings
-  * API: modify IP address (raspi-config); stored in /media/usbdata/config/settings.json
+
 
 
