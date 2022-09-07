@@ -14,7 +14,6 @@
   * [web] Auto-update data like average load, services, cpu-temp, backup-status, etc.
   * Move documentation to ReadTheDocs (feeded from a separate github-repo dedicated for documentation)
     * https://docs.readthedocs.io/en/stable/tutorial/
-  * [DR14Tool integration](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-DR14Tool-integration)
   * Samba-share for usbbackup-disk; read-only, only expose /media/usbbackup/user/Publiek
     * [bug] USB-drive for backup (ext2) does not automount (with the same settings, the same drive DOES mount on the MSI)
     * [bug] samba-share on backup does detect a unmount, but not a mount; samba should be restarted (sudo docker kill lms && sudo /etc/rc.local)
@@ -31,7 +30,7 @@ like design
     * [Rebuild WhatsApp with kivy](https://www.youtube.com/watch?v=PaaVaBNIFnM)
   * cloud-backup (fase 1: dedicated pi at a private location (bandwidth throtteling! fase 2: rented location at a data centre)
   * Prevent deleting Muziek by setting minimal rights
-  * Integration of [fakeflac](https://github.com/mevdschee/fakeflac); tool should scan source-folder, calculate for each flac-file the 'fake-value' = 0 - 100 and produce a file like dr14.txt
+
 
 
 
