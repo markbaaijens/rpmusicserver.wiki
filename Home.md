@@ -13,14 +13,6 @@
   * [web] Auto-update data like average load, services, cpu-temp, backup-status, etc.
   * Move documentation to ReadTheDocs (feeded from a separate github-repo dedicated for documentation)
     * https://docs.readthedocs.io/en/stable/tutorial/
-  * Samba-share for usbbackup-disk; read-only, only expose /media/usbbackup/user/Publiek
-    * [bug] USB-drive for backup (ext2) does not automount (with the same settings, the same drive DOES mount on the MSI)
-    * [bug] samba-share on backup does detect a unmount, but not a mount; samba should be restarted (sudo docker kill lms && sudo /etc/rc.local)
-      * mount-button to mount all (unmounted) disks; reload samba docker-image if needed (usbbackup)
-    * udev => 
-      * https://opensource.com/article/18/11/udev
-      * https://www.tecmint.com/udev-for-device-detection-management-in-linux/
-    * simple solution: create a task + link for mounting and restarting samba/docker
   * Create a Android-app/deskop client using crossplatform python package [kivy](https://kivy.org/#home)
     * [Kivy-tutorial](https://www.youtube.com/watch?v=bMHK6NDVlCM&list=PLzMcBGfZo4-kSJVMyYeOQ8CXJ3z1k7gHn&index=1); use kivy-language for a css-
 like design
