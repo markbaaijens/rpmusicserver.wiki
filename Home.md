@@ -9,7 +9,6 @@
 * [0.9](https://github.com/markbaaijens/rpmusicserver/milestone/2)
 * 1.0
 * 2.0
-  * [bug] In weblog, frequent 'Starting new HTTP connection', seems to hang, use a [proper wsgi-server](https://github.com/markbaaijens/rpmusicserver/wiki/%5Bfeature%5D-Proper-WSGI-production-server) like gunicorn
   * Use caching (60s) for api/web https://flask-caching.readthedocs.io/en/latest/; GetVersionInfo, Root
   * [web] Auto-update data like average load, services, cpu-temp, backup-status, etc.
   * Move documentation to ReadTheDocs (feeded from a separate github-repo dedicated for documentation)
