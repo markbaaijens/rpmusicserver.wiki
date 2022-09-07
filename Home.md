@@ -4,11 +4,8 @@
 (see revision.json in [master](https://github.com/markbaaijens/rpmusicserver/blob/master/revision.json) or [develop](https://github.com/markbaaijens/rpmusicserver/blob/develop/revision.json))
 
 ## Backlog
+[Milestones](https://github.com/markbaaijens/rpmusicserver/milestones?direction=desc&sort=title&state=open)
 
-* [0.8](https://github.com/markbaaijens/rpmusicserver/milestone/1)
-* [0.9](https://github.com/markbaaijens/rpmusicserver/milestone/2)
-* 1.0
-* 2.0
   * Use caching (60s) for api/web https://flask-caching.readthedocs.io/en/latest/; GetVersionInfo, Root
   * [web] Auto-update data like average load, services, cpu-temp, backup-status, etc.
   * Move documentation to ReadTheDocs (feeded from a separate github-repo dedicated for documentation)
