@@ -6,18 +6,6 @@
 ## Backlog
 [Milestones](https://github.com/markbaaijens/rpmusicserver/milestones?direction=desc&sort=title&state=open)
 
-  * Use caching (60s) for api/web https://flask-caching.readthedocs.io/en/latest/; GetVersionInfo, Root
-  * [web] Auto-update data like average load, services, cpu-temp, backup-status, etc.
-  * Move documentation to ReadTheDocs (feeded from a separate github-repo dedicated for documentation)
-    * https://docs.readthedocs.io/en/stable/tutorial/
-  * Create a Android-app/deskop client using crossplatform python package [kivy](https://kivy.org/#home)
-    * [Kivy-tutorial](https://www.youtube.com/watch?v=bMHK6NDVlCM&list=PLzMcBGfZo4-kSJVMyYeOQ8CXJ3z1k7gHn&index=1); use kivy-language for a css-
-like design
-    * [Android-app with kivy](https://www.youtube.com/watch?v=6gNpSuE01qE)
-    * [Rebuild WhatsApp with kivy](https://www.youtube.com/watch?v=PaaVaBNIFnM)
-  * cloud-backup (fase 1: dedicated pi at a private location (bandwidth throtteling! fase 2: rented location at a data centre)
-  * Prevent deleting Muziek by setting minimal rights
-
 
 
 
