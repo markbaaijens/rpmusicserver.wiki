@@ -4,7 +4,8 @@ Functional
 
 Merge `develop` to `master`
 * by pull request from `develop` to `master`
-* (regular) merge: no squash, no rebase!!!
+* Title: _Merge from develop to master for release v0.8_
+* **Regular merge! No squash, no rebase!!!**
 
 Merge the merge-commit in `master` to `develop`
 * `git checkout master`
