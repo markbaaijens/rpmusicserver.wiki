@@ -4,7 +4,8 @@ Functional
 
 Merge `develop` to `master`
 * by pull request from `develop` to `master`
-* Title: _Merge from develop to master for release v0.8_
+* Title: 
+  * `Merge from develop to master for release v1.0`
 * **Regular merge! No squash, no rebase!!!**
 
 Merge the merge-commit in `master` to `develop`
@@ -29,3 +30,12 @@ Update `revision.json` in `development`
 
 Cleanup local branches
 * `git checkout master && git remote prune origin && git branch -vv | grep ': gone]' | awk '{print $1}' | xargs git branch -D && git fetch && git pull`
+
+Close milestone
+* Issues => Milestones => <choose milestone> => Edit Milestone => Close Milestone
+
+Create release from (new) tag
+* Code => Tags => <choose tag> => Create release from tag
+* Generate release notes
+* Subdivide
+* Save....
