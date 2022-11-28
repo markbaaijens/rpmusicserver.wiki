@@ -32,10 +32,10 @@ Cleanup local branches
 * `git checkout master && git remote prune origin && git branch -vv | grep ': gone]' | awk '{print $1}' | xargs git branch -D && git fetch && git pull`
 
 Close milestone
-* Issues => Milestones => <choose milestone> => Edit Milestone => Close Milestone
+* Issues => Milestones => (choose milestone) => Edit Milestone => Close Milestone
 
 Create github-release from (new) tag
-* Code => Tags => <choose tag> => Create release from tag
+* Code => Tags => (choose tag) => Create release from tag
 * Manually generate release notes from issues from this milestone
   * do NOT use the Generate releasenotes-button, b/c the source are PR's, not issues
 * Subdivide in sections, enhance, etc.
