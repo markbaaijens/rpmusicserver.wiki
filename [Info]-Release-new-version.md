@@ -34,8 +34,9 @@ Cleanup local branches
 Close milestone
 * Issues => Milestones => <choose milestone> => Edit Milestone => Close Milestone
 
-Create release from (new) tag
+Create github-release from (new) tag
 * Code => Tags => <choose tag> => Create release from tag
-* Generate release notes
-* Subdivide
+* Manually generate release notes from issues from this milestone
+  * do NOT use the Generate releasenotes-button, b/c the source are PR's, not issues
+* Subdivide in sections, enhance, etc.
 * Save....
