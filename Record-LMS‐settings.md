@@ -20,11 +20,16 @@ After starting LMS, a new tree is made under `/media/usbdata/rpms/config/docker/
 
 ## (2) Change LMS-settings
 - Settings, Server, Manage Plugins:
-  - activate 'Material Skin' (3rd party)
-  - activate 'AutoRescan' (3rd party)
-    - triggers a scan as file-changes occur
-  - de-acivate 'Info Browser'
-    - to prevent obscure .opml-files appearing in the music-folder
+  - de-activate:
+    - 'Info Browser'
+      - to prevent obscure .opml-files appearing in the music-folder
+    - 'Radio'
+      - b/c it requires a paid TuneIn-account
+  - activate: 
+    - 'Material Skin' (3rd party)
+    - 'AutoRescan' (3rd party)
+      - triggers a scan as file-changes occur
+    - 'RadioNet' (3rd party)
 - Settings, Server, Interface:
   - Web Interface: Material Skin
 - Settings, Server, Basic settings:
