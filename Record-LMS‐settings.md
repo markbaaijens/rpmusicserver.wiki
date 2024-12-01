@@ -2,8 +2,10 @@ For a good first-time user-experience, some default settings of LMS are changed.
 
 In this page, the process of recording the changed LMS-settings from the default is described.
 
-## TODO
+# TODO
 - de-activate not useful plugins?
+
+# Steps to record change of LMS-settings
 
 ## Clean LMS config-folder
 `sudo kill-docker`  
@@ -30,7 +32,9 @@ In this page, the process of recording the changed LMS-settings from the default
   - to ~/source/rpmusicserver/files/config/lms
 - commit to git
 
-## Custom settings LMS (based on Material Skin)
+# Custom settings LMS
+Some personal settings can be made after the install of RPMS. Description is based on the Material Skin-theme (default within RPMS).
+
 - Language
   - choose the language as desired
   - Settings, Server, Basic settings, Language: [choice]
