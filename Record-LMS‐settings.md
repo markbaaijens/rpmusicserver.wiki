@@ -1,7 +1,7 @@
-sudo kill-docker
-sudo rm -rf /media/usbdata/user/music/*
-sudo rm -rf /media/usbdata/rpms/config/docker/lms/*
-sudo start-docker
+`sudo kill-docker`  
+`sudo rm -rf /media/usbdata/user/music/*`  
+`sudo rm -rf /media/usbdata/rpms/config/docker/lms/*`  
+`sudo start-docker`  
 
 Static settings LMS:
 - Settings, Manage Plugins:
