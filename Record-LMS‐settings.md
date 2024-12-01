@@ -7,7 +7,7 @@ In this page, the process of recording the changed LMS-settings from the default
 
 # Steps to record change of LMS-settings
 
-## Clean LMS config-folder
+## (1) Clean LMS config-folder
 On a development-server.
 
 `sudo kill-docker`  
@@ -15,7 +15,7 @@ On a development-server.
 `sudo rm -rf /media/usbdata/rpms/config/docker/lms/*`  
 `sudo start-docker`  
 
-## Static settings LMS
+## (2) Change LMS-settings
 - Settings, Manage Plugins:
   - activate 'Material Skin' (3rd party)
   - activate 'AutoRescan' (3rd party)
@@ -27,7 +27,7 @@ On a development-server.
   - Show Artist With Album: Enabled
   - Show Year With Album: Enabled
 
-## Move new settings to rpms-repo
+## (3) Move new settings to rpms-repo
 - `rm -rf ~/source/rpmusicserver/files/config/lms/*`  
 - copy all files 
   - from /media/usbdata/rpms/config/docker/lms
