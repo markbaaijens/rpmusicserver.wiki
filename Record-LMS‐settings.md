@@ -19,10 +19,12 @@ On a development-server:
 After starting LMS, a new tree is made under `/media/usbdata/rpms/config/docker/lms` containing all default settings.
 
 ## (2) Change LMS-settings
-- Settings, Manage Plugins:
+- Settings, Server, Manage Plugins:
   - activate 'Material Skin' (3rd party)
   - activate 'AutoRescan' (3rd party)
-- Settings, Interface, Web Interface: Material Skin
+    - triggers a scan as file-changes occur
+- Settings, Server, Interface:
+  - Web Interface: Material Skin
 - Settings, Server, Basic settings:
   - Media Library Name: RP Music Server
   - Playlists Folder: /playlist
@@ -47,9 +49,9 @@ Optionally, some personal settings can be made after the install of RPMS. Descri
   - this plugin will give info about the artist, album, song (song-text), as well as artist-pictures 
   - Settings, Server, Manage Plugins
     - activate 'Music and Artist Information' (3rd party)
-- Auto-rescan (not recommended)
-  - this will correct any scan-errors b/c the complete collection gets a rescan
-  - Settings, Server, Rescan Music Library:
+- Full auto-rescan (not recommended)
+  - this (already enabled) plugin can correct any scan-errors b/c the complete collection gets a rescan
+  - Settings, Server, Rescan Music Library, Settings:
     - Rescan Timer: on
     - Set Rescan Time: 04:00 AM
     - Rescan Type: Clear library and rescan everything
