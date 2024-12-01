@@ -42,3 +42,6 @@ In this page, the process of recording the initial LMS-settings is described.
   - Notes
     - this will correct any scan-errors b/c the complete collection gets a rescan
     - quirk: all client must be reset by refreshing the page, which is quite annoying
+- Music and Artist Information
+  - Settings, Server, Manage Plugins
+    - activate 'Music and Artist Information'
