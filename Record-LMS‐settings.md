@@ -8,6 +8,8 @@ In this page, the process of recording the changed LMS-settings from the default
 # Steps to record change of LMS-settings
 
 ## Clean LMS config-folder
+On a development-server.
+
 `sudo kill-docker`  
 `sudo rm -rf /media/usbdata/user/music/*`  
 `sudo rm -rf /media/usbdata/rpms/config/docker/lms/*`  
@@ -28,7 +30,7 @@ In this page, the process of recording the changed LMS-settings from the default
 ## Move new settings to rpms-repo
 - `rm -rf ~/source/rpmusicserver/files/config/lms/*`  
 - copy all files 
-  - in /media/usbdata/rpms/config/docker/lms
+  - from /media/usbdata/rpms/config/docker/lms
   - to ~/source/rpmusicserver/files/config/lms
 - commit to git
 
