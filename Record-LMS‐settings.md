@@ -8,12 +8,14 @@ In this page, the process of recording the changed LMS-settings from the default
 # Steps to record change of LMS-settings
 
 ## (1) Clean LMS config-folder
-On a development-server.
+On a development-server:
 
-`sudo kill-docker`  
-`sudo rm -rf /media/usbdata/user/music/*`  
+`sudo kill-docker # Stop LMS`  
+`sudo rm -rf /media/usbdata/user/music/* # To clear personal user-cache`  
 `sudo rm -rf /media/usbdata/rpms/config/docker/lms/*`  
-`sudo start-docker`  
+`sudo start-docker # Start LMS`  
+
+After starting LMS, a new tree is made under `/media/usbdata/rpms/config/docker/lms` containing all default settings.
 
 ## (2) Change LMS-settings
 - Settings, Manage Plugins:
