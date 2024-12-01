@@ -40,8 +40,7 @@ In this page, the process of recording the changed LMS-settings from the default
     - Rescan Timer: on
     - Set Rescan Time: 04:00 AM
     - Rescan Type: Clear library and rescan everything
-  - Note
-    - quirk: all client must be reset by refreshing the page, which is quite annoying
+  - Note: all clients must be reset afterwards by refreshing the LMS-page/info due to some refresh-problems, which can be quite annoying
 - Music and Artist Information
   - this plugin will give info about the artist, album, song (song-text), as well as artist-pictures 
   - Settings, Server, Manage Plugins
