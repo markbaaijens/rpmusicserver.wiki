@@ -39,7 +39,7 @@ After starting LMS, a new tree is made under `/media/usbdata/rpms/config/docker/
   - to ~/source/rpmusicserver/files/config/lms
 - commit to git
 
-# Custom settings LMS
+# Custom LMS-settings 
 Optionally, some personal settings can be made after the install of RPMS. Description is based on the Material Skin-theme (default within RPMS).
 
 - Language
