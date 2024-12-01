@@ -2,7 +2,8 @@ For a good first-time user-experience, some default settings of LMS are changed.
 
 In this page, the process of recording the changed LMS-settings from the default is described.
 
-# TODO
+# To Do
+- disable non-working Radio-plugin (= TuneIn)
 - de-activate not useful plugins?
 
 # Steps to record change of LMS-settings
