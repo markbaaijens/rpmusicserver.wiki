@@ -3,7 +3,6 @@ For a good first-time user-experience, some default settings of LMS are changed.
 In this page, the process of recording the initial LMS-settings is described.
 
 ## TODO
-- activate Artist-information?
 - de-activate not useful plugins?
 
 ## Clean LMS config-folder
@@ -33,15 +32,17 @@ In this page, the process of recording the initial LMS-settings is described.
 
 ## Custom settings LMS (based on Material Skin)
 - Language
-  - Settings, Server, Basic settings, Language: Nederlands
+  - choose the language as desired
+  - Settings, Server, Basic settings, Language: [choice]
 - Auto-rescan
+  - this will correct any scan-errors b/c the complete collection gets a rescan
   - Settings, Server, Rescan Music Library:
     - Rescan Timer: on
     - Set Rescan Time: 04:00 AM
     - Rescan Type: Clear library and rescan everything
-  - Notes
-    - this will correct any scan-errors b/c the complete collection gets a rescan
+  - Note
     - quirk: all client must be reset by refreshing the page, which is quite annoying
 - Music and Artist Information
+  - this plugin will give info about the artist, album, song (song-text), as well as artist-pictures 
   - Settings, Server, Manage Plugins
     - activate 'Music and Artist Information'
