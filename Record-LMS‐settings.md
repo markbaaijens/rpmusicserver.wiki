@@ -25,6 +25,8 @@ After starting LMS, a new tree is made under `/media/usbdata/rpms/config/docker/
       - to prevent obscure .opml-files appearing in the music-folder
     - 'Radio'
       - b/c it requires a paid TuneIn-account
+    - 'Online Music Library Integration'
+      - no supported platforms
   - activate: 
     - 'Material Skin' (3rd party)
     - 'AutoRescan' (3rd party)
