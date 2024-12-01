@@ -1,6 +1,6 @@
-For a good first-time user-experience, some default settings of LMS are changed. These settings are stored in the git-repo and wil be installed (copied) by the install-process so can be picked up by LMS. After the install-process, these settings live their own life, settings a user makes will NOT be overwritten.
+For a good first-time user-experience, some default settings of LMS are changed. These settings are stored in the git-repo and wil be installed (copied) by the install-process so they can be picked up by LMS. After the install-process, these settings live their own life, i.e. settings a user makes afterwards will NOT be overwritten.
 
-In this page, the process of recording the initial LMS-settings is described.
+In this page, the process of recording the changed LMS-settings from the default is described.
 
 ## TODO
 - de-activate not useful plugins?
