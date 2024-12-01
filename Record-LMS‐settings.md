@@ -12,8 +12,8 @@ In this page, the process of recording the changed LMS-settings from the default
 On a development-server:
 
 `sudo kill-docker # Stop LMS`  
-`sudo rm -rf /media/usbdata/user/music/* # To clear personal user-cache`  
-`sudo rm -rf /media/usbdata/rpms/config/docker/lms/*`  
+`sudo rm -rf /media/usbdata/user/music/* # Prevent mixing personal user-cache`  
+`sudo rm -rf /media/usbdata/rpms/config/docker/lms/* # Remove LMS-settings`  
 `sudo start-docker # Start LMS`  
 
 After starting LMS, a new tree is made under `/media/usbdata/rpms/config/docker/lms` containing all default settings.
