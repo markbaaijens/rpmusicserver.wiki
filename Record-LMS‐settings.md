@@ -23,6 +23,8 @@ After starting LMS, a new tree is made under `/media/usbdata/rpms/config/docker/
   - activate 'Material Skin' (3rd party)
   - activate 'AutoRescan' (3rd party)
     - triggers a scan as file-changes occur
+  - de-acivate 'Info Browser'
+    - to prevent obscure .opml-files appearing in the music-folder
 - Settings, Server, Interface:
   - Web Interface: Material Skin
 - Settings, Server, Basic settings:
