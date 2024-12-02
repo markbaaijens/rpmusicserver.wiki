@@ -65,3 +65,11 @@ Optionally, some personal settings can be made after the install of RPMS. Descri
     - Set Rescan Time: 04:00 AM
     - Rescan Type: Clear library and rescan everything
   - Note: all clients must be reset afterwards by refreshing the LMS-page/info due to some refresh-problems, which can be quite annoying
+
+## Existing installations
+Things to do on installs prior to 1.0 (0.9 and lower). See above for details.
+
+- de-activate 'Rescan Music Library' by resetting plugin-settings
+- activate 'Music and Artist Information'
+- de-activate 'Radio', activate 'RadioNet'
+- set Playlists Folder to /playlist
