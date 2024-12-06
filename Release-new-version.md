@@ -20,8 +20,8 @@ Merge the merge-commit in `master` to `develop`
 Create a new tag
 * `git checkout master`
 * `git pull`
-* `git tag v0.8`
-* `git push origin v0.8`
+* `git tag v1.0`
+* `git push origin v1.0`
 * `git tag # Show all tags`
 
 Update `revision.json` in `development`
