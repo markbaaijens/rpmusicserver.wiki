@@ -50,20 +50,7 @@ After starting LMS, a new tree is made under `/media/usbdata/rpms/config/docker/
 # Custom LMS-settings 
 Optionally, some personal settings can be made after the install of RPMS. Description is based on the Material Skin-theme (default within RPMS).
 
-- Language
-  - choose the language as desired
-  - Settings, Server, Basic settings, Language: [choice]
-- Music and Artist Information
-  - this plugin will give info about the artist, album, song (song-text), as well as artist-pictures 
-  - Settings, Server, Manage Plugins
-    - activate 'Music and Artist Information' (3rd party)
-- Full auto-rescan (not recommended)
-  - this (already enabled) plugin can correct any scan-errors b/c the complete collection gets a rescan
-  - Settings, Server, Rescan Music Library, Settings:
-    - Rescan Timer: on
-    - Set Rescan Time: 04:00 AM
-    - Rescan Type: Clear library and rescan everything
-  - Note: all clients must be reset afterwards by refreshing the LMS-page/info due to some refresh-problems, which can be quite annoying
+See [Custom LMS-settings](https://github.com/markbaaijens/rpmusicserver/wiki/Custom-LMS%E2%80%90settings)
 
 ## Existing installations
 Things to do on installs prior to 1.0 (0.9 and lower). See above for details.
