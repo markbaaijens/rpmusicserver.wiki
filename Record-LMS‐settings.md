@@ -4,7 +4,8 @@ In this page, the process of recording the changed LMS-settings from the default
 
 # To Do
 - disable non-working Radio-plugin (= TuneIn)
-- de-activate not useful plugins?
+  - enable RadioNet
+- de-activate other unuseful plugins?
 
 # Steps to record change of LMS-settings
 
