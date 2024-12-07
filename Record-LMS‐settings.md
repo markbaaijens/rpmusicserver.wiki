@@ -59,3 +59,5 @@ Things to do on installs prior to 1.0 (0.9 and lower). See above for details.
 - activate 'Music and Artist Information'
 - de-activate 'Radio', activate 'RadioNet'
 - set Playlists Folder to /playlist
+- re-activate 'Random Mix'
+  - in hindsight, this is quit a useful plugin, especially when the genres are correct
