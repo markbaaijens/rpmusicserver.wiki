@@ -63,13 +63,16 @@ Coming from any version below 1.0, you cannot migrate through the usual upgrade-
 
 **Optional**
 
-- to speedup server-backup, move folders
+- to speedup server-backup, consider to move folders on the backup-device:
   - `ssh pi@rpms`
   - `sudo mv /media/usbbackup/user/Publiek /media/usbbackup/user/public`
   - `sudo mkdir /media/usbbackup/user/music -p`
   - `sudo mv /media/usbbackup/user/public/Muziek/* /media/usbbackup/user/music`
   - `sudo rmdir /media/usbbackup/user/public/Muziek`
   - `tree -d -L 2 /media/usbbackup/user  # To check`
-- local computer
+- rework on your local computer:
   - manually modify local script for external backup if needed
   - modify bookmarks to shares
+- review LMS-settings:
+  - prior to 1.0, there were some personal preferences injected as default, but since 1.0, the LMS-defaults are much more standard
+  - review and [adapt some LMS-settings](https://github.com/markbaaijens/rpmusicserver/wiki/Record-LMS%E2%80%90settings#existing-installations)
