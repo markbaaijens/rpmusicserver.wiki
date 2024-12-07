@@ -1,6 +1,5 @@
 Coming from any version below 1.0, you cannot migrate through the usual upgrade-command b/c the upgrade will introduce breaking changes which turn your system into a broken one. Furthermore, b/c we moved the OS from 32-bit to 64-bit, a new image-burn is needed.
-
-### Steps to migrate to 1.0
+## Steps to migrate to 1.0
 
 (1) Burn a SD-card
 - burn a SD-card on a new card on your local computer as if it is a fresh install
@@ -61,7 +60,7 @@ Coming from any version below 1.0, you cannot migrate through the usual upgrade-
 - Transmission
 - all pages and actions in the web-interface
 
-**Optional**
+## Optional
 
 - to speedup server-backup, consider to move folders on the backup-device:
   - `ssh pi@rpms`
