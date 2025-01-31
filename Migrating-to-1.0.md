@@ -3,8 +3,8 @@ Coming from any version below 1.0, you cannot migrate through the usual upgrade-
 
 (1) Burn a SD-card
 - burn a SD-card on a new card on your local computer as if it is a fresh instal
-  - VERY IMPORTANT: install from develop instead of master, use this commands for downloading from develop:
-    - `wget https://github.com/markbaaijens/rpmusicserver/archive/refs/heads/develop.zip -O /tmp/[rpmusicserver.zip](https://rpmusicserver.zip/) && unzip -d /tmp -o /tmp/[rpmusicserver.zip](https://rpmusicserver.zip/)`
+  - VERY IMPORTANT: install from develop instead of master, use these commands for downloading from develop:
+    - `wget https://github.com/markbaaijens/rpmusicserver/archive/refs/heads/develop.zip -O /tmp/rpmusicserver.zip && unzip -d /tmp -o /tmp/rpmusicserver.zip`
     - `mv /tmp/rpmusicserver-develop /tmp/rpmusicserver-master`
   - see [Steps to install RPMS on your Pi](https://github.com/markbaaijens/rpmusicserver#steps-to-install-rpms-on-your-pi) under 'Burn SD-card' for further instructions
 - card considerations
