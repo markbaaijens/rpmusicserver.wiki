@@ -7,8 +7,9 @@ Merge `develop` to `master`
 * Title: 
   * `Merge from develop to master for release v1.0`
 * **Regular merge! No squash, no rebase!!!**
+* After the merge has been completed, master is 1 commit ahead of develop
 
-Merge the merge-commit in `master` to `develop`
+Merge the merge-commit in `master` to `develop` (to get rid of master ahead of develop)
 * `git checkout master`
 * `git pull`
 * `git checkout develop`
