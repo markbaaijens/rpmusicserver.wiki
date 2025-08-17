@@ -37,6 +37,7 @@ Close milestone
 
 Create github-release from (new) tag
 * Code => Tags => (choose tag) => Create release from tag
+  * Title: `Release v1.0`
 * Manually generate release notes from issues from this milestone
   * do NOT use the Generate releasenotes-button, b/c the source are PR's, not issues
 * Subdivide in sections, enhance, etc.
