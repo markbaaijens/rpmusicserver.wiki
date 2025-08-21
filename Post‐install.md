@@ -8,4 +8,6 @@
   - de-activate 'Radio' 
   - activate 'RadioNet'
   - see https://github.com/markbaaijens/rpmusicserver/wiki/Record-LMS%E2%80%90settings#2-change-lms-settings
+- connect server to the SyncThing RPMS-network
+
 
