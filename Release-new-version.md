@@ -1,6 +1,7 @@
 Functional
-* check `revision.json` for completeness 
-* integration-test
+* file `revision.json`
+  * check for completeness 
+  * set version in desired value (by pull request)
 
 Merge `develop` to `master`
 * by pull request from `develop` to `master`
