@@ -1,7 +1,10 @@
 Functional
-* file `revision.json`
-  * check for completeness 
-  * set version in desired value (by pull request)
+
+Update `revision.json` in `development`
+* insert next version 
+* update CurrentVersion
+* check for completeness 
+* create a pull request and merge
 
 Merge `develop` to `master`
 * by pull request from `develop` to `master`
@@ -25,10 +28,6 @@ Create a new tag
 * `git tag v1.0`
 * `git push origin v1.0`
 * `git tag # Show all tags`
-
-Update `revision.json` in `development`
-* insert next version 
-* update CurrentVersion
 
 Cleanup local branches
 * `git checkout master && git remote prune origin && git branch -vv | grep ': gone]' | awk '{print $1}' | xargs git branch -D && git fetch && git pull`
