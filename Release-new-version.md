@@ -1,5 +1,3 @@
-Functional
-
 Update `revision.json` in `development`
 * insert next version 
 * update CurrentVersion
