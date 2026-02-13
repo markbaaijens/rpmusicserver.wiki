@@ -39,3 +39,5 @@ Reconfiguring is best done:
 * (or) by the Squeezebox Controller (per player, change 'Music Collection')
 * (or) on the Squeezebox-device itself (all except Duet which has no physical interface)
 
+[Top](./Help)
+
