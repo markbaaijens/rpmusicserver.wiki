@@ -7,7 +7,7 @@ Steps to get back on track:
 * connect your data-disk
 * boot up the new Pi and you are ready to go
 
-You may possibly need to [reconnect player(s)](https://github.com/markbaaijens/rpmusicserver#reconnect-players-after-lms-migration)
+You may possibly need to reconnect player(s), see details in [Disaster Recovery](./Help-|-Disaster-Recovery)
 
 # Corrupt SD-card
 Steps to get back on track:
@@ -16,7 +16,7 @@ Steps to get back on track:
 
 * now you are ready to go
 
-You may possibly need to [reconnect player(s)](https://github.com/markbaaijens/rpmusicserver#reconnect-players-after-lms-migration)
+You may possibly need to reconnect player(s), see details in [Disaster Recovery](./Help-|-Disaster-Recovery)
 
 # Data-disk crash
 _In case of a server-based backup_, you are 'lucky': b/c the backup-disk is an exact copy aka mirror of the data-disk and even of the same disk-type (ext4), you can simply swap them once the data-disk has been crashed. 
