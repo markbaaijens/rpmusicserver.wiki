@@ -12,11 +12,11 @@ For getting transcoding to work, take the following steps:
   * point to `flac`
 * for transcoding to ogg
   * in the web-interface, under Transcoder, Edit, change setting `Ogg Folder`
-    * point to `ogg`
+    * point to `transcoded-ogg`
     * the folder is created automatically under `smb://rpms/music`
 * for transcoding to mp3
   * in the web-interface, under Transcoder, Edit, change setting `Mp3 Folder`
-    * point to `mp3`
+    * point to `transcoded-mp3`
     * the folder is created automatically under `smb://rpms/music`    
 
 From now on, file transcoding will take place and lossy-files will automagically appear in the given lossy-folder without any interaction.
