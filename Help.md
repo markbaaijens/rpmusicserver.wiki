@@ -24,4 +24,4 @@ See for details [Help | Backup](https://github.com/markbaaijens/rpmusicserver/wi
 * Flac Health
 * [Backup](https://github.com/markbaaijens/rpmusicserver/wiki/Help-%7C-Backup)
 * [Disaster Recovery](https://github.com/markbaaijens/rpmusicserver/wiki/Help-%7C-Disaster-Recovery)
-* Development
+* [Development](https://github.com/markbaaijens/rpmusicserver/wiki/Help-%7C-Development)
