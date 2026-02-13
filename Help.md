@@ -2,5 +2,5 @@
 * Resources
 * Music
 * [Transcoder](https://github.com/markbaaijens/rpmusicserver/wiki/Help-%7C-Transcoder)
-* Backup
+* [Backup](https://github.com/markbaaijens/rpmusicserver/wiki/Help-%7C-Backup)
 * System
