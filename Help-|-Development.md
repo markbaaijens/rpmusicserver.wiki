@@ -8,7 +8,7 @@ In most cases this is the `develop` branch. Once set, you can update to the late
 ## For overriding update from `master` to `develop` branch
 * `ssh pi@rpms "sudo bash -c 'echo \"develop\" > /media/usbdata/rpms/config/update-branch.txt'"`
 
-Once the override-file `update-branch.txt` has been set, you can update your RPMS as usual, it will now update RPMS to the latest version on `develop`. See [Update RPMS](https://github.com/markbaaijens/rpmusicserver#update-rpms) for details.
+Once the override-file `update-branch.txt` has been set, you can update your RPMS as usual, it will now update RPMS to the latest version on `develop`. See [Update RPMS](./Help-|-Update-RPMS) for details.
 
 ## For reverting the update-override
 Simply delete the `update-branch.txt` file:
@@ -16,12 +16,12 @@ Simply delete the `update-branch.txt` file:
 
 Note. Once an override is active, the current and available version do not play a role anymore.
 
-Note. If local DNS does not work, the hostname `rpms` has to be replaced by the ip-address of that machine. See [Check your network if local DNS works](https://github.com/markbaaijens/rpmusicserver#check-your-network-if-local-dns-works) for details.
+Note. If local DNS does not work, the hostname `rpms` has to be replaced by the ip-address of that machine. See 'Check your network if local DNS works' under [Troubleshooting](Help-|-Troubleshooting) for details.
 
 # Build development version with separate hostname
 A regular install of rpms results in a Pi with hostname `rpms`, which is fine. As a developer, you want to test your code on a different machine then the one in production, on a second Pi; but having two machines within the network with the same hostname, results in errors. 
 
-You can opt for using `rpmsdev` as the hostname for that second Pi. This is done while burning the SD-card, as the first step in the installation process [Installation of RPMS on a Pi](https://github.com/markbaaijens/rpmusicserver#installation-of-rpms-on-a-pi)<br/> 
+You can opt for using `rpmsdev` as the hostname for that second Pi. This is done while burning the SD-card, as the first step in the installation process, see [Installation](./Help-|-Installation)<br/> 
 
 * While burning the SD-card:
   * Select a type: choose D for Development
@@ -55,7 +55,7 @@ Note. The transferred code is dependent on the chosen git-branch. By changing th
 
 Note. You can also do this 'trick' in a live, production-environment, but then you must know what you are doing, so don't try this at home! Usually, a production-machine is updated through the regular update-mechanism, in which code is retrieved from the git-repo on github (be it the master-branch or, if overridden, by another branch, usually develop). 
 
-Note. If local DNS does not work, the hostname `rpmsdev` must be replaced by the ip-address of that machine. See [Check your network if local DNS works](https://github.com/markbaaijens/rpmusicserver#check-your-network-if-local-dns-works) for details.    
+Note. If local DNS does not work, the hostname `rpmsdev` must be replaced by the ip-address of that machine. See 'Check your network if local DNS works' under [Troubleshooting](./Help-|-Troubleshooting) for details.    
 
 # Local test-environment on your development-machine
 Testing on a (second) machine/Pi is the ultimate test, but to quickly see your changes in the web-interface (api or web) on your development-machine, we can set up an environment for exactly that. 
