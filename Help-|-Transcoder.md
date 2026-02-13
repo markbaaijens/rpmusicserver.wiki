@@ -1,4 +1,4 @@
-Within RPMS, there is a transcoder built in, for transcoding your lossless music files (flac) into lossy ones (ogg or mp3). By default, the transcoder is not active, it must be configured to become active.
+The transcoder in RPMS transcodes your lossless music files (flac) into lossy ones (ogg or mp3). By default, the transcoder is not active, it must be configured to become active.
 
 # Enabling transcoder
 For getting transcoding to work, take the following steps: 
