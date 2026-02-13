@@ -39,3 +39,5 @@ Notes
 * It is recommended to create a backup before the repair b/c the files are actually modified by the repair.
 * For all (manual) repair-methods, you can also copy the files over to your desktop, do the repair locally and then copy them back; this gives you more control but it is quite lumbersome, time consuming and error prone due to the number of actions. Note that the repair-script only works om Linux-PC's.
 * After repair, it is recommended to run the check again, to validate the repair. Note: when the repair is done through the web-interface, this is automatically done.
+
+[Top](./Help)
