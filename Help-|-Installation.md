@@ -38,25 +38,27 @@ Installing RPMS on your Pi can be done with a few simple steps, described below.
 	  * password = raspberry
   * notes:
     * after installation, password of user `pi` is changed to `rpms`
-* Test access:
-  * watch services to become active:
-    * `watch nmap rpms`
-    * wait until port 9000 appears; exit with Ctrl-C
-  * RPMS (browser): http://rpms
-  * LMS (browser): http://rpms:9000
-  * Samba (file explorer): 
-    * `smb://rpms`
-  * Syncthing: http://rpms:8384
-  * API: 
-    * `curl rpms:5000`
-  * SSH: 
-    * `ssh pi@rpms`
-    * password: rpms
-* Engage:
-  * copy music files to `smb://rpms/<music folder>`
-  * hookup a Squeezebox player to your network
-  * install a Android App like [Squeezer](https://play.google.com/store/apps/details?id=uk.org.ngo.squeezer)
-  * review and make use of some useful [Custom LMS-settings](./Custom-LMS%E2%80%90settings)
-  * enjoy!
+
+# Test access
+* watch services to become active:
+  * `watch nmap rpms`
+  * wait until port 9000 appears; exit with Ctrl-C
+* RPMS (browser): http://rpms
+* LMS (browser): http://rpms:9000
+* Samba (file explorer): 
+  * `smb://rpms`
+* Syncthing: http://rpms:8384
+* API: 
+  * `curl rpms:5000`
+* SSH: 
+  * `ssh pi@rpms`
+  * password: rpms
+
+# Engage
+* copy music files to `smb://rpms/<music folder>`
+* hookup a Squeezebox player to your network
+* install a Android App like [Squeezer](https://play.google.com/store/apps/details?id=uk.org.ngo.squeezer)
+* review and make use of some useful [Custom LMS-settings](./Custom-LMS%E2%80%90settings)
+* enjoy!
 
 [Top](./Help)
