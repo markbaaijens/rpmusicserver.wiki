@@ -19,3 +19,5 @@ If you want to sync your music-files, with Synthing:
 * music-files reside in `/media/usbdata/user/music` 
 * you can reach them by the file-share `smb://rpms/[music]`
 * then, the docker-folder should be `/user/music`
+
+[Top](./Help)
