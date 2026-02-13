@@ -5,7 +5,7 @@ You can see here some specifics of the used hard- and software, like the Pi-mode
 It also contains info about updates of the RPMS-software: you can update your system by clicking on the Update-button, whenever a new version of RPMS is released. See for details [Update RPMS](./Help-%7C-Update-RPMS)
 
 ## Resources-page
-This page show info about memory (or swap) and CPU usage % temperature. It also shows the connection-status of the disks, as well as the statistics of each disk. Obviously, when an indicator is coloured red, it means trouble!
+This page show info about memory (or swap) and CPU usage & temperature. It also shows the connection-status of the disks, as well as the statistics of each disk. Obviously, when an indicator is coloured red, it means trouble!
 
 ## Music-page
 TODO
