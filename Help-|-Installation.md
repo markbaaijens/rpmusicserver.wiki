@@ -30,7 +30,7 @@ Installing RPMS on your Pi can be done with a few simple steps, described below.
   * check if Pi is running: 
     * `watch nmap rpms`
     * wait until port 22 appears; exit with Ctrl-C
-> If the Pi does not appear in the network, checkout [Troubleshooting](https://github.com/markbaaijens/rpmusicserver#troubleshooting), or more specific [Pi/rpms can only reached by ip-address](https://github.com/markbaaijens/rpmusicserver#pirpms-can-only-reached-by-ip-address)
+> If the Pi does not appear in the network, checkout [Troubleshooting](./Help-|-Troubleshooting), or more specific [Pi/rpms can only reached by ip-address](Help-|-Troubleshooting#pirpms-can-only-reached-by-ip-address)
 * Installation:
   * `rsync -r /tmp/rpmusicserver-master/* pi@rpms:/tmp/rpmusicserver`
 	  * password = raspberry  
@@ -56,7 +56,7 @@ Installing RPMS on your Pi can be done with a few simple steps, described below.
   * copy music files to `smb://rpms/<music folder>`
   * hookup a Squeezebox player to your network
   * install a Android App like [Squeezer](https://play.google.com/store/apps/details?id=uk.org.ngo.squeezer)
-  * review and make use of some useful [Custom LMS-settings](https://github.com/markbaaijens/rpmusicserver/wiki/Custom-LMS%E2%80%90settings)
+  * review and make use of some useful [Custom LMS-settings](./Custom-LMS%E2%80%90settings)
   * enjoy!
 
 [Top](./Help)
