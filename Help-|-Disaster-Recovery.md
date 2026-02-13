@@ -47,4 +47,4 @@ _In case of a remote backup_, you have more work to do:
 
 Remember to make a backup to a new backup-disk immediately!
 
-[Top](https://github.com/markbaaijens/rpmusicserver/wiki/Help)
+[Top](./Help)
