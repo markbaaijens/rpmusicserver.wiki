@@ -20,3 +20,4 @@ See for details [Help | Backup](https://github.com/markbaaijens/rpmusicserver/wi
 * [Folder Mapping](https://github.com/markbaaijens/rpmusicserver/wiki/Help-%7C-Folder-Mapping)
 * [Transcoder](https://github.com/markbaaijens/rpmusicserver/wiki/Help-%7C-Transcoder)
 * [Backup](https://github.com/markbaaijens/rpmusicserver/wiki/Help-%7C-Backup)
+* [Disaster Recovery](https://github.com/markbaaijens/rpmusicserver/wiki/Help-%7C-Disaster-Recovery)
