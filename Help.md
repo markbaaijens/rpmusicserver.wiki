@@ -19,7 +19,7 @@ See for details [Help | Backup](https://github.com/markbaaijens/rpmusicserver/wi
 * [Installation](https://github.com/markbaaijens/rpmusicserver/wiki/Help-%7C-Installation)
 * [Troubleshooting](https://github.com/markbaaijens/rpmusicserver/wiki/Help-%7C-Troubleshooting)
 * [Folder Mapping](https://github.com/markbaaijens/rpmusicserver/wiki/Help-%7C-Folder-Mapping)
-* Update RPMS
+* [Update RPMS](https://github.com/markbaaijens/rpmusicserver/wiki/Help-%7C-Update-RPMS)
 * [Transcoder](https://github.com/markbaaijens/rpmusicserver/wiki/Help-%7C-Transcoder)
 * Flac Health
 * [Backup](https://github.com/markbaaijens/rpmusicserver/wiki/Help-%7C-Backup)
