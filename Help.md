@@ -1,6 +1,6 @@
-Home
-Resources
-Music
-Transcoder
-Backup
-System
+* Home
+* Resources
+* Music
+* Transcoder
+* Backup
+* System
