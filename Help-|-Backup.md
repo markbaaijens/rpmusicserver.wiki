@@ -42,4 +42,4 @@ For a backup using rsync over SSH, here is an example-script:<br>
 `	/media/$USER/<disklabel of backup-disk>/backup/user`<br/> 
 `sync`<br/> 
 
-[Top](https://github.com/markbaaijens/rpmusicserver/wiki/Help)
+[Top](./Help)
