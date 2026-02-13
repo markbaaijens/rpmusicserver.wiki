@@ -1,4 +1,4 @@
-Some common problems in their solutions.
+Some common problems and their solutions.
 
 # Pi/rpms cannot be reached on the network
 Sometimes the pi is not visible in the network, either by hostname `rpms` or even by ip-address.
