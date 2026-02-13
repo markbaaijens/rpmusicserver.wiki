@@ -28,4 +28,3 @@ In the Transcoder-page, You can also click on the Transcode-button, to start an 
 * you can simultaneously transcode to ogg AND mp3; just set both `Ogg Folder` and `Mp3 Folder`
 
 [Top](https://github.com/markbaaijens/rpmusicserver/wiki/Help)
-
