@@ -1,7 +1,6 @@
-## Transcoder
 Within RPMS, there is a transcoder built in, for transcoding your lossless music files (flac) into lossy ones (ogg or mp3). By default, the transcoder is not active, it must be configured to become active.
 
-### Enabling transcoder
+# Enabling transcoder
 For getting transcoding to work, take the following steps: 
 * in your file explorer
   * create a folder `flac` under `smb://rpms/music`
@@ -24,7 +23,9 @@ From now on, file transcoding will take place and lossy-files will automagically
 
 In the Transcoder-page, You can also click on the Transcode-button, to start an immediate transcoding session, for if you do want to wait for the automatic session to kick in. Note that this button is disabled if transcoding is not configured.
 
-### Notes
+# Notes
 * some default quality-levels are used for transcoding: ogg = 1, mp3 = 128 kbps; optionally, you can change these defaults through the web-interface under Transcoder
 * you can simultaneously transcode to ogg AND mp3; just set both `Ogg Folder` and `Mp3 Folder`
+
+[Top](https://github.com/markbaaijens/rpmusicserver/wiki/Help)
 
