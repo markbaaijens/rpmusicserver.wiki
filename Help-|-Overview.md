@@ -11,7 +11,7 @@ So, apart from the server, you also need a client or player which is a separate 
 
 
 # Who is RPMS intended for?
-The target group for RPMS is anyone who would like to stream their local music collection with a certain level of audiophile aspiration, already in possession of a (good sounding) audioset, but does not have the knowledge or energy to be able to set up a server for LMS (anyone who have tried this in the past knows how difficult that can be...). Often, that person has already an affinity with LMS because of the possession of Squeezebox-equipment from the past.
+The target group for RPMS is anyone who would like to stream their local music collection with a certain level of audiophile aspiration, already in possession of a (good sounding) audioset, but does not have the knowledge or energy to be able to set up a server for LMS (anyone who have tried this in the past knows how difficult that can be...). Often, that person has already affinity with LMS because of the possession of Squeezebox-equipment from the past, LMS has a long history from the late 90-ties...
 
 For the one with a low audiophile bar or music interest, RPMS is less suitable, b/c of the hassle to acquire and maintain a local collection. That person is better off streaming from a service like Spotify or Tidal to a Bluetooth-speaker.
 
