@@ -23,11 +23,8 @@ An overview of what RPMS currently has in it and can do:
 * an integrated update: literally via one push of a button you can bring RPMS to the latest version
 * a REST-API: with which you can let other clients such as an app on your phone or desktop communicate with RPMS
 
-# What's left in RPMS?
-[In the pile](https://github.com/markbaaijens/rpmusicserver/milestones?direction=asc&sort=title&state=open) are still integration of a tool to measure compression (dr14_tmeter, loudness-wars), integration with a tool to detect fake-flacs, push notifications to Telegram, an app for your phone and a provision to unlock the backup via Samba and much more. We realize this with about 4 developers who are engaged in this project.
-
 # RPMS is not a player/end-point!
-For clarity... RPMS only takes care of the de server side of the streaming. For the client (also called player or end-point), I have for myself the [piDAC](https://zelfbouwaudio.nl/forum/viewtopic.php?t=30388) conceived, based on piCorePlayer/Squeezelite. This is done from the philosophy of strict separation of responsibilities, the client wants to keep you as clean and light as possible to prevent pollution. But of course you can also connect your old familiar Squeezebox hardware. Or your own piDAC-like solution, can all.....
+For clarity... liked noted above, RPMS only takes care of the de server side of the streaming. This is done from the philosophy of strict separation of responsibilities, the client wants to keep you as clean and light as possible to prevent (electrical) pollution. But of course you can also connect your old familiar Squeezebox hardware. Or build your own player based on  Pi (DAC or digital-client), the possibilities are endles...
 
 # Why not take piCorePlayer as a basis for Samba/LMS?
-piCorePlayer is fantastic software, not for nothing it forms the basis for my piDAC. You can also use piCorePlayer to rig an LMS and Samba server, so why not do that? In my experience, you need more technical knowledge than is the case with RPMS; for the target group of RPMS, the interested layman, that technical approach goes just a little too far. Moreover, the possib
+It is noted that `piCorePlayer` is fantastic software, it forms the basis for players based on a Pi. You can also use `piCorePlayer` to setup a LMS and Samba server, so why not do that? In my experience, you need far more technical knowledge than is the case with RPMS; for the target group of RPMS, the interested music lover, that technical approach goes just a little too far. RPMS on the other hand emphasizes simplicity. 
