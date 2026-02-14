@@ -7,11 +7,12 @@ To summarize, RPMS needs these 3 components:
 2. Player which connects to the RPMS-server and transport the signal to your audioset; the player has an analog or digital output
 3. Audioset with an analog or digital input, depending on the output of the player
 
-So, apart from the server, you also need a client or player which is a separate piece of hardware; this player must be connected to your audioset. For a player, you can choose the good old Logitech-hardware (known as Squeezebox), you can transform any PC or desktop into a player by loading `squeezelite`, or you can build a player, based a second Pi yourself.
-
+So, apart from the server, you also need a client or player which is a separate piece of hardware; this player must be connected to your audioset. For a player, you can choose the good old Logitech-hardware (known as Squeezebox), you can transform any PC or desktop into a player by loading `squeezelite`, or you can build a player, based a another Pi yourself.
 
 # Who is RPMS intended for?
-The target group for RPMS is anyone who would like to stream their local music collection with a certain level of audiophile aspiration, already in possession of a (good sounding) audioset, but does not have the knowledge or energy to be able to set up a server for LMS (anyone who have tried this in the past knows how difficult that can be...). Often, that person has already affinity with LMS because of the possession of Squeezebox-equipment from the past, LMS has a long history from the late 90-ties...
+> The target audience for RPMS is anyone who would like to stream their local music collection with a certain level of audiophile aspiration, already in possession of a (good sounding) audioset, but does not have the knowledge or energy to be able or willing to set up a streaming-server like LMS
+
+Anyone who have tried to install LMS in the past knows how difficult that can be, the goal for RPMS is to simplify this daunting task. And Often, that person has already affinity with LMS because of the possession of Squeezebox-equipment from the past, LMS has a long history from the late 90-ties...
 
 For the one with a low audiophile bar or music interest, RPMS is less suitable, b/c of the hassle to acquire and maintain a local collection. That person is better off streaming from a service like Spotify or Tidal to a Bluetooth-speaker.
 
@@ -30,7 +31,9 @@ An overview of what RPMS currently has in it and can do:
 * REST-API: with which you can let other clients such as an app on your phone or desktop communicate with RPMS
 
 # RPMS is not a player/end-point!
-For clarity... liked noted above, RPMS only takes care of the de server side of the streaming. This is done from the philosophy of strict separation of responsibilities, yiu want the client to keep you as clean and light as possible to prevent (electrical) pollution or interference. That said, you can always connect your old familiar Squeezebox-hardware. Or build your own player based on  Pi (DAC or digital-client), the possibilities are endles...
+> For clarity... liked noted above, RPMS only takes care of the de server side of the streaming; you always need a separate player to connect to your audioset
+
+This is done from the philosophy of strict separation of responsibilities, yiu want the client to keep you as clean and light as possible to prevent (electrical) pollution or interference. That said, you can always connect your old familiar Squeezebox-hardware. Or build your own player based on  Pi (DAC or digital-client), the possibilities are endles...
 
 # Why not take piCorePlayer as a basis for Samba/LMS?
 It is noted that `piCorePlayer` is fantastic software, it forms the basis for players based on a Pi. You can also use `piCorePlayer` to setup a LMS and Samba server, so why not do that? In my experience, you need far more technical knowledge than is the case with RPMS; for the target group of RPMS, the interested music lover, that technical approach goes just a little too far. RPMS on the other hand emphasizes simplicity. 
