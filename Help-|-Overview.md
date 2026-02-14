@@ -38,3 +38,5 @@ This is done from the philosophy of strict separation of responsibilities, you w
 
 # Why not use piCorePlayer for LMS?
 It is noted that `piCorePlayer` is fantastic software, it forms the basis for players based on a Pi. You can also use `piCorePlayer` to setup a LMS and Samba server, so why not do that? In my experience, you need far more technical knowledge than is the case with RPMS; for the target group of RPMS, the interested music lover, that technical approach goes just a little too far. RPMS on the other hand emphasizes simplicity. 
+
+[Top](./Help)
