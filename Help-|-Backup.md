@@ -13,8 +13,11 @@ Note. Backups will be made automatically at night once the backup-disk is attach
   * `wget https://github.com/markbaaijens/rpmusicserver/raw/master/scripts/format-usbdisk.sh -O /tmp/format-usbdisk.sh && chmod +x /tmp/format-usbdisk.sh && sudo /tmp/format-usbdisk.sh`
     * enter your (personal) password of the client-machine
   * follow the instructions to format as a BACKUP-disk
-* engage the backup:
   * connect your backup-disk to the Pi
+* engage the backup:
+  * this is done automatically for you, at night
+
+## Forcing a manual backup
   * in the web-interface, under Backup, click Backup
   * disconnect backup-disk
 
