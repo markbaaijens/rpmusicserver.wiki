@@ -25,7 +25,7 @@ An overview of what RPMS currently has in it and can do:
 * collection-export to a file: for sharing your collection with others
 * integrated backup: with so-called [disaster-recovery](https://github.com/markbaaijens/rpmusicserver#disaster-recovery) so that you are up-and-running again in minutes after a disk crash; without data loss and without having to re-configure anything
 * integrated sync-server called [Synthing](https://syncthing.net/): to sync files, server-to-server or server-to-desktop back and forth, for example for sharing music files, backup your local data or copying transcoded files to your phone
-* automatic update of the main functions of RPMS, i.e. LMS and SyncThing: you always have the latest-and-greatest versions, automatically
+* automatic update of the main functions of RPMS, i.e. LMS and SyncThing: you always have the latest-and-greatest versions, automatically, brought to you by using docker-technology
 * transcoder: to [transcode](./Help-|-Transcoder) files from flac to ogg or mp3
 * integrated update: literally via one push of a button you can bring RPMS to the latest version
 * integrated flac-scan: search for errors in your music-files and repair them
