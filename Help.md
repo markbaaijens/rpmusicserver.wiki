@@ -1,3 +1,15 @@
+# Topics
+* [System Requirements](./Help-%7C-System-Requirements)
+* [Installation](./Help-%7C-Installation)
+* [Troubleshooting](./Help-%7C-Troubleshooting)
+* [Folder Mapping](./Help-%7C-Folder-Mapping)
+* [Update RPMS](./Help-%7C-Update-RPMS)
+* [Transcoder](./Help-%7C-Transcoder)
+* [Flac Health](./Help-%7C-Flac-Health)
+* [Backup](./Help-%7C-Backup)
+* [Disaster Recovery](./Help-%7C-Disaster-Recovery)
+* [Development](./Help-%7C-Development)
+
 # Web
 ## Home-page
 You can see here some specifics of the used hard- and software, like the Pi-model, Operating System-version, uptime, etc. A note about *Power Supply*: if it states *Provided current is not sufficient*, you need a bigger power supply; best used are the official power supplies for the specific Raspberry Pi-model.
@@ -18,6 +30,8 @@ It also contains info about *Flac Health*: the locally stored (flac-)files can c
 See for details [Flac Health](./Help-|-Flac-Health)
 
 ## Transcoder-page
+On this page, you can see the status and control-options for the RPMS-transcoder.
+
 Within RPMS, there is a transcoder built in, for transcoding your lossless music files (flac) into lossy ones (ogg or mp3). B/c transcoded files occupy less space, you can easily transfer them to your phone of laptop for listening to your complete music-collection when you are not at home or even offline. 
 
 See for details [Transcoder](./Help-%7C-Transcoder)
@@ -37,15 +51,3 @@ On this page, you can see some technical stuff. You can control the server itsel
 You can also see the status of the ports which are provided by RPMS. Of course, you can always see the port-status from your client:
 
     watch nmap rpms
-
-# Topics
-* [System Requirements](./Help-%7C-System-Requirements)
-* [Installation](./Help-%7C-Installation)
-* [Troubleshooting](./Help-%7C-Troubleshooting)
-* [Folder Mapping](./Help-%7C-Folder-Mapping)
-* [Update RPMS](./Help-%7C-Update-RPMS)
-* [Transcoder](./Help-%7C-Transcoder)
-* [Flac Health](./Help-%7C-Flac-Health)
-* [Backup](./Help-%7C-Backup)
-* [Disaster Recovery](./Help-%7C-Disaster-Recovery)
-* [Development](./Help-%7C-Development)
