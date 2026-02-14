@@ -1,8 +1,14 @@
-Raspberry Pi Music Server, or in short: RPMS is built around a Raspberry Pi and [Lyrion Media Server or LMS](https://lyrion.org/), also known as Slimserver or Squeezebox, and serves as a streaming- and file-server. With RPMS, you can easily transform a Pi into a streaming/LMS server.
+Raspberry Pi Music Server, or in short: RPMS is built around a Raspberry Pi and [Lyrion Media Server (LMS)](https://lyrion.org/), also known as Slimserver or Logitech / Squeezebox, and serves as a streaming- and file-server. With RPMS, you can easily transform a Pi into a streaming/LMS server.
 
-Installation is done with 3 scripts, without the need of a screen or keyboard to attach to the Pi. For this installation, only very limited technical knowledge is needed, after installation there is no configuration required, the installation takes about fifteen minutes. After installation, boot the Pi, connect a (Squeezebox) player and you can get started right away!
+Installation is done with 3 scripts, without the need of a screen or keyboard to attach to the Pi. For this installation, only very limited technical knowledge is needed, after installation there is no configuration required, the installation takes about fifteen minutes. After installation, boot the Pi, connect a (Squeezebox) player which is connected to your audioset and you are good to go!
 
-Note. Apart from the server, you also need a client or player which is a separate piece of hardware; this player must be connected to your audioset. For a player, you can choose the good old Logitech-hardware (known as Squeezebox), you can transform any PC or desktop into a player by loading `squeezelite`, or you can build a player, based a second Pi yourself.
+To summarize, RPMS needs these 3 components:
+1. Pi with RPMS installed, as the streaming-server
+2. Player which connects to the RPMS-server and transport the signal to your audioset; the player has an analog or digital output
+3. Audioset with an analog or digital input, depending on the output of the player
+
+So, apart from the server, you also need a client or player which is a separate piece of hardware; this player must be connected to your audioset. For a player, you can choose the good old Logitech-hardware (known as Squeezebox), you can transform any PC or desktop into a player by loading `squeezelite`, or you can build a player, based a second Pi yourself.
+
 
 # Who is RPMS intended for?
 The target group for RPMS is anyone who would like to stream their local music collection with a certain level of audiophile aspiration, already in possession of a (good sounding) audioset, but does not have the knowledge or energy to be able to set up a server for LMS (anyone who have tried this in the past knows how difficult that can be...). Often, that person has already an affinity with LMS because of the possession of Squeezebox-equipment from the past.
