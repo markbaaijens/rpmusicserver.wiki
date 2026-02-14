@@ -1,16 +1,18 @@
-Raspberry Pi Music Server, or in short: RPMS is built around a Raspberry Pi and Logitech Media Server (LMS), also known as Slimserver or Squeezebox, and serves as a streaming and file server. With RPMS, you can easily transform a Pi into a streaming/LMS server.
+Raspberry Pi Music Server, or in short: RPMS is built around a Raspberry Pi and [Lyrion Media Server or LMS](https://lyrion.org/), also known as Slimserver or Squeezebox, and serves as a streaming- and file-server. With RPMS, you can easily transform a Pi into a streaming/LMS server.
 
-Installation is done with 3 scripts, without a screen or keyboard. For this only very limited technical knowledge is needed, after installation no configuration is required, the installation takes about fifteen minutes. After installation the Pi boots, connect a Squeezebox player and you can get started right away!
+Installation is done with 3 scripts, without the need of a screen or keyboard to attach to the Pi. For this installation, only very limited technical knowledge is needed, after installation there is no configuration required, the installation takes about fifteen minutes. After installation, boot the Pi, connect a (Squeezebox) player and you can get started right away!
+
+Note. Apart from the server, you also need a client or player which is a separate piece of hardware; this player must be connected to your audioset. For a player, you can choose the good old Logitech-hardware (known as Squeezebox), you can transform any PC or desktop into a player by loading `squeezelite`, or you can build a player, based a second Pi yourself.
 
 # Who is RPMS intended for?
-The target group for RPMS is anyone who would like to stream their local music collection or online via Spotify or Tidal with a certain potential audiophile aspiration, but does not have the right knowledge or energy to be able to set up a server like LMS. Often that person already has an affinity with LMS because of the possession of Squeezebox equipment as a player/endpoint.
+The target group for RPMS is anyone who would like to stream their local music collection with a certain level of audiophile aspiration, already in possession of a (good sounding) audioset, but does not have the knowledge or energy to be able to set up a server for LMS (anyone who have tried this in the past knows how difficult that can be...). Often, that person has already an affinity with LMS because of the possession of Squeezebox-equipment from the past.
 
-For the one where the audiophile bar is low, RPMS is less suitable when streaming a local collection given the many necessary file actions such as CD ripping to feed RPMS; the person is better off streaming from Spotfy or Tidal (via RPMS). Or with a product like Sonos/Spotify or a Bluetooth speaker (of reasonable quality).
+For the one with a low audiophile bar or music interest, RPMS is less suitable, b/c of the hassle to acquire and maintain a local collection. That person is better off streaming from a service like Spotify or Tidal to a Bluetooth-speaker.
 
 # What's in RPMS?
-An overview of what RPMS currently has in it and can:
+An overview of what RPMS currently has in it and can do:
 
-* streaming server/LMS: to stream music to a Squeezebox player
+* streaming server, provided by LMS: to stream music to a Squeezebox player
 * file server/NAS: which makes disk space available in your local network
 * a web interface: to view and operate all aspects of rpms
 * collection-export to a file: for sharing your collection with others
