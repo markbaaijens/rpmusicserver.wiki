@@ -25,7 +25,9 @@ This page show info about memory (or swap) and CPU usage & temperature. It also 
 On this page you can see information about your (LMS) music-system such as connected players and statistics about your collection.
 If a specific player supports configuration by a web-page, a link is shown so you can jump right to it.
 
-It also contains info about *Flac Health*: the locally stored (flac-)files can contain errors which can prevent playing or [transcoding](./Help-%7C-Transcoder). These errors can be detected and repaired. A nightly scan for flac-health is fired automatically, but you can also force a scan; the result of the scan is shown on this page.
+The collection is exported (automatically), in 3 different text-files: collection-artist-album-by-folder.txt, collection-artist-album-by-tag.txt and collection-genre-artist-album-by-tag.txt; each gives you a different view. These files are placed in the root of your music-folder. These can be used when sharing music, to give an quick overview of your collection. Forcing an exporting can be done from here.
+
+This page also contains info about *Flac Health*: the locally stored (flac-)files can contain errors which can prevent playing or [transcoding](./Help-%7C-Transcoder). These errors can be detected and repaired. A nightly scan for flac-health is fired automatically, but you can also force a scan; the result of the scan is shown on this page.
 
 See for details [Flac Health](./Help-|-Flac-Health)
 
