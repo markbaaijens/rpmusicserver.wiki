@@ -28,7 +28,7 @@ An overview of what RPMS currently has in it and can do:
 * ****automatic update of the main functions of RPMS, i.e. LMS and SyncThing****-  you always have the latest-and-greatest versions, automatically, brought to you by using docker-technology
 * ****transcoder**** - to [transcode](./Help-|-Transcoder) files from flac to ogg or mp3
 * ****integrated update**** - literally via one push of a button you can bring RPMS to the latest version
-* ****integrated flac-scan****: search for errors in your music-files and repair them
+* ****integrated flac-scan**** - search for errors in your music-files and repair them
 * ****Rest-API**** - with that you can let other clients such as an app on your phone or desktop communicate with RPMS
 
 # RPMS is not a player!
