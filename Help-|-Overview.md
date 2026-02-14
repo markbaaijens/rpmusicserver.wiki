@@ -21,10 +21,10 @@ An overview of what RPMS currently has in it and can do:
 * automatic update of the main functions of RPMS, i.e. LMS and SyncThing: you always have the latest-and-greatest versions, automatically
 * a [Transcoder](https://github.com/markbaaijens/transcoder): to transcode files from flac to ogg or mp3
 * an integrated update: literally via one push of a button you can bring RPMS to the latest version
-* a REST-API: with which you can let other clients such as an app on your phone or desktop communicate with RPMS
+* REST-API: with which you can let other clients such as an app on your phone or desktop communicate with RPMS
 
 # RPMS is not a player/end-point!
-For clarity... liked noted above, RPMS only takes care of the de server side of the streaming. This is done from the philosophy of strict separation of responsibilities, the client wants to keep you as clean and light as possible to prevent (electrical) pollution. But of course you can also connect your old familiar Squeezebox hardware. Or build your own player based on  Pi (DAC or digital-client), the possibilities are endles...
+For clarity... liked noted above, RPMS only takes care of the de server side of the streaming. This is done from the philosophy of strict separation of responsibilities, yiu want the client to keep you as clean and light as possible to prevent (electrical) pollution or interference. That said, you can always connect your old familiar Squeezebox-hardware. Or build your own player based on  Pi (DAC or digital-client), the possibilities are endles...
 
 # Why not take piCorePlayer as a basis for Samba/LMS?
 It is noted that `piCorePlayer` is fantastic software, it forms the basis for players based on a Pi. You can also use `piCorePlayer` to setup a LMS and Samba server, so why not do that? In my experience, you need far more technical knowledge than is the case with RPMS; for the target group of RPMS, the interested music lover, that technical approach goes just a little too far. RPMS on the other hand emphasizes simplicity. 
