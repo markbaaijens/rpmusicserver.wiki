@@ -18,8 +18,7 @@ Note. Backups will be made automatically at night once the backup-disk is attach
   * this is done automatically for you, at night
 
 ## Forcing a manual backup
-  * in the web-interface, under Backup, click Backup
-  * disconnect backup-disk
+  * in the web-interface, on the Backup-page, click Backup
 
 ## Viewing backup-data on the usbbackup-disk
 In case of a server-based backup, your backup will be made to a separate backup-disk. You can view the data on this disk, either online or offline:
