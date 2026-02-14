@@ -20,13 +20,13 @@ For the one with a low audiophile bar or music interest, RPMS is less suitable, 
 An overview of what RPMS currently has in it and can do:
 
 * streaming server, provided by LMS: to stream music to a Squeezebox player
-* file server/NAS: which makes disk space available in your local network
-* a web interface: to view and operate all aspects of RPMS
+* file server: like a NAS, it makes disk space accessible in your local network
+* web interface: to view and operate all aspects of RPMS
 * collection-export to a file: for sharing your collection with others
-* an integrated backup: with so-called [disaster-recovery](https://github.com/markbaaijens/rpmusicserver#disaster-recovery) so that you are up-and-running again in minutes after a disk crash; without data loss and without having to re-configure anything
+* integrated backup: with so-called [disaster-recovery](https://github.com/markbaaijens/rpmusicserver#disaster-recovery) so that you are up-and-running again in minutes after a disk crash; without data loss and without having to re-configure anything
 * integrated sync-server called [Synthing](https://syncthing.net/): to sync files, server-to-server or server-to-desktop back and forth, for example for sharing music files, backup your local data or copying transcoded files to your phone
 * automatic update of the main functions of RPMS, i.e. LMS and SyncThing: you always have the latest-and-greatest versions, automatically
-* a [Transcoder](https://github.com/markbaaijens/transcoder): to transcode files from flac to ogg or mp3
+* [transcoder](https://github.com/markbaaijens/transcoder): to transcode files from flac to ogg or mp3
 * integrated update: literally via one push of a button you can bring RPMS to the latest version
 * integrated flac-scan: search for errors in your music-files and repair them
 * REST-API: with that you can let other clients such as an app on your phone or desktop communicate with RPMS
