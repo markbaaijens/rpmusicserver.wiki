@@ -21,19 +21,20 @@ An overview of what RPMS currently has in it and can do:
 
 * streaming server, provided by LMS: to stream music to a Squeezebox player
 * file server/NAS: which makes disk space available in your local network
-* a web interface: to view and operate all aspects of rpms
+* a web interface: to view and operate all aspects of RPMS
 * collection-export to a file: for sharing your collection with others
 * an integrated backup: with so-called [disaster-recovery](https://github.com/markbaaijens/rpmusicserver#disaster-recovery) so that you are up-and-running again in minutes after a disk crash; without data loss and without having to re-configure anything
 * integrated sync-server called [Synthing](https://syncthing.net/): to sync files, server-to-server or server-to-desktop back and forth, for example for sharing music files, backup your local data or copying transcoded files to your phone
 * automatic update of the main functions of RPMS, i.e. LMS and SyncThing: you always have the latest-and-greatest versions, automatically
 * a [Transcoder](https://github.com/markbaaijens/transcoder): to transcode files from flac to ogg or mp3
-* an integrated update: literally via one push of a button you can bring RPMS to the latest version
-* REST-API: with which you can let other clients such as an app on your phone or desktop communicate with RPMS
+* integrated update: literally via one push of a button you can bring RPMS to the latest version
+* integrated flac-scan: search for errors in your music-files and repair them
+* REST-API: with that you can let other clients such as an app on your phone or desktop communicate with RPMS
 
-# RPMS is not a player/end-point!
-> For clarity... liked noted above, RPMS only takes care of the de server side of the streaming; you always need a separate player to connect to your audioset
+# RPMS is not a player!
+> For clarity... liked noted above, RPMS only takes care of the de server side of the streaming; you always need a separate player to connect to your audioset!
 
-This is done from the philosophy of strict separation of responsibilities, yiu want the client to keep you as clean and light as possible to prevent (electrical) pollution or interference. That said, you can always connect your old familiar Squeezebox-hardware. Or build your own player based on  Pi (DAC or digital-client), the possibilities are endles...
+This is done from the philosophy of strict separation of responsibilities, you want the client to keep you as clean and light as possible to prevent (electrical) pollution or interference. That said, you can always connect your old familiar Squeezebox-hardware. Or build your own player based on  Pi (DAC or digital-client), the possibilities are endles...
 
-# Why not take piCorePlayer as a basis for Samba/LMS?
+# Why not use piCorePlayer for LMS?
 It is noted that `piCorePlayer` is fantastic software, it forms the basis for players based on a Pi. You can also use `piCorePlayer` to setup a LMS and Samba server, so why not do that? In my experience, you need far more technical knowledge than is the case with RPMS; for the target group of RPMS, the interested music lover, that technical approach goes just a little too far. RPMS on the other hand emphasizes simplicity. 
