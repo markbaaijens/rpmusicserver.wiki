@@ -1,4 +1,6 @@
-Raspberry Pi Music Server, or in short: RPMS is built around a Raspberry Pi and Logitech Media Server (LMS), also known as Slimserver or Squeezebox, and serves as a streaming and file server. With RPMS, you can easily transform a Pi into a streaming/LMS server with 3 scripts, without a screen or keyboard. For this only very limited technical knowledge is needed, after installation no configuration is required, the installation takes about fifteen minutes. After installation the Pi boots, connect a Squeezebox player and you can get started right away!
+Raspberry Pi Music Server, or in short: RPMS is built around a Raspberry Pi and Logitech Media Server (LMS), also known as Slimserver or Squeezebox, and serves as a streaming and file server. With RPMS, you can easily transform a Pi into a streaming/LMS server.
+
+Installation is done with 3 scripts, without a screen or keyboard. For this only very limited technical knowledge is needed, after installation no configuration is required, the installation takes about fifteen minutes. After installation the Pi boots, connect a Squeezebox player and you can get started right away!
 
 # Who is RPMS intended for?
 The target group for RPMS is anyone who would like to stream their local music collection or online via Spotify or Tidal with a certain potential audiophile aspiration, but does not have the right knowledge or energy to be able to set up a server like LMS. Often that person already has an affinity with LMS because of the possession of Squeezebox equipment as a player/endpoint.
