@@ -32,14 +32,14 @@ Create a backup on the new (larger) disk. After creating the new backup, you can
 # Remote backup
 The advantage of the remote backup is that you can use a protocol at wish, be it ssh/rsync or syncthing (which is built-in in RPMS) or SMB. The disadvantage of a remote backup is that in case of a disaster, it is a lot more work to get up-and-running again.
 
-Note that system-data is also present on the data-part ('Public') in the form of a file rpms-system.zip. Thus, as you backup the user-data, you also backup the system-files resulting in a full backup. 
+Note that system-data is also present on the *Public*-share of RPMS in the form of a file rpms-system.zip. Thus, as you backup the user-data, you also backup the system-files resulting in a full backup. 
 
-For a backup using rsync over SSH, here is an example-script:<br>
+For a backup using *rsync* over SSH, here is an example-script:<br>
 
-`#!/bin/bash`<br/> 
-`rsync --progress --delete -rtv --max-size=4GB --modify-window=2 \`<br/> 
-`	pi@rpms:/media/usbdata/user/* \`<br/> 
-`	/media/$USER/<disklabel of backup-disk>/backup/user`<br/> 
-`sync`<br/> 
+    #!/bin/bash
+    rsync --progress --delete -rtv --max-size=4GB --modify-window=2
+    	pi@rpms:/media/usbdata/user/*
+    	/media/$USER/<disklabel of backup-disk>/backup/user
+    sync
 
 [Top](./Help)
