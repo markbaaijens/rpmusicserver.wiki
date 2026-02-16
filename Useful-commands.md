@@ -11,7 +11,7 @@ And then:
 Within RPMS, the norm for `cover.jpg` is 500 x 500. With this command, you can check your collection for these dimensions.
 
     ssh pi@rpms
-    sudo apt install imagemagic   # If identify () is not installed
+    sudo apt install imagemagic   # If identify (from imagemagic) is not installed
 
 And then:
 
