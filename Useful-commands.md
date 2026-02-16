@@ -2,6 +2,7 @@
 Prepare a local disk
 * format as (preferably) `fat32`
 * label: `backup`
+Connect the local disk to your workstation.
 
 On your (Linux) PC:
 
