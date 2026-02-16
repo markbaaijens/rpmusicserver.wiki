@@ -1,4 +1,4 @@
-Installing RPMS on your Pi can be done with a few simple steps, described below. But first, you should test your network if local DNS works. See *Pi/rpms can only reached by ip-address* under [Troubleshooting](/Help-%7C-Troubleshooting#pirpms-can-only-reached-by-ip-address)
+Installing RPMS on your Pi can be done with a few simple steps, described below. But first, you should test your network if local DNS works. See *Pi/rpms can only reached by ip-address* under [Troubleshooting](./Help-%7C-Troubleshooting)
 
 # Steps to install RPMS on your Pi
 * Install package(s) on your Linux PC:
