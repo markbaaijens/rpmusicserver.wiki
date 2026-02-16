@@ -40,6 +40,14 @@ Installing RPMS on your Pi can be done with a few simple steps, described below.
     * after installation, password of user `pi` is changed to `rpms`
 
 # Test access
+* Install an app for controlling LMS on your phone
+  * for Android, preferable install Lyrion (requires F-Droid); or Squeezer
+  * for iOS, install LyrPlay
+* Connect to a server, should be automatic
+* Note the registered IP-address of the LMS-server for later usage
+
+### Check the services
+(if there is no connection, try replacing `rpms` with actual IP-address noted above)
 * watch services to become active:
   * `watch nmap rpms`
   * wait until port 9000 appears; exit with Ctrl-C
