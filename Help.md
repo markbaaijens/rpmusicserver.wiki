@@ -10,6 +10,7 @@
 * [Backup](./Help-%7C-Backup)
 * [Disaster Recovery](./Help-%7C-Disaster-Recovery)
 * [Development](./Help-%7C-Development)
+* [Useful Commands](./Help-%7C-Useful-commands)
 
 # Web
 ## Home-page
