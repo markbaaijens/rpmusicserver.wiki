@@ -1,4 +1,8 @@
 ## Check cover-image dimension
 Within rpms, the standard for cover.jpg is 500 x 500. With this command, you can check your collection for these dimensions:  
-`cd [collection-folder]`  
-`find -name "cover.jpg" -exec identify -format '%wx%h ' {} \; -exec echo {} \; | grep -v 500x500`
+
+    ssh pi@rpms
+    sudo apt install imagemagic    
+    cd [collection-folder]
+    find -name "cover.jpg" -exec identify -format '%wx%h ' {} \; -exec echo {} \; | grep -v 500x500
+
