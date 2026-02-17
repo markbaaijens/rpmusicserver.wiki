@@ -41,6 +41,25 @@ The one with an similar output like this, is our RPMS-server:
     9000/tcp open  cslistener
     9090/tcp open  zeus-admin
 
+# Check for existence of cover.jpg #transcoder
+Find folders (album) which do not contain `cover.jpg`
+    
+    ssh pi@rpms
+
+And then:
+
+    find /media/usbdata/user/music/flac -type d -exec sh -c 'ls -1 "{}"|egrep -iq "^*\.flac$"' ';' '!' -exec sh -c 'ls "{}"|egrep -q "\cover.jpg$" ' ';' -print
+
+# Check cover-image dimension #transcoder
+Within RPMS, the norm for `cover.jpg` is 500 x 500. With this command, you can check your collection for these dimensions.
+
+    ssh pi@rpms
+    sudo apt install imagemagic   # If identify (from imagemagic) is not installed
+
+And then:
+
+    find /media/usbdata/user/music/flac -name "cover.jpg" -exec identify -format '%wx%h ' {} \; -exec echo {} \; | grep -v 500x500
+
 # Backup (remote)
 Prepare a local disk
 * format as (preferably) `fat32`
@@ -72,22 +91,24 @@ Execute:
 
     backupserver
 
-# Check for existence of cover.jpg #transcoder
-Find folders (album) which do not contain `cover.jpg`
-    
-    ssh pi@rpms
+# Start Squeezelite locally
+Convert your Linux-machine into a LMS-player.
 
-And then:
+On your (Linux) PC:
 
-    find /media/usbdata/user/music/flac -type d -exec sh -c 'ls -1 "{}"|egrep -iq "^*\.flac$"' ';' '!' -exec sh -c 'ls "{}"|egrep -q "\cover.jpg$" ' ';' -print
+    sudo nano /usr/local/bin/startsl
 
-# Check cover-image dimension #transcoder
-Within RPMS, the norm for `cover.jpg` is 500 x 500. With this command, you can check your collection for these dimensions.
+Copy and paste the following text into the text-editor:
 
-    ssh pi@rpms
-    sudo apt install imagemagic   # If identify (from imagemagic) is not installed
+    squeezelite -o default -z -n "<name oy your machine>"
 
-And then:
+Save changes in the editor with `Ctrl-O` en the exit with `Ctrl-X`
 
-    find /media/usbdata/user/music/flac -name "cover.jpg" -exec identify -format '%wx%h ' {} \; -exec echo {} \; | grep -v 500x500
+Make the script executable:
+
+    sudo chmod +x /usr/local/bin/startsl
+
+Execute:
+
+    startsl
 
