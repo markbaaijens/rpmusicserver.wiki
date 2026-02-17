@@ -66,6 +66,9 @@ Installing RPMS on your Pi can be done with a few simple steps, described below.
 * copy music files to `smb://rpms/<music folder>`
 * hookup a Squeezebox player to your network
 * review and make use of some useful [Custom LMS-settings](./Custom-LMS%E2%80%90settings)
+* if on Linux, install a LMS desktop-client [`meledeon`](https://github.com/CDrummond/melodeon/tree/master)
+  * `wget https://github.com/CDrummond/melodeon/releases/download/0.5.1/melodeon_0.5.1_amd64.deb`
+  * `sudo dpkg -i melodeon_0.5.1_amd64.deb`
 * enjoy!
 
 [Top](./Help)
