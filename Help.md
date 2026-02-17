@@ -1,16 +1,18 @@
 # Topics
 * [Overview](./Help-%7C-Overview) What is RPMS? And what is it not?
-* [System Requirements](./Help-%7C-System-Requirements)
-* [Installation](./Help-%7C-Installation)
-* [Troubleshooting](./Help-%7C-Troubleshooting)
-* [Folder Mapping](./Help-%7C-Folder-Mapping)
-* [Update RPMS](./Help-%7C-Update-RPMS)
-* [Transcoder](./Help-%7C-Transcoder)
-* [Flac Health](./Help-%7C-Flac-Health)
-* [Backup](./Help-%7C-Backup)
-* [Disaster Recovery](./Help-%7C-Disaster-Recovery)
-* [Development](./Help-%7C-Development)
-* [Useful Commands](./Help-%7C-Useful-commands)
+* Tech
+  * [System Requirements](./Help-%7C-System-Requirements)
+  * [Installation](./Help-%7C-Installation)
+  * [Troubleshooting](./Help-%7C-Troubleshooting)
+  * [Folder Mapping](./Help-%7C-Folder-Mapping)
+  * [Update RPMS](./Help-%7C-Update-RPMS)
+  * [Development](./Help-%7C-Development)
+  * [Useful Commands](./Help-%7C-Useful-commands)
+* Functions
+  * [Transcoder](./Help-%7C-Transcoder)
+  * [Flac Health](./Help-%7C-Flac-Health)
+  * [Backup](./Help-%7C-Backup) | [Disaster Recovery](./Help-%7C-Disaster-Recovery)
+
 
 # Web
 ## Home-page
