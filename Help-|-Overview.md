@@ -2,9 +2,9 @@ Raspberry Pi Music Server, or in short: RPMS is built around a Raspberry Pi and 
 
 Installation is done with 3 scripts, without the need of a screen or keyboard to be attached to the Pi. For this installation, only very limited technical knowledge is needed, after installation there is no configuration required, the installation takes only about fifteen minutes. After installation, boot the Pi, connect a (Squeezebox) player which is connected to your audioset and you are good to go!
 
-To summarize, RPMS needs these 3 components:
-1. Pi with RPMS installed, as the streaming-server
-2. Player which connects to the RPMS-server and transports the signal to your audioset; the player has an analog or digital output
+# What do I need for a complete streaming-system?
+1. A Pi with RPMS installed, as the streaming-server
+2. A separate Player which connects to the RPMS-server and transports the signal to your audioset; the player has an analog or digital output
 3. Audioset with an analog or digital input, depending on the output of the player
 
 So, apart from the server, you also need a client or player which is a separate piece of hardware; this player must be connected to your audioset. For a player, you can choose the good old Logitech-hardware (known as Squeezebox) which you still cab buy second hand; you can transform any PC or desktop into a player by loading `squeezelite`; or you can build a dedicated player, based on another Pi.
