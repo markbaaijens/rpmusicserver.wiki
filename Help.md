@@ -1,9 +1,9 @@
 # Topics
 * Overview
   * [What is RPMS? And what is it not?](./Help-%7C-Overview)
-* Tech
   * [System Requirements](./Help-%7C-System-Requirements)
   * [Installation](./Help-%7C-Installation)
+* Tech
   * [Troubleshooting](./Help-%7C-Troubleshooting)
   * [Folder Mapping](./Help-%7C-Folder-Mapping)
   * [Update RPMS](./Help-%7C-Update-RPMS)
