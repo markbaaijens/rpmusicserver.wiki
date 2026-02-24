@@ -1,6 +1,6 @@
-Raspberry Pi Music Server, or in short: RPMS is built around a Raspberry Pi and [Lyrion Media Server (LMS)](https://lyrion.org/), also known as Slimserver or Logitech / Squeezebox, and serves as a streaming- and file-platform. With RPMS, you can easily transform a Pi into a streaming/LMS server.
+Raspberry Pi Music Server, or in short: RPMS is built around a Raspberry Pi and [Lyrion Media Server (LMS)](https://lyrion.org/), also known as Slimserver or Logitech / Squeezebox, and serves as a streaming- and file-platform. 
 
-Installation is done with 3 scripts, without the need of a screen or keyboard to be attached to the Pi. For this installation, very limited technical knowledge is needed, after installation there is no configuration required, the installation takes only about fifteen minutes. After installation, boot the Pi, connect a (Squeezebox) player which is connected to your audioset and you are good to go!
+Installation is simply done with 3 scripts, without the need of a screen or keyboard to be attached to the Pi. For this installation, very limited technical knowledge is needed, after installation there is no configuration required, the installation takes only about fifteen minutes. After installation, boot the Pi, connect a (Squeezebox) player which is connected to your audioset and you are good to go!
 
 # What do I need for a complete streaming-system?
 1. A Pi with RPMS installed, as the streaming-server
@@ -8,9 +8,9 @@ Installation is done with 3 scripts, without the need of a screen or keyboard to
 3. Audioset with an analog or digital input, depending on the output of the player
 
 ## Players
-So, apart from the server, you also need a client or player which is a separate piece of hardware; this player must be connected to your audioset. For a player, you can choose the good old Logitech-hardware (known as Squeezebox) which you still can buy second hand; you can transform any PC or desktop into a player by loading `squeezelite`.
+So, apart from the server, you also need a client or player which is a separate piece of hardware; this player must be connected to your audioset. For a player, you can choose the good old Logitech-hardware (also known as Squeezebox) which you still can buy second hand
 
-Or you can build a dedicated player, based on another Pi and install `piCorePlayer` onto that. A device like that can be called a piPlayer or piDAC, depending on the outputs, digital or analog.
+You can transform any PC or desktop into a player by loading `squeezelite`. Or you can build a dedicated player, based on another Pi and install `piCorePlayer` onto that, a device like that can be called a piPlayer or piDAC, depending on the outputs, digital or analog. Both are drop-in replacements for Logitech-players. 
 
 Overview of [Logitech Players](https://lyrion.org/players-and-controllers)
 
