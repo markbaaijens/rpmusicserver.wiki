@@ -7,7 +7,8 @@ Installation is done with 3 scripts, without the need of a screen or keyboard to
 2. A separate Player which connects to the RPMS-server and transports the signal to your audioset; the player has an analog or digital output
 3. Audioset with an analog or digital input, depending on the output of the player
 
-So, apart from the server, you also need a client or player which is a separate piece of hardware; this player must be connected to your audioset. For a player, you can choose the good old Logitech-hardware (known as Squeezebox) which you still cab buy second hand; you can transform any PC or desktop into a player by loading `squeezelite`; or you can build a dedicated player, based on another Pi.
+## Players
+So, apart from the server, you also need a client or player which is a separate piece of hardware; this player must be connected to your audioset. For a player, you can choose the good old Logitech-hardware (known as Squeezebox) which you still can buy second hand; you can transform any PC or desktop into a player by loading `squeezelite`; or you can build a dedicated player, based on another Pi and install `piCorePlayer` onto that.
 
 Overview of [Logitech Players](https://lyrion.org/players-and-controllers)
 
