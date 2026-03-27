@@ -10,10 +10,12 @@ TODO
 * move into the rpms-repo
 
 # Merge `develop` to `master`
-* by pull request from `develop` to `master`
+* Create pull request from `develop` to `master`
 * Title: 
   * `Merge from develop to master for release v1.x`
-* **Regular merge! No squash, no rebase!!!**
+* Link to the release-issue
+
+> Regular merge! No squash, no rebase!!!
 
 After the merge has been completed, master is 1 commit ahead of develop
 
