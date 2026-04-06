@@ -2,7 +2,7 @@ Installing RPMS on your Pi can be done with a few simple steps, described below.
 
 # Steps to install RPMS on your Pi
 * Install package(s) on your Linux PC:
-  * `sudo apt-get install nmap`
+  * `sudo apt-get install nmap wget`
     * enter your (personal) password of your PC  
 * Download code:
   * `wget https://github.com/markbaaijens/rpmusicserver/archive/refs/heads/master.zip -O /tmp/rpmusicserver.zip && unzip -d /tmp -o /tmp/rpmusicserver.zip`
