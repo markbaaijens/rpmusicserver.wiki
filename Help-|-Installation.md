@@ -31,7 +31,7 @@ Installing RPMS on your Pi can be done with a few simple steps, described below.
     * `watch nmap rpms`
     * wait until port 22 appears; exit with Ctrl-C
 > If the Pi does not appear in the network, checkout [Troubleshooting](./Help-|-Troubleshooting), or more specific *Pi/rpms can only reached by ip-address*
-* Finish installation:
+* (6) Finish installation:
   * `rsync -r /tmp/rpmusicserver-master/* pi@rpms:/tmp/rpmusicserver`
 	  * password = raspberry  
   * `ssh pi@rpms "sudo chmod +x /tmp/rpmusicserver/scripts/* && sudo /tmp/rpmusicserver/scripts/install-rp.sh"`
