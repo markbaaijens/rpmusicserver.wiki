@@ -1,12 +1,12 @@
 Installing RPMS on your Pi can be done with a few simple steps, described below. But first, you should test your network if local DNS works. See *Pi/rpms can only reached by ip-address* under [Troubleshooting](./Help-%7C-Troubleshooting)
 
 # Steps to install RPMS on your Pi
-* Install package(s) on your Linux PC:
+* (1) Install package(s) on your Linux PC:
   * `sudo apt-get install nmap wget`
     * enter your (personal) password of your PC  
-* Download code:
+* (2) Download code:
   * `wget https://github.com/markbaaijens/rpmusicserver/archive/refs/heads/master.zip -O /tmp/rpmusicserver.zip && unzip -d /tmp -o /tmp/rpmusicserver.zip`
-* Burn SD-card:
+* (3) Burn SD-card:
   * insert SD-card into your Linux PC
   * `sudo /tmp/rpmusicserver-master/scripts/burn-image.sh`
     * enter your (personal) password of your PC
@@ -14,14 +14,14 @@ Installing RPMS on your Pi can be done with a few simple steps, described below.
   * Select a type: choose P for Production
   * Select a language: choose your language
   * Do you want to continue burning on [chosen device]: type 'yes'        
-* Format USB-drive for data:
+* (4) Format USB-drive for data:
   * connect USB-drive to your Linux PC
   * `sudo /tmp/rpmusicserver-master/scripts/format-usbdisk.sh`
     * enter your (personal) password of your PC
   * Select a disk: select the inserted USB-disk
   * Select a format-type: choose D for data-disk
   * Do you want to continue formatting [chosen device] as 'usbdata': type 'yes'  
-* First boot:
+* (5) First boot:
   * make sure your Pi is powered off
   * insert SD-card into your Pi
   * connect USB-drive to the Pi
