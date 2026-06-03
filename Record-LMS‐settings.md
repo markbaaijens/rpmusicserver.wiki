@@ -22,15 +22,14 @@ After starting LMS, a new tree is made under `/media/usbdata/rpms/config/docker/
   - de-activate:
     - 'Info Browser'
       - to prevent obscure .opml-files appearing in the music-folder
-    - 'Radio'
-      - b/c it requires a paid TuneIn-account
+    - ~~'Radio' - b/c it requires a paid TuneIn-account~~
     - 'Online Music Library Integration'
       - no supported platforms
   - activate: 
     - 'Material Skin' (3rd party)
     - 'AutoRescan' (3rd party)
       - triggers a scan as file-changes occur
-    - 'RadioNet' (3rd party)
+    - ~~'RadioNet' (3rd party)~~
 - Settings, Server, Interface:
   - Web Interface: Material Skin
 - Settings, Server, Basic settings:
@@ -57,7 +56,7 @@ Things to do on installs prior to 1.0 (0.9 and lower). See above for details.
 
 - de-activate 'Rescan Music Library' by resetting plugin-settings
 - activate 'Music and Artist Information'
-- de-activate 'Radio', activate 'RadioNet'
+- ~~de-activate 'Radio', activate 'RadioNet'~~
 - set Playlists Folder to /playlist
 - re-activate 'Random Mix'
   - in hindsight, this is quite a useful plugin, especially when the genres are correct
