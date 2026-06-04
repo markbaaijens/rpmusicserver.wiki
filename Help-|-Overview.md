@@ -7,7 +7,7 @@ Installation is simply done with 3 scripts, without the need of a screen or keyb
 2. Audioset with an analog or digital input, depending on the output of the player
 
 ## Players
-LMS is just a server and needs a player which connecs to your audioset. 
+LMS is just a server and needs a player which connecs to your audioset. Luckely RPMS contains a LocalPlayer to transform RPMS into an all-in-one solution. But RPMS is far more flexible in the player-usage:
 
 1. RPMS has LocalPlayer built-in, wich can be configured to connect directly to your audioset by means of the miniJack audio-output. For higher quality, you can use USB to connect to a (high-quality) DAC, or by using a USB to coax/toslink-converter.
 
@@ -43,6 +43,10 @@ An overview of what RPMS currently has in it and can do:
 * ****API**** - so you can let other clients such as an app on your phone, script or desktop talk with RPMS
 
 # Why not use piCorePlayer for LMS?
-It is noted that `piCorePlayer` is fantastic software, it indeed forms the basis for players based on a Pi. You can also use `piCorePlayer` to setup a LMS and Samba server, so why not do that? In my experience, you need far more technical knowledge for installation / configuration than with RPMS; for the target group of RPMS, the interested music lover, that technical approach goes just a little too far. RPMS on the other hand emphasizes simplicity. And as a bonus, RPMS has some functions over `piCorePlayer` like a transcoder of flac-scan which have much value to an end-user.
+It is noted that `piCorePlayer` is fantastic software, it indeed forms the basis for players based on a Pi. 
+
+You can also use `piCorePlayer` to setup a LMS and Samba server, so why not do that? In my experience, you need far more technical knowledge for installation / configuration than with RPMS; for the target group of RPMS, the interested music lover, that technical approach goes just a little too far. 
+
+RPMS on the other hand emphasizes simplicity. And as a bonus, RPMS has some functions over `piCorePlayer` like a transcoder of flac-scan which have much value to an end-user.
 
 [Top](./Help)
