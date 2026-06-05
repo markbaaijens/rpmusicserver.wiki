@@ -2,17 +2,18 @@ Raspberry Pi Music Server, or in short: RPMS is built around a Raspberry Pi and 
 
 Installation is simply done with 3 scripts, without the need of a screen or keyboard to be attached to the Pi. For this installation, very limited technical knowledge is needed, after installation there is no configuration required, the installation takes only about fifteen minutes. After installation, boot the Pi, connect a (Squeezebox) player which is connected to your audioset and you are good to go!
 
-# What do I need for a complete streaming-system?
-1. A Pi with RPMS installed, serving as a streaming-server and (local) player
+# What do I need for a streaming-system?
+1. A Pi with RPMS installed
 2. Audioset with an analog or USB-input
 3. Phone, tablet or laptop for controlling LMS/RPMS, by an app or browser (see Controllers below)
 
 RPMS is plug-and-play: 
 * connect the RPMS-server with a cable into your network
 * connect the Pi to your audioset (either by the headphones-jack or USB)
-* configure LocalPlayer by the web-interface
+* configure the (builin) LocalPlayer by the RPMS web-interface
 * put some music-files on the Music-share
 * choose and configure a controller (phone, tablet, laptop)
+
 ... and start enjoying your music!
 
 ## Players
