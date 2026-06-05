@@ -3,8 +3,9 @@ Raspberry Pi Music Server, or in short: RPMS is built around a Raspberry Pi and 
 Installation is simply done with 3 scripts, without the need of a screen or keyboard to be attached to the Pi. For this installation, very limited technical knowledge is needed, after installation there is no configuration required, the installation takes only about fifteen minutes. After installation, boot the Pi, connect a (Squeezebox) player which is connected to your audioset and you are good to go!
 
 # What do I need for a complete streaming-system?
-1. A Pi with RPMS installed, as the streaming-server and (local) player
+1. A Pi with RPMS installed, serving as a streaming-server and (local) player
 2. Audioset with an analog or USB-input
+3. Phone, tablet or laptop for controlling LMS/RPMS, by an app or browser (see Controllers below)
 
 RPMS is plug-and-play: connect the RPMS-server with a cable into your network, connect the Pi to your audioset (either by the headphones-jack or USB), configure LocalPlayer by the web-interface, put some music-files on the Music-share, and start enjoying your music!
 
@@ -23,6 +24,21 @@ LMS is just a streaming-server and needs a player (also known as endpoint) which
 Anyone who have tried to install LMS in the past knows how difficult that can be, the goal for RPMS is to simplify this daunting task. And often, that person has a affinity from the past with LMS because of the possession of Squeezebox-equipment from the past: LMS has a long history from the late 90-ties...
 
 For the one with a low audiophile bar or music interest, RPMS is less suitable, b/c of the hassle to acquire and maintain a local collection. That person is better off streaming from a service like Spotify or Tidal to a Bluetooth-speaker.
+
+## Controllers for LMS / RPMS
+RPMS does not have an hardware-interface, for controlling LMS or RPMS, so you will need a separate device for that. On that device, you can use a specific app, or just use a browser.
+
+### LMS
+You can use:
+* on iOS: Lyrplay-app (free / auto-detect)
+* on Android: Lyrion-app (free / auto-detect / auto-connect)
+* on the laptop: Melodion / Linux (free / auto-detect / auto-connect)
+* on all devices: you can use any browser by pointing to http://rpms:9000
+
+These are just examples, based on personal preference. See [here](https://lyrion.org/extensions/applications/) for a complete overview of LMS-controllers.
+
+### RPMS
+* point your browser to http://rpms:9000
 
 # What's in RPMS?
 An overview of what RPMS currently has in it and can do:
