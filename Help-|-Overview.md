@@ -7,7 +7,13 @@ Installation is simply done with 3 scripts, without the need of a screen or keyb
 2. Audioset with an analog or USB-input
 3. Phone, tablet or laptop for controlling LMS/RPMS, by an app or browser (see Controllers below)
 
-RPMS is plug-and-play: connect the RPMS-server with a cable into your network, connect the Pi to your audioset (either by the headphones-jack or USB), configure LocalPlayer by the web-interface, put some music-files on the Music-share, and start enjoying your music!
+RPMS is plug-and-play: 
+* connect the RPMS-server with a cable into your network
+* connect the Pi to your audioset (either by the headphones-jack or USB)
+* configure LocalPlayer by the web-interface
+* put some music-files on the Music-share
+* choose and configure a controller (phone, tablet, laptop)
+... and start enjoying your music!
 
 ## Players
 LMS is just a streaming-server and needs a player (also known as endpoint) which connect to your audioset. Luckily RPMS contains a LocalPlayer to transform RPMS into an all-in-one solution. But RPMS is far more flexible in the player-usage:
