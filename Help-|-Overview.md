@@ -10,7 +10,7 @@ Installation is simply done with 3 scripts, without the need of a screen or keyb
 RPMS is plug-and-play: 
 * connect the RPMS-server with a cable into your network
 * connect the Pi to your audioset (either by the headphones-jack or USB)
-* configure the (builin) LocalPlayer by the RPMS web-interface
+* configure the (builtin) LocalPlayer by the RPMS web-interface
 * put some music-files on the Music-share
 * choose and configure a controller (phone, tablet, laptop)
 
