@@ -11,7 +11,7 @@ Installation is simply done with 3 scripts, without the need of a screen or keyb
 
 RPMS is plug-and-play: 
 * connect the RPMS-server with a cable into your network
-* connect the Pi to your audioset (either by the headphones-jack or USB)
+* connect the Pi to your audioset (either by the headphones-jack or USB
 * configure the (builtin) LocalPlayer by the RPMS web-interface
 * put some music-files on the Music-share
 * choose and configure a controller (phone, tablet, laptop)
@@ -30,7 +30,7 @@ LMS is just a streaming-server and needs a player (also known as endpoint) which
 # For who is RPMS intended for?
 > The target audience for RPMS is the audiophile enthusiast who would like to stream their local music collection, already in possession of a (good sounding) audioset, but does not have the skill or energy to be able or willing to set up a streaming-server like LMS
 
-Anyone who have tried to install LMS in the past knows how difficult that can be, the goal for RPMS is to simplify this daunting task. And often, that person has a affinity from the past with LMS because of the possession of Squeezebox-equipment from the past: LMS has a long history from the late 90-ties...
+Anyone who have tried to install LMS in the past knows how difficult that can be, the goal for RPMS is to simplify this daunting task. And often, that person has a affinity with LMS because of the possession of Squeezebox-equipment: LMS has a long history from the late 90-ties, you can still by Squeezebox-hardware second hand...
 
 For the one with a low audiophile bar or music interest, RPMS is less suitable, b/c of the hassle to acquire and maintain a local collection. That person is better off streaming from a service like Spotify or Tidal to a Bluetooth-speaker.
 
@@ -41,7 +41,7 @@ RPMS does not have an hardware-interface, for controlling LMS or RPMS, so you wi
 You can use:
 * on iOS: Lyrplay-app (free / auto-detect)
 * on Android: Lyrion-app (free / auto-detect / auto-connect)
-* on the laptop: Melodion / Linux (free / auto-detect / auto-connect)
+* on the Linux-laptop: Melodion (free / auto-detect / auto-connect)
 * on all devices: you can use any browser by pointing to http://rpms:9000
 
 These are just examples, based on personal preference. See [here](https://lyrion.org/extensions/applications/) for a complete overview of LMS-controllers.
