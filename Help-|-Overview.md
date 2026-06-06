@@ -18,7 +18,7 @@ RPMS is plug-and-play:
 
 ... and start enjoying your music!
 
-# LMS can do Local streaming and online streaming
+# LMS can do both local streaming and online streaming
 The origins of LMS (pre-2000) predates online streaming like Spotify or Tidal, so it is originally based on local streaming which plays files which are stored on the server itself. 
 
 > But LMS is going with the flow, so besides local streaming you can now also stream online, from Spotify, Tidal, Qobus, etc. with a few extra plugins. The advantage of online streaming through LMS is that you do not need a different app for controlling the specific stream, say Tidal, but in integrates fully into the existing LMS-interface, one interface to rule them all!
