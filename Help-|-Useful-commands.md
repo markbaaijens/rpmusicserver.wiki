@@ -96,11 +96,12 @@ Convert your Linux-machine into a LMS-player.
 
 On your (Linux) PC:
 
+    sudo apt install squeezelite    
     sudo nano /usr/local/bin/startsl
 
 Copy and paste the following text into the text-editor:
 
-    squeezelite -o default -z -n "<name oy your machine>"
+    squeezelite -o default -z -n "<name of your machine>"
 
 Save changes in the editor with `Ctrl-O` en the exit with `Ctrl-X`
 
