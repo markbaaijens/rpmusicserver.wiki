@@ -9,7 +9,8 @@ In several cases, you should know the IP-address of you RPMS-server. This addres
 
 ## In a terminal
 
-    nmap $(echo "$(hostname -I | cut -d"." -f1-3).1")/24 -p 9000 --open
+    nmap $(echo "$(hostname -I | cut -d"." -f1-3).1")/24 -sV --version-intensity 0 -p 80 --open -oG /tmp/nmap.txt > /dev/null && cat /tmp/nmap.txt | grep Werkzeug
+
 
 The result looks something like this:
 
