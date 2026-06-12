@@ -18,12 +18,19 @@ RPMS is plug-and-play:
 
 ... and start enjoying your music!
 
-# LMS can do both local streaming and online streaming
+# LMS for local and online streaming
 The origins of LMS (pre-2000) predates online streaming like Spotify or Tidal, so it is originally based on local streaming which plays files which are stored on the server itself. 
 
 > But LMS is going with the flow, so besides local streaming you can now also stream online, from Spotify, Tidal, Qobus, etc. with a few extra plugins. The advantage of online streaming through LMS is that you do not need a different app for controlling the specific stream, say Tidal, but in integrates fully into the existing LMS-interface, one interface to rule them all!
 
-The advantage of streaming local files is that you always know to which version you are listening to: the original release, a remaster, etc. b/c you have put the files yourself onto the system. With online-streaming, the streaming company presents you one version, often does not tell which version it is, may change the version over time or may tinker with the stream (filter, compression, etc.). And the worst: the streaming-company may delete an album or a complete artist from the catalog. In that case, you obviously cannot listen anymore to the preferred music; this problem is impossible with local streaming, the music is yours and stays on your own system... And of course, if the internet connection goes down, local streaming continues to play your music; RPMS does not need a (live) internet connection, unlike online streaming!
+The advantage of streaming local files is that you always know to which version you are listening to: the original release, a remaster, etc. b/c you have put the files yourself onto the system. And, LMS or local streaming in general does not need a (live) internet connection, unlike online streaming!
+
+With online-streaming, there are several problems:
+* the streaming company presents you one version, while often not telling which version it actually is
+* the material may be changed over time (replaced by a remaster for example), again often without telling you
+* the stream may be tinkered with by adding filters, compression, etc.; horrific for audiophiles...
+* the streaming-company may delete an album or a complete artist from the catalog; in that case, you obviously cannot listen anymore to the preferred music; this problem is impossible with local streaming, the music is yours, is locally stored and stays on your own system... 
+* obviously, if the internet connection goes down, online streaming stops playing; with local streaming, your playing keeps playing...
 
 The obvious disadvantage of local streaming is that you have to fill your local collection with files, preferably lossless so flac-files. The first source is ripping your CD-collection, this is a tedious process which costs a lot of time. But: it is a one time job, so once the CD's are ripped into files, you are done. 
 
@@ -38,7 +45,7 @@ LMS is just a streaming-server and needs a player (also known as endpoint) which
 
 3. You can transform any PC or desktop into a player by loading `squeezelite`. Or you can build a dedicated player, based on another Pi and install `piCorePlayer` onto that, a device like that can be called a piPlayer or piDAC, depending on the outputs, digital or analog. Both are drop-in replacements for Logitech-players. 
 
-# For who is RPMS intended for?
+# For who is RPMS intended?
 > The target audience for RPMS is the audiophile enthusiast who would like to stream their local music collection, already in possession of a (good sounding) audioset, but does not have the skill or energy to be able or willing to set up a streaming-server like LMS
 
 Anyone who have tried to install LMS in the past knows how difficult that can be, the goal for RPMS is to simplify this daunting task. And often, that person has a affinity with LMS because of the possession of Squeezebox-equipment: LMS has a long history from the late 90-ties, you can still by Squeezebox-hardware second hand...
