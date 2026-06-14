@@ -46,11 +46,11 @@ LMS is just a streaming-server and needs a player (also known as endpoint) which
 3. You can transform any PC or desktop into a player by loading `squeezelite`. Or you can build a dedicated player, based on another Pi and install `piCorePlayer` onto that, a device like that can be called a piPlayer or piDAC, depending on the outputs, digital or analog. Both are drop-in replacements for Logitech-players. 
 
 # For who is RPMS intended?
-RPMS can serve many audiences, audio enthusiast and casual listeners. 
+RPMS can serve many audiences, the audio enthusiasts and casual listeners. 
 
 For most, RPMS is for the audio enthusiast who would like to stream their local music collection, who is already in the possession of a (good sounding) audioset, but does not have the skill or energy to be able or willing to set up a streaming-server like LMS. 
 
-RPMS can serve as a (low cost) stand-in replacement of most (expensive) commercial streamer-hardware and rival it's quality level, providing an external DAC is used. RPMS can level up to the functionality of those streamers b/c it can do offline *and* online streaming, connecting to all the popular streaming-services like Spotify, Tidal, Qobus, etc. Advantage of RPMS vs commercial (online) streamers is that for RPMS (LMS), you only have one interface, so you do not need an app for every streaming-service.
+RPMS can serve as a (low cost) stand-in replacement of most (expensive) commercial streamer-hardware and rival it's quality level, providing an external DAC is used. RPMS can level up to the functionality of those streamers b/c it can do offline *and* online streaming, connecting to all the popular streaming-services like Spotify, Tidal, Qobus, etc. Advantage of RPMS vs commercial (online) streamers, besides the price is that for RPMS (LMS), you only have one interface, so you do not need an app for every streaming-service.
 
 Anyone who have tried to install LMS in the past knows how difficult that can be, the goal for RPMS is to simplify this daunting task. And often, that person has a affinity with LMS because of the possession of Squeezebox-equipment: LMS has a long history from the late 90-ties, you can still by Squeezebox-hardware second hand...
 
