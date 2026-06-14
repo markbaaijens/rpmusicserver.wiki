@@ -18,7 +18,7 @@ RPMS is plug-and-play:
 
 ... and start enjoying your music!
 
-# LMS for local and online streaming
+# LMS is for local and online streaming
 The origins of LMS (pre-2000) predates online streaming like Spotify or Tidal, so it is originally based on local streaming which plays files which are stored on the server itself. 
 
 > But LMS is going with the flow, so besides local streaming you can now also stream online, from Spotify, Tidal, Qobus, etc. with a few extra plugins. The advantage of online streaming through LMS is that you do not need a different app for controlling the specific stream, say Tidal, but in integrates fully into the existing LMS-interface, one interface to rule them all!
@@ -32,7 +32,7 @@ With online-streaming, there are several problems:
 * the streaming-company may delete an album or a complete artist from the catalog; in that case, you obviously cannot listen anymore to the preferred music; this problem is impossible with local streaming, the music is yours, is locally stored and stays on your own system... 
 * obviously, if the internet connection goes down, online streaming stops playing; with local streaming, your playing keeps playing...
 
-The obvious disadvantage of local streaming is that you have to fill your local collection with files, preferably lossless so flac-files. The first source is ripping your CD-collection, this is a tedious process which costs a lot of time. But: it is a one time job, so once the CD's are ripped into files, you are done. 
+The obvious disadvantage of local streaming is that you have to fill your local collection with files, preferably lossless (flac). The first source is ripping your CD-collection, this is a tedious process which costs a lot of time. But: it is a one time job, so once the CD's are ripped into files, you are done. 
 
 Another source is to interchange files between peers, mostly other users of RPMS, thereby becoming a social aspect. To make this process easier, RPMS has several tools like collection-report (for providing peers with information about your collection). And a builtin sync-mechanism so you can interchange files fast, freely and directly, peer-to-peer.
 
@@ -46,11 +46,13 @@ LMS is just a streaming-server and needs a player (also known as endpoint) which
 3. You can transform any PC or desktop into a player by loading `squeezelite`. Or you can build a dedicated player, based on another Pi and install `piCorePlayer` onto that, a device like that can be called a piPlayer or piDAC, depending on the outputs, digital or analog. Both are drop-in replacements for Logitech-players. 
 
 # For who is RPMS intended?
-> The target audience for RPMS is the audiophile enthusiast who would like to stream their local music collection, already in possession of a (good sounding) audioset, but does not have the skill or energy to be able or willing to set up a streaming-server like LMS
+RPMS can serve many audiences, audio enthusiast and casual listeners. 
+
+For most, RPMS is for the audio enthusiast who would like to stream their local music collection, who is already in the possession of a (good sounding) audioset, but does not have the skill or energy to be able or willing to set up a streaming-server like LMS. RPMS can serve as a (low cost) stand-in replacement of most (expensive) commercial streamer-hardware and rival it's quality level, providing an external DAC is used. RPMS can level up to the functionality of those streamers b/c it can do offline *and* online streaming, connecting to all the popular streaming-services like Spotify, Tidal, Qobus, etc. Advantage of RPMS vs commercial (online) streamers is that for RPMS (LMS), you only have one interface, so you do not need an app for every streaming-service.
 
 Anyone who have tried to install LMS in the past knows how difficult that can be, the goal for RPMS is to simplify this daunting task. And often, that person has a affinity with LMS because of the possession of Squeezebox-equipment: LMS has a long history from the late 90-ties, you can still by Squeezebox-hardware second hand...
 
-For the one with a low audiophile bar or music interest, RPMS is less suitable, b/c of the hassle to acquire and maintain a local collection. That person is better off streaming from a service like Spotify or Tidal to a Bluetooth-speaker.
+For the one with a low audiophile bar or music interest, who listens occasionally to a streaming-service, say Spotify, over a more moderate audioset or even a Bluetooth-speaker, RPMS can also be interesting. That is b/c RPMS can serve as a one-stop shopping device for listening to music: just hookup the RPMS-device to any speaker with it's LocalPlayer (plug-and-play), configure LMS for Spotify and you can start listening to your music right away, you only need the RPMS-server itself and nothing else. Of course, you can later add some local files to stream offline, further enhance your musical experience...
 
 ## Controllers for LMS / RPMS
 RPMS does not have an hardware-interface, for controlling LMS or RPMS, so you will need a separate device for that. On that device, you can use a specific app, or just use a browser.
