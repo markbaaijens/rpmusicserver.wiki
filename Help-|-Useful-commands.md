@@ -64,33 +64,25 @@ And then:
 # Backup (remote)
 Prepare a local disk
 * format as (preferably) `fat32`
-* label: `backup`
+* label: `BACKUP-RPMS`
 
 Connect the local disk to your workstation.
 
 On your (Linux) PC:
 
-    sudo nano /usr/local/bin/backupserver
+    wget https://raw.githubusercontent.com/markbaaijens/rpmusicserver/refs/heads/backup-script/scripts/backup-rpms.sh -O /tmp/backup-rpms
 
-Copy and paste the following text into the text-editor:
+Then:
 
-    #!/bin/bash
-    sshpass -p rpms rsync --progress --delete -rtv --max-size=4GB --modify-window=2 --exclude Downloads \
-	pi@rpms:/media/usbdata/user/* \
-	/media/$USER/BACKUP/user
-    sync
+    sudo mv /tmp/backup-rpms /usr/local/bin 
 
-Note: when the server is not accessible by name, so `ping rpms` does not work, replace the `rpms` part in `pi@rpms:/media/usbdata/user/*` in the actual ip-address, for example `pi@192.168.2.11:/media/usbdata/user/*`
+And then:
 
-Save changes in the editor with `Ctrl-O` en the exit with `Ctrl-X`
-
-Make the script executable:
-
-    sudo chmod +x /usr/local/bin/backupserver
+    sudo chmod +x /usr/local/bin/backup-rpms
 
 Execute:
 
-    backupserver
+    backup-rpms
 
 # Start Squeezelite locally
 Convert your Linux-machine into a LMS-player.
