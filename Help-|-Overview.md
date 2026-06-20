@@ -2,7 +2,7 @@
 
 Raspberry Pi Music Server, or in short: RPMS is built around a Raspberry Pi and [Lyrion Media Server (LMS)](https://lyrion.org/), also known as Slimserver or Logitech / Squeezebox, and serves as a (local) streaming- and filesharing-platform, for playing music from local files, or from online streaming services like Spotify, Tidal, etc.
 
-Installation, configuration and operation of RPMS is simple, the hardware is low-cost (most of the costs are in de disks) and very compact, the audio-quality and functionality rivals most commercial, (very) expensive streamers.
+Installation, configuration and operation of RPMS is simple, the hardware is low-cost (most of the costs are in de disks) and very compact, the audio-quality and functionality rivals most commercial, (very) expensive streamers. If you look for a streamer, for local and online streamer, look no further than RPMS!
 
 # What do I need for a streaming-system?
 1. A Pi with RPMS installed
