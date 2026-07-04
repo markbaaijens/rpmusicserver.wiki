@@ -45,20 +45,27 @@ Another source is to interchange files between peers, mostly other users of RPMS
 ## Players
 LMS is just a streaming-server and needs a player (also known as endpoint) which connect to your audioset. Luckily RPMS contains a LocalPlayer to transform RPMS into an all-in-one solution. But RPMS is far more flexible in the player-usage:
 
-1. RPMS has a LocalPlayer built-in, which can be configured to connect directly to your audioset by means of the mini-jack audio-output. For higher quality, you can use USB to connect to a (high-quality) DAC, or by using a USB to coax/toslink-converter to make a connection to your (high-end) DAC.
-
-2. You can also use a separate player by using Logitech / Squeeezebox-hardware, they integrate seamlessly into the RPMS-infrastructure. If you choose the good old Logitech-hardware, although discontinued, you can still buy them second hand. See [here](https://lyrion.org/players-and-controllers) for an overview of Logitech Players.
-
-3. You can transform any PC or desktop into a player by loading `squeezelite`. Or you can build a dedicated player, based on another Pi and install `piCorePlayer` onto that, a device like that can be called a piPlayer or piDAC, depending on the outputs, digital or analog. Both are drop-in replacements for Logitech-players. 
+* ****LocalPlayer from RPMS****
+  * RPMS has a LocalPlayer built-in, which can be configured to connect directly to your audioset by means of the mini-jack audio-output. For higher quality, you can use USB to connect to a (high-quality) DAC, or by using a USB to coax/toslink-converter to make a connection to your (high-end) DAC.
+* ****Squeezebox-hardware****
+  * You can also use a separate player by using Logitech / Squeeezebox-hardware, they integrate seamlessly into the RPMS-infrastructure. If you choose the good old Logitech-hardware, although discontinued, you can still buy them second hand. See [here](https://lyrion.org/players-and-controllers) for an overview of Logitech Players.
+* ****Dedicated audio-hardware****
+  * As Squeezebox-hardware is aging, new dedicated players for LMS arise which are a drop-in replacement for the classic Logitech-players like the Logitech Duet or Radio. Some examples: WiiM audio-player (several models) or the Polyvection DAC32. Without fiddling, just buy such a player and connect it with ease to the LMS-server.
+* ****Common compter hardware (DIY)****
+  * You can transform any PC, laptop, or desktop into a player by loading `squeezelite`. Or you can build a dedicated player, based on another Pi and install `piCorePlayer` onto that, a device like that can be called a piPlayer or piDAC, depending on the outputs, digital or analog. Both are drop-in replacements for Logitech-players. 
 
 # For who is RPMS intended?
 RPMS can serve many audiences, from audio enthusiasts to casual listeners. 
+
+## Audio enthusiasts
 
 For most, RPMS is for the audio enthusiast who would like to stream their local music collection, who is already in the possession of a (good sounding) audioset, but does not have the skill or energy to be able or willing to set up a streaming-server like LMS. 
 
 RPMS can serve as a (low cost) stand-in replacement of most (expensive) commercial streamer-hardware and rival it's quality level, providing an external DAC is used. RPMS can level up to the functionality of those streamers b/c it can do offline *and* online streaming, connecting to all the popular streaming-services like Spotify, Tidal, Qobus, etc. Advantage of RPMS vs commercial (online) streamers, besides the price is that for RPMS (LMS), you only have one interface, so you do not need an app for every streaming-service.
 
 Anyone who have tried to install LMS in the past knows how difficult that can be, the goal for RPMS is to simplify this daunting task. And often, that person has a affinity with LMS because of the possession of Squeezebox-equipment: LMS has a long history from the late 90-ties, you can still by Squeezebox-hardware second hand...
+
+## Casual listeners
 
 For the one with a low audiophile bar or music interest, who listens occasionally to a streaming-service, say Spotify, over a more moderate audioset or even a Bluetooth-speaker, RPMS can also be interesting. That is b/c RPMS can serve as a one-stop shopping device for listening to music: just hookup the RPMS-device to any speaker with it's LocalPlayer (plug-and-play), configure LMS for Spotify and you can start listening to your music right away, you only need the RPMS-server itself and nothing else. Of course, you can later add some local files to stream offline, further enhance your musical experience...
 
