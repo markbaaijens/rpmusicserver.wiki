@@ -1,19 +1,25 @@
 # What is Raspberry Pi Music Server?
 
-Raspberry Pi Music Server, or in short: RPMS is built around a Raspberry Pi and [Lyrion Media Server (LMS)](https://lyrion.org/), also known as Slimserver or Logitech / Squeezebox, and serves as a (local) streaming- and filesharing-platform, for playing music from local files, or from online streaming services like Spotify, Tidal, etc.
+Raspberry Pi Music Server, or in short: RPMS is built around a Raspberry Pi and [Lyrion Media Server (LMS)](https://lyrion.org/), also known as Slimserver or Logitech / Squeezebox. It serves as a all-in-one / plug-and-play solution (streamer, filesharing, player), for playing music from local files, or from online streaming services like Spotify, Tidal, etc.
 
-Installation, configuration and operation of RPMS is easy, the hardware is low-cost (most of the costs are in de disks) and very compact, the audio-quality and functionality rivals most commercial, (very) expensive streamers. Updates for LMS and the core-system are done fully automatically (with use of docker-technology), so you have always the latest-and-greatest. If you look for a streamer, for local and online streaming, look no further than RPMS!
+Installation, configuration and operation of RPMS is quick and easy, the hardware is low-cost (most of the costs are in de disks) and very compact, the audio-quality and functionality rivals most commercial, (very) expensive streamers. It is install-and-forget b/c updates for LMS and the core-system are done fully automatic in the background (with use of docker-technology), so you have always the latest-and-greatest. 
 
-# What do I need for a streaming-system?
+If you look for a streamer, for local and online streaming, look no further than RPMS!
+
+# Get started
+
+You need:
 1. A Pi with RPMS installed
 2. Audioset with an analog or USB-input
 3. Phone, tablet or laptop for controlling LMS/RPMS, by an app or browser (see Controllers below)
 
-RPMS is plug-and-play: 
+Start streaming: 
 * connect the RPMS-server with a cable into your network
-* connect the device to your audioset (either by the headphones-jack or USB
+* connect the device to your audioset, either by the headphones-jack or USB
+* install a LMS-app: Lyrion (on Android) or LyrPlay (on iOS)
+  * find the server-address (auto-discovery)
 * configure the (builtin) LocalPlayer by the RPMS web-interface
-* discover the Music-fileshare and copy some music-files to that share
+* discover the Music-fileshare on your desktop and copy some music-files to that share
 * choose and configure a controller (phone, tablet, laptop)
 
 ... and start enjoying your music!
@@ -46,7 +52,7 @@ LMS is just a streaming-server and needs a player (also known as endpoint) which
 3. You can transform any PC or desktop into a player by loading `squeezelite`. Or you can build a dedicated player, based on another Pi and install `piCorePlayer` onto that, a device like that can be called a piPlayer or piDAC, depending on the outputs, digital or analog. Both are drop-in replacements for Logitech-players. 
 
 # For who is RPMS intended?
-RPMS can serve many audiences, the audio enthusiasts and casual listeners. 
+RPMS can serve many audiences, from audio enthusiasts to casual listeners. 
 
 For most, RPMS is for the audio enthusiast who would like to stream their local music collection, who is already in the possession of a (good sounding) audioset, but does not have the skill or energy to be able or willing to set up a streaming-server like LMS. 
 
@@ -57,7 +63,7 @@ Anyone who have tried to install LMS in the past knows how difficult that can be
 For the one with a low audiophile bar or music interest, who listens occasionally to a streaming-service, say Spotify, over a more moderate audioset or even a Bluetooth-speaker, RPMS can also be interesting. That is b/c RPMS can serve as a one-stop shopping device for listening to music: just hookup the RPMS-device to any speaker with it's LocalPlayer (plug-and-play), configure LMS for Spotify and you can start listening to your music right away, you only need the RPMS-server itself and nothing else. Of course, you can later add some local files to stream offline, further enhance your musical experience...
 
 ## Controllers for LMS / RPMS
-RPMS does not have an hardware-interface, for controlling LMS or RPMS, so you will need a separate device for that. On that device, you can use a specific app, or just use a browser.
+RPMS does not have an hardware-interface (keyboard/mouse/display) for controlling LMS or RPMS, so you will need a separate device for that. On that device, you can use a specific app, or just use a browser.
 
 ### LMS
 You can use:
