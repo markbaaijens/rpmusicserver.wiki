@@ -10,7 +10,7 @@
     - `sudo nano /etc/hostname` => rpms2
     - `sudo nano /etc/hosts` => rpms2
     - `sudo reboot`
-  - on the new device, change name of in Syncthing
+  - on the new device, change name of the device in Syncthing
     - Synching, Settings, Name: rpms-xyz
   - on the new device, copy ID of that device
     - Syncthing, Actions, Display ID, Copy
@@ -28,6 +28,7 @@
     - on the new device: 
       - confirm the popup for adding the folder
       - Location: `/data/music/hub`
+  - on the new device, change hostname to `rpms`
    
     
 
